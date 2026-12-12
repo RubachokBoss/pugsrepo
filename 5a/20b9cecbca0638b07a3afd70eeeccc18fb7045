@@ -1,0 +1,29 @@
+docs/release-decision.md
+  s_654bafd74aea6a::t_e55c949723bc5a 6-10,14-22,33-38,53,55-59
+docs/evidence-index.md
+  s_654bafd74aea6a::t_e55c949723bc5a 8-42,44-47,87,90-91,95,99
+docs/findings-register.md
+  s_654bafd74aea6a::t_e55c949723bc5a 29,36-43,68-89
+  s_654bafd74aea6a::t_e853ec8850ac8e 90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5a20b9cecbca0638b07a3afd70eeeccc18fb7045",
+  "prompts": {},
+  "humans": {
+    "h_1057f54fc71554": {
+      "author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  },
+  "sessions": {
+    "s_654bafd74aea6a": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d954d3377ffeKEySdpetVxb597",
+        "model": "gpt-6.1-sol-fast"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
