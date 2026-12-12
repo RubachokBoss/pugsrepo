@@ -1,29 +1,31 @@
 {
   "actor": "public",
   "requests": {
-    "GET /api/v1/tickets 401": 2,
-    "POST /api/v1/tickets 401": 1,
+    "GET /healthz 200": 1,
+    "GET /api/v1/tickets 401": 1,
     "GET /api/v1/tickets/{id} 401": 1,
     "GET /api/v1/tickets/{id}/messages 401": 1,
-    "POST /api/v1/tickets/{id}/messages 401": 18,
     "GET /api/v1/tickets/{id}/notes 401": 1,
-    "POST /api/v1/tickets/{id}/notes 401": 1,
-    "GET /healthz 200": 2,
-    "HEAD /healthz 200": 1,
-    "GET /3310863491491820539 404": 1,
-    "GET /api/6089932756917217352 404": 1,
-    "GET /api/v1/2217816220987404186 404": 1,
-    "GET /api/v1/tickets/3287144913732871075 401": 1,
-    "GET /api/v1/tickets/{id}/2988151776382296194 404": 1,
-    "POST /api/v1/tickets/c:/Windows/system.ini/messages 404": 1,
-    "POST /api/v1/tickets/../../../../../../../../../../../../../../../../Windows/system.ini/messages 404": 1,
-    "POST /api/v1/tickets//etc/passwd/messages 404": 1,
-    "POST /api/v1/tickets/../../../../../../../../../../../../../../../../etc/passwd/messages 404": 1,
-    "POST /api/v1/tickets///messages 404": 1,
-    "POST /api/v1/tickets/c://messages 404": 1,
-    "POST /api/v1/tickets/thishouldnotexistandhopefullyitwillnot/messages 401": 1,
-    "POST /api/v1/tickets/messages/messages 401": 1,
-    "POST /api/v1/tickets//messages/messages 404": 1,
-    "POST /api/v1/tickets/\\messages/messages 401": 1
-  }
+    "POST /api/v1/tickets/{id}/messages 401": 28,
+    "GET /6148816767197152375 404": 1,
+    "GET /api/8869570811113455808 404": 1,
+    "GET /api/v1/5148570288774482611 404": 1,
+    "GET /api/v1/tickets/8570642732008016096 401": 1,
+    "GET /api/v1/tickets/{id}/6782417909151723144 404": 1,
+    "GET null 404": 2,
+    "GET /api 404": 1,
+    "GET /api/v1 404": 1
+  },
+  "active_requests": {
+    "GET /6148816767197152375 404": 1,
+    "GET /api/8869570811113455808 404": 1,
+    "GET /api/v1/5148570288774482611 404": 1,
+    "GET /api/v1/tickets/8570642732008016096 401": 1,
+    "GET /api/v1/tickets/{id}/6782417909151723144 404": 1,
+    "GET null 404": 2,
+    "POST /api/v1/tickets/{id}/messages 401": 27,
+    "GET /api 404": 1,
+    "GET /api/v1 404": 1
+  },
+  "revision_refreshes": 0
 }

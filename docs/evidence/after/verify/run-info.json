@@ -1,8 +1,8 @@
 {
   "stage": "verify",
-  "started_at": "2026-12-12T11:39:08.208880+00:00",
-  "commit": "afe1ffe26b190a994b998d67cc5115529a8ef2b5",
-  "scope": "general",
+  "started_at": "2026-12-12T14:15:33.851959+00:00",
+  "commit": "0c07677509926f5fa2a7a9343bbaae946c41f8ce",
+  "scope": ".",
   "working_tree": "dirty/untracked local snapshot",
   "source_sha256": {
     "cmd/server/main.go": "b98a4afb2a91410ba65177c59159b1532fe883f0f998d3be2e20ce7bb275bca3",
@@ -56,33 +56,105 @@
     "internal/support/writes.go": "51b4f2ddb5e00d2b1a0c12906d0d0c91a19cb2f193e119495f6eade252880619",
     "internal/testutil/postgres.go": "ba39f1e10b0325fd96d926fba0fa9725aa62b38a9df5c5bfe70aeaf9d4a8125c",
     "internal/testutil/postgres_integration_test.go": "3f9f5d9ec239a7f7b354dc7d909ef73a9b9c11af384de0e0572c92af5e112f68",
-    "scripts/capture_evidence.py": "9887b4590365f60262f1d82a7fc8e27f14e39203079041db61b4b95b442e33d4",
-    "scripts/dast.py": "b76dda343a72f0031cd23ec7bb692bb951d01f9c3c2cb19b2fb8cdf5f0dff69c",
+    "scripts/capture_evidence.py": "c3d141daea56a1f72b1a59ae42209f3c79b6b1798b444bb93e69f71623054593",
+    "scripts/dast.py": "7a91f21c03f7fcac0c08c172600de93956c7487c367201885f1a99868fa8f7a1",
     "scripts/dast_probe.py": "0c08ae4d69861755b0d3495a9b1e8f8bd4f0088eb6dab3d380355402d7805a82",
     "scripts/demo.py": "12d05398237d488f57cda5353c09d95f270960f94f8290be47730ce022e7792b",
-    "scripts/prepare_stand.py": "b68df1276789778f5bbb614d54cc976db638638d6e3e30fb9b05e9daa222858c",
-    "scripts/security_scan.py": "b9114f6dc065585251fb6a1f2988eefb9229aaad95d3deb993ff6b5d0a71f634",
+    "scripts/prepare_stand.py": "56564f3dd352a3a437bd5d86034da26bea43c9d58788b8153ac1ebbb985f01c4",
+    "scripts/product_scope.py": "3d9f43a65a1c75aac1c218946020e295d50271968c46238c5bc0723a2cfd1486",
+    "scripts/security_scan.py": "d5a1c00a41988616ddc3fe8c651335a5cab01ee02f2b9589d3878b206ae7e5fc",
     "scripts/smoke.py": "143c14c7d037b3f38c2e5553b396bd9d7ff9a29d4674d415a63436eeae3809a8",
+    "scripts/test_dast.py": "60d6f5a3eb90c2e1c56c43f1112b123e37248357f232bb588b8309781b352157",
+    "scripts/test_product_scope.py": "540c2ca5f5311a89fa908e2336af5416d20b3b3fedc7b438b4e5d02139fdffcf",
+    "scripts/test_security_scan.py": "5fd56b931daa473a987aa4daf2597a63d947470f31af05fa62100ae1a8087a95",
     "api/openapi.yaml": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6",
     "security/tools.lock.json": "f7004d677126d0641301469c855bc88279a4ef10a4fc92fd6376d1b7500714ae",
-    "security/zap.yaml": "1d6b84c2790c501974cb2ca2738c50093221fe0a99f6bd2b295afcdf1a06b43c",
-    "security/zap_auth.js": "a029e53492d978636893890c97499d5890eadf65c4233c4f4c9ff508276524af",
-    ".github/workflows/ci.yml": "0fd47de612c5b191b828aaeaacacf23e9d517412957a86afda5949b9654b4423",
+    "security/zap.yaml": "dccb04bc5956f01df45d7762e6a89fc8e3d26e8cc9802a8c11ec26bbe31259c0",
+    "security/zap_auth.js": "eca992457929eb71fc1e79b7a2a50c136973418be9327f27dbb9d6f53fdc8794",
+    ".github/workflows/ci.yml": "75d7ccb80e947c2e42956297f327fd5dc861c840f6ee7e9b3193980aa5aa7f32",
     "go.mod": "208a6d31234e634ff4a601978b698c307524a3019302c24f4b15807d675e18c8",
     "go.sum": "322cd9bfe6bb8af1c7122c923216747b71f45a3de43be731909a8dd7afcf9bbd",
     "Dockerfile": "b28f0d2ff196eed5ba009f0dea6fdf854b43dc544cbb7055ea9c58523ae6518f",
-    "compose.yaml": "9da1843cb695540f2de943baa8803d4c5b385bcea61c628c55a182f11554f5d9",
-    ".dockerignore": "0dc1480e064205a4231bf63864dd9ea8e5c47dbb919236aa56a012cc992acf8f",
-    ".env.example": "32a34a4766b55c818d28f97ef35ccd2a8239d16bd81ea394477b1b818657a418"
+    "compose.yaml": "e0a668c9f760125dd4b9cef054bee331eef0e79c8c842474d6f8293e12722767",
+    ".dockerignore": "1a18b13bb9c26190bd381c1983a65bde3b65cc00a907fe8863aad9966fc13048",
+    ".env.example": "32a34a4766b55c818d28f97ef35ccd2a8239d16bd81ea394477b1b818657a418",
+    ".gitignore": "7515c3ef8813778ef8d40e3692319a762ec8b640848b1672a0f7898035cc5f9c"
   },
   "go": "go version go1.27.5 darwin/arm64",
   "python": "3.13.7",
   "ci": null,
   "status": "passed",
-  "steps": [],
+  "steps": [
+    {
+      "name": "python-tests",
+      "command": [
+        "/opt/homebrew/opt/python@3.13/bin/python3.13",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "status": "passed"
+    },
+    {
+      "name": "format",
+      "command": [
+        "gofmt",
+        "-l",
+        "cmd",
+        "internal"
+      ],
+      "exit_code": 0,
+      "status": "passed"
+    },
+    {
+      "name": "build",
+      "command": [
+        "go",
+        "build",
+        "./cmd/...",
+        "./internal/..."
+      ],
+      "exit_code": 0,
+      "status": "passed"
+    },
+    {
+      "name": "vet",
+      "command": [
+        "go",
+        "vet",
+        "-tags=integration",
+        "./cmd/...",
+        "./internal/..."
+      ],
+      "exit_code": 0,
+      "status": "passed"
+    },
+    {
+      "name": "integration-race",
+      "command": [
+        "go",
+        "test",
+        "-tags=integration",
+        "-race",
+        "-count=1",
+        "-json",
+        "./cmd/...",
+        "./internal/..."
+      ],
+      "exit_code": 0,
+      "status": "passed"
+    }
+  ],
   "artifacts": {
     "format.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "go-tests.jsonl": "29a0aad05f742fe8f60684eca72e9ebd8a7ae6af043caf7425590c615cfc4594"
+    "go-tests.jsonl": "351a32ba9615004fd80e9635a6eeac958a0e228994bfd53b1fc393ed7d99e5b0",
+    "python-tests.txt": "2b8ecfa2d0eaa0c3a778f4c4e1584e80691b32c152727ea4d62ca2176ffea89f"
   },
-  "finished_at": "2026-12-12T11:40:07.522579+00:00"
+  "finished_at": "2026-12-12T14:16:29.822766+00:00"
 }

@@ -100,7 +100,7 @@ def prepare(provision=False, reuse_image=False):
         if exists.strip() != b"1":
             controlled(psql + ['CREATE DATABASE "pugs_support"'])
         if reuse_image:
-            controlled(["docker", "image", "inspect", "pugs-support-app:local"])
+            controlled(["docker", "image", "inspect", os.environ.get("PUGS_APP_IMAGE", "pugs-support-app:local")])
         else:
             controlled(compose + ["build", "--quiet", "migrate"])
         base = compose + ["run", "--rm", "-T", "-e", "PUGS_DATABASE_URL", "migrate"]
@@ -144,7 +144,9 @@ def main():
             if not path.is_absolute():path=ROOT/path
             values=dict(line.split("=",1) for line in path.read_text().splitlines() if line)
             test_path=LOCAL/"test.env"
-            content="PUGS_TEST_DATABASE_URL=postgres://pugs_test_setup:"+values["PUGS_LOCAL_TEST_PASSWORD"]+"@127.0.0.1:5433/pugs_support_test?sslmode=disable\n"
+            port=os.environ.get("PUGS_TEST_PORT","5433")
+            if not port.isdigit() or not 1<=int(port)<=65535:raise ValueError("Invalid test port")
+            content="PUGS_TEST_DATABASE_URL=postgres://pugs_test_setup:"+values["PUGS_LOCAL_TEST_PASSWORD"]+"@127.0.0.1:"+port+"/pugs_support_test?sslmode=disable\n"
             if test_path.exists():
                 require_private(test_path)
                 if test_path.read_text()!=content:raise ValueError("Existing test config differs; refusing overwrite")

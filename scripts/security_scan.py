@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import platform
 import re
+import shlex
 import shutil
 import subprocess
 import sys
@@ -15,6 +16,7 @@ import tarfile
 import urllib.request
 
 from capture_evidence import ROOT,Run,output,private_values,sha256
+from product_scope import GO_PACKAGES, PATHS, product_files, product_history
 
 LOCK=ROOT/"security/tools.lock.json"
 CACHE=ROOT/".local/tools"
@@ -34,7 +36,7 @@ def relative_path(value):
     return path
 
 
-def false_positive_proof(finding,raw,read_source):
+def false_positive_proof(finding,raw,read_source,commit_exists=None):
     """Exempt only exact public references or independently verified source hashes."""
     start=finding.get("StartLine");end=finding.get("EndLine")
     fingerprint=finding.get("Fingerprint")
@@ -47,11 +49,27 @@ def false_positive_proof(finding,raw,read_source):
     line=lines[start-1];rule=finding.get("RuleID");details={}
     if rule=="sourcegraph-access-token":
         pattern=r'\s*"url": "https://(?:go\.googlesource\.com/(?:go|net|text|crypto|sys|sync|vuln)/\+/|github\.com/(?:jackc/(?:pgx|pgproto3)|golang/crypto)/commit/)[a-f0-9]{40}",?\s*'
-        if not re.fullmatch(pattern,line):return None
-        reason="Exact public advisory fix-commit URL, no credentials/query/userinfo"
+        if re.fullmatch(pattern,line):
+            reason="Exact public advisory fix-commit URL, no credentials/query/userinfo"
+        else:
+            filename=relative_path(finding.get("File"))
+            match=re.fullmatch(r'\s*"Commit": "([a-f0-9]{40})",?\s*',line)
+            if (filename is None or filename.parts[:2]!=("docs","evidence") or
+                    not re.fullmatch(r'gitleaks-(tree|history)(-initial)?\.json',filename.name) or
+                    match is None or commit_exists is None):return None
+            try:document=json.loads(raw)
+            except (ValueError,UnicodeError):return None
+            commit=match.group(1)
+            if not isinstance(document,list) or not any(
+                    isinstance(item,dict) and item.get("Commit")==commit and
+                    item.get("RuleID") in ("generic-api-key","sourcegraph-access-token") and
+                    relative_path(item.get("File")) is not None and item.get("Secret")=="REDACTED"
+                    for item in document):return None
+            if not commit_exists(commit):return None
+            reason="Redacted Gitleaks Commit metadata names an existing Git commit object"
     elif rule=="generic-api-key":
         filename=relative_path(finding.get("File"))
-        if filename is None or filename.name!="run-info.json" or filename.parts[:2]!=("docs","evidence"):return None
+        if filename is None or filename.name not in ("run-info.json","manifest.json") or filename.parts[:2]!=("docs","evidence"):return None
         match=re.fullmatch(r'\s*"([^"\\]+)": "([a-f0-9]{64})",?\s*',line)
         if not match:return None
         name,checksum=match.groups()
@@ -67,6 +85,24 @@ def false_positive_proof(finding,raw,read_source):
     else:return None
     return {"fingerprint":fingerprint,"source_sha256":hashlib.sha256(raw).hexdigest(),
             "line_sha256":hashlib.sha256(line.encode()).hexdigest(),"reason":reason,**details}
+
+
+def reviewed_proof(finding,raw,decisions):
+    start=finding.get("StartLine")
+    if not isinstance(start,int) or isinstance(start,bool) or start<1 or start!=finding.get("EndLine"):return None
+    try:lines=raw.decode("utf-8").splitlines()
+    except UnicodeError:return None
+    if start>len(lines):return None
+    checksum=hashlib.sha256(raw).hexdigest()
+    line_checksum=hashlib.sha256(lines[start-1].encode()).hexdigest()
+    for decision in decisions:
+        if (decision.get("fingerprint")==finding.get("Fingerprint") and
+                decision.get("rule")==finding.get("RuleID") and decision.get("file")==finding.get("File") and
+                decision.get("file_sha256")==checksum and decision.get("line_sha256")==line_checksum and
+                isinstance(decision.get("reason"),str) and decision["reason"].strip()):
+            return {"fingerprint":decision["fingerprint"],"source_sha256":checksum,
+                    "line_sha256":line_checksum,"reason":decision["reason"],"reviewed":True}
+    return None
 
 
 def tool(name,lock):
@@ -127,6 +163,8 @@ class Scans:
         self.run=Run(stage,include_runtime=mode!="static",resume=mode=="image")
         self.directory=self.run.directory
         self.lock=json.loads(LOCK.read_text())
+        self.reviewed=json.loads((ROOT/"security/secret-scan-decisions.json").read_text())
+        if not isinstance(self.reviewed,list):raise ValueError("Invalid reviewed decisions")
         self.secrets=private_values()
         self.run.manifest["tools_lock_sha256"]=sha256(LOCK)
 
@@ -142,6 +180,9 @@ class Scans:
         raw=report.read_text() if report.exists() else result.stdout
         report.write_text(self.sanitize(raw))
         status,count=analyze(name,result.returncode,raw)
+        if name.startswith("gitleaks"):
+            (self.directory/(name+".log")).write_text(self.sanitize(result.stderr))
+            if re.search(r"(?:\bERR\b|level=error|fatal:)",result.stderr):status="error"
         self.run.manifest["steps"].append({"name":name,"command":[arg.replace(str(ROOT),".") for arg in args],
                                            "exit_code":result.returncode,"status":status,"findings":count,"report":report.name})
         if status=="error":(self.directory/(name+"-error.log")).write_text(self.sanitize(result.stderr))
@@ -153,10 +194,9 @@ class Scans:
         self.run.manifest["analysis_build_env"]={key:env[key] for key in ("GOOS","GOARCH","CGO_ENABLED")}
         gosec=tool("gosec",self.lock)
         self.run.manifest["gosec_version"]=output(gosec,"-version")
-        self.execute("gosec",[gosec,"-fmt=json","-out="+str(self.directory/"gosec.json"),"./..."],env=env)
-        git_root=Path(output("git","rev-parse","--show-toplevel"));scope=ROOT.relative_to(git_root).as_posix()
-        shallow=output("git","rev-parse","--is-shallow-repository")=="true"
-        self.run.manifest["history"]={"scope":scope,"shallow":shallow,"scoped_commits":int(output("git","rev-list","--count","--all","--","."))}
+        self.execute("gosec",[gosec,"-fmt=json","-out="+str(self.directory/"gosec.json"),*GO_PACKAGES],env=env)
+        self.run.manifest["history"]=product_history(ROOT)
+        git_root=ROOT
         gitleaks=tool("gitleaks",self.lock)
         self.run.manifest["gitleaks_version"]=output(gitleaks,"version")
         staging=ROOT/".local/security-tree/current"
@@ -164,28 +204,37 @@ class Scans:
         import tempfile
         with tempfile.TemporaryDirectory(prefix="source-",dir=staging.parent if staging.parent.exists() else ROOT/".local") as temporary:
             staging=Path(temporary)
-            names=subprocess.check_output(["git","-C",str(git_root),"ls-files","-z","--cached","--others","--exclude-standard","--",scope]).decode().split("\0")
-            for name in filter(None,names):
-                source=git_root/name;relative=source.relative_to(ROOT)
-                if relative.parts[:2]==("docs","evidence"):continue
+            names=product_files(ROOT)
+            self.run.manifest["tree_files"]=[name.as_posix() for name in names]
+            for relative in names:
+                source=ROOT/relative
                 if source.is_symlink():raise ValueError("Source symlink not supported")
                 if source.is_file():
                     destination=staging/relative;destination.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,destination)
-            self.run.manifest["secret_scan_scope"]="non-ignored product files excluding generated docs/evidence; full available product history"
+            self.run.manifest["secret_scan_scope"]="root product allowlist; tree excludes generated reports; full available product history includes reports"
             for label,mode,target,extra,cwd in (("gitleaks-tree","dir",".",[],staging),
-                                                ("gitleaks-history","git",str(git_root),["--log-opts=--all --full-history -- "+scope],ROOT)):
+                                                ("gitleaks-history","git",str(git_root),["--log-opts="+shlex.join(["--all","--full-history","--",*PATHS])],ROOT)):
                 report=self.directory/(label+".json")
                 args=[gitleaks,mode,target,"--redact=100","--no-banner","--report-format=json","--exit-code=1","--report-path="+str(report)]+extra
                 self.execute(label,args,report,cwd=cwd)
                 self.public_reference_retest(label,args,report,cwd,staging,git_root)
-        if shallow:self.run.manifest["steps"].append({"name":"complete-history","status":"error","exit_code":1})
         govuln=tool("govulncheck",self.lock)
         self.run.manifest["govulncheck_version"]=output(govuln,"-version")
-        self.execute("govulncheck-source",[govuln,"-json","./..."],env=env)
+        self.execute("govulncheck-source",[govuln,"-json",*GO_PACKAGES],env=env)
 
     def public_reference_retest(self,label,args,report,cwd,staging,git_root):
         if self.run.manifest["steps"][-1]["status"]!="findings":return
-        proofs=[];cache={}
+        proofs=[];cache={};commits={}
+
+        def commit_exists(commit):
+            if not re.fullmatch(r"[a-f0-9]{40}",commit):return False
+            if commit not in commits:
+                try:
+                    commits[commit]=subprocess.check_output(
+                        ["git","cat-file","-t",commit],cwd=git_root,timeout=60,
+                        stderr=subprocess.DEVNULL).strip()==b"commit"
+                except (OSError,subprocess.SubprocessError):commits[commit]=False
+            return commits[commit]
         for finding in json.loads(report.read_text()):
             if finding.get("RuleID") not in ("sourcegraph-access-token","generic-api-key"):continue
             tree=label.endswith("tree");commit=finding.get("Commit","")
@@ -206,7 +255,8 @@ class Scans:
 
             raw=read_source(finding.get("File"))
             if raw is None:continue
-            proof=false_positive_proof(finding,raw,read_source)
+            proof=(false_positive_proof(finding,raw,read_source,commit_exists) or
+                   reviewed_proof(finding,raw,getattr(self,"reviewed",[])))
             if proof:proofs.append(proof)
         if not proofs:return
         report.rename(self.directory/(label+"-initial.json"))
@@ -232,6 +282,9 @@ class Scans:
         states=[step["status"] for step in self.run.manifest["steps"] if not step.get("superseded_by")]
         status="error" if not states or "error" in states else ("findings" if "findings" in states else "passed")
         status=self.run.finish(status)
+        for step in self.run.manifest["steps"]:
+            if not step.get("superseded_by"):
+                print(step["name"]+": "+step["status"]+"; findings="+str(step.get("findings",0))+"; report="+str(step.get("report","n/a")))
         print(status.upper()+": "+self.directory.relative_to(ROOT).as_posix())
         return {"passed":0,"findings":2,"error":1}[status]
 

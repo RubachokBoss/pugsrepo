@@ -1,510 +1,510 @@
-{"Time":"2026-12-12T14:39:24.625652+03:00","Action":"start","Package":"pugs-support/cmd/server"}
-{"Time":"2026-12-12T14:39:24.626127+03:00","Action":"start","Package":"pugs-support/cmd/supportctl"}
-{"Time":"2026-12-12T14:39:24.626206+03:00","Action":"output","Package":"pugs-support/cmd/supportctl","Output":"?   \tpugs-support/cmd/supportctl\t[no test files]\n"}
-{"Time":"2026-12-12T14:39:24.626274+03:00","Action":"skip","Package":"pugs-support/cmd/supportctl","Elapsed":0}
-{"Time":"2026-12-12T14:39:24.626323+03:00","Action":"start","Package":"pugs-support/internal/auth"}
-{"Time":"2026-12-12T14:39:24.626509+03:00","Action":"start","Package":"pugs-support/internal/config"}
-{"Time":"2026-12-12T14:39:25.036898+03:00","Action":"start","Package":"pugs-support/internal/httpapi"}
-{"Time":"2026-12-12T14:39:25.037051+03:00","Action":"start","Package":"pugs-support/internal/ratelimit"}
-{"Time":"2026-12-12T14:39:25.088435+03:00","Action":"start","Package":"pugs-support/internal/store/postgres"}
-{"Time":"2026-12-12T14:39:25.088527+03:00","Action":"start","Package":"pugs-support/internal/support"}
-{"Time":"2026-12-12T14:39:25.088645+03:00","Action":"start","Package":"pugs-support/internal/testutil"}
-{"Time":"2026-12-12T14:39:25.910277+03:00","Action":"run","Package":"pugs-support/internal/auth","Test":"TestCredentialValidation"}
-{"Time":"2026-12-12T14:39:25.910538+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestCredentialValidation","Output":"=== RUN   TestCredentialValidation\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.910581+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestCredentialValidation","Output":"--- PASS: TestCredentialValidation (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.9106+03:00","Action":"pass","Package":"pugs-support/internal/auth","Test":"TestCredentialValidation","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.910612+03:00","Action":"run","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification"}
-{"Time":"2026-12-12T14:39:25.910621+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification","Output":"=== RUN   TestPasswordHashCostAndVerification\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927173+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow"}
-{"Time":"2026-12-12T14:39:25.927341+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow","Output":"=== RUN   TestSlidingWindow\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927376+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/5"}
-{"Time":"2026-12-12T14:39:25.927388+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/5","Output":"=== RUN   TestSlidingWindow/5\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927404+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/5","Output":"--- PASS: TestSlidingWindow/5 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927416+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/5","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.92744+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/30"}
-{"Time":"2026-12-12T14:39:25.92745+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/30","Output":"=== RUN   TestSlidingWindow/30\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927461+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/30","Output":"--- PASS: TestSlidingWindow/30 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927502+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/30","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.927526+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow","Output":"--- PASS: TestSlidingWindow (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927565+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.927574+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestBoundedKeysAndEviction"}
-{"Time":"2026-12-12T14:39:25.927591+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestBoundedKeysAndEviction","Output":"=== RUN   TestBoundedKeysAndEviction\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927601+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestBoundedKeysAndEviction","Output":"--- PASS: TestBoundedKeysAndEviction (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.927609+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestBoundedKeysAndEviction","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.927617+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestConcurrentQuota"}
-{"Time":"2026-12-12T14:39:25.927625+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestConcurrentQuota","Output":"=== RUN   TestConcurrentQuota\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.934559+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestConcurrentQuota","Output":"--- PASS: TestConcurrentQuota (0.01s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.934639+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestConcurrentQuota","Elapsed":0.01}
-{"Time":"2026-12-12T14:39:25.934944+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Output":"PASS\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935005+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestCursorStrictness"}
-{"Time":"2026-12-12T14:39:25.935043+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestCursorStrictness","Output":"=== RUN   TestCursorStrictness\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935054+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestCursorStrictness","Output":"--- PASS: TestCursorStrictness (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.93506+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestCursorStrictness","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935069+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix"}
-{"Time":"2026-12-12T14:39:25.935076+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix","Output":"=== RUN   TestACLMatrix\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935084+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-new"}
-{"Time":"2026-12-12T14:39:25.93509+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-new","Output":"=== RUN   TestACLMatrix/ACL-01-new\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935097+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-new","Output":"--- PASS: TestACLMatrix/ACL-01-new (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935105+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-new","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935126+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-work"}
-{"Time":"2026-12-12T14:39:25.935133+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-work","Output":"=== RUN   TestACLMatrix/ACL-01-work\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.93514+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-work","Output":"--- PASS: TestACLMatrix/ACL-01-work (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935146+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-work","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935164+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-02"}
-{"Time":"2026-12-12T14:39:25.93517+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-02","Output":"=== RUN   TestACLMatrix/ACL-02\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935176+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-02","Output":"--- PASS: TestACLMatrix/ACL-02 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935181+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-02","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935186+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-03"}
-{"Time":"2026-12-12T14:39:25.935191+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-03","Output":"=== RUN   TestACLMatrix/ACL-03\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935197+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-03","Output":"--- PASS: TestACLMatrix/ACL-03 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935202+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-03","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935207+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-04"}
-{"Time":"2026-12-12T14:39:25.935212+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-04","Output":"=== RUN   TestACLMatrix/ACL-04\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935218+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-04","Output":"--- PASS: TestACLMatrix/ACL-04 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935223+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-04","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935233+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-05"}
-{"Time":"2026-12-12T14:39:25.935238+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-05","Output":"=== RUN   TestACLMatrix/ACL-05\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935244+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-05","Output":"--- PASS: TestACLMatrix/ACL-05 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935249+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-05","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935254+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-06"}
-{"Time":"2026-12-12T14:39:25.935259+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-06","Output":"=== RUN   TestACLMatrix/ACL-06\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935265+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-06","Output":"--- PASS: TestACLMatrix/ACL-06 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.93527+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-06","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935275+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07"}
-{"Time":"2026-12-12T14:39:25.93528+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07","Output":"=== RUN   TestACLMatrix/ACL-07\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.93529+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07","Output":"--- PASS: TestACLMatrix/ACL-07 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935296+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935308+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07-closed"}
-{"Time":"2026-12-12T14:39:25.935313+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07-closed","Output":"=== RUN   TestACLMatrix/ACL-07-closed\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935319+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07-closed","Output":"--- PASS: TestACLMatrix/ACL-07-closed (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935325+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07-closed","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.93533+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-08"}
-{"Time":"2026-12-12T14:39:25.935334+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-08","Output":"=== RUN   TestACLMatrix/ACL-08\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.93534+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-08","Output":"--- PASS: TestACLMatrix/ACL-08 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935346+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-08","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935351+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-09"}
-{"Time":"2026-12-12T14:39:25.935356+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-09","Output":"=== RUN   TestACLMatrix/ACL-09\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935361+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-09","Output":"--- PASS: TestACLMatrix/ACL-09 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935372+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-09","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935378+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-role"}
-{"Time":"2026-12-12T14:39:25.935383+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-role","Output":"=== RUN   TestACLMatrix/unknown-role\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935389+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-role","Output":"--- PASS: TestACLMatrix/unknown-role (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935394+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-role","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.935399+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-state"}
-{"Time":"2026-12-12T14:39:25.935404+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-state","Output":"=== RUN   TestACLMatrix/unknown-state\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935411+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-state","Output":"--- PASS: TestACLMatrix/unknown-state (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935417+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-state","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.939436+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration"}
-{"Time":"2026-12-12T14:39:25.942678+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration","Output":"=== RUN   TestConfiguration\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942729+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/default"}
-{"Time":"2026-12-12T14:39:25.942742+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/default","Output":"=== RUN   TestConfiguration/default\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.935422+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix","Output":"--- PASS: TestACLMatrix (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942803+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.942817+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority"}
-{"Time":"2026-12-12T14:39:25.942825+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority","Output":"=== RUN   TestTransitionsAndErrorPriority\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942843+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-02"}
-{"Time":"2026-12-12T14:39:25.942853+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-02","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-02\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942867+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-02","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-02 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942878+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-02","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.942896+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-03"}
-{"Time":"2026-12-12T14:39:25.942903+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-03","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-03\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.94291+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-03","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-03 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942917+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-03","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.942923+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-author"}
-{"Time":"2026-12-12T14:39:25.94293+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-author","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-04-author\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942963+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-author","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-04-author (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942973+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-author","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.942981+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-assignee"}
-{"Time":"2026-12-12T14:39:25.942987+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-assignee","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-04-assignee\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.942996+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-assignee","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-04-assignee (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.943015+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-assignee","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.943021+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-05"}
-{"Time":"2026-12-12T14:39:25.943035+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-05","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-05\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.943042+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-05","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-05 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.943048+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-05","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.946825+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-06"}
-{"Time":"2026-12-12T14:39:25.947936+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-06","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-06\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948063+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-06","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-06 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948122+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-06","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.948154+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-07"}
-{"Time":"2026-12-12T14:39:25.948162+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-07","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-07\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948171+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-07","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-07 (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948185+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-07","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.948199+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-close"}
-{"Time":"2026-12-12T14:39:25.948234+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-close","Output":"=== RUN   TestTransitionsAndErrorPriority/repeated-close\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948244+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-close","Output":"--- PASS: TestTransitionsAndErrorPriority/repeated-close (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948267+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-close","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.948274+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-reopen"}
-{"Time":"2026-12-12T14:39:25.948281+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-reopen","Output":"=== RUN   TestTransitionsAndErrorPriority/repeated-reopen\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948288+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-reopen","Output":"--- PASS: TestTransitionsAndErrorPriority/repeated-reopen (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948309+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-reopen","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.948316+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/specialist-reopen"}
-{"Time":"2026-12-12T14:39:25.948352+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/specialist-reopen","Output":"=== RUN   TestTransitionsAndErrorPriority/specialist-reopen\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.94836+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/specialist-reopen","Output":"--- PASS: TestTransitionsAndErrorPriority/specialist-reopen (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948367+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/specialist-reopen","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.948396+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/closed-transfer"}
-{"Time":"2026-12-12T14:39:25.948403+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/closed-transfer","Output":"=== RUN   TestTransitionsAndErrorPriority/closed-transfer\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948415+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/closed-transfer","Output":"--- PASS: TestTransitionsAndErrorPriority/closed-transfer (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948442+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/closed-transfer","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.948451+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-transfer"}
-{"Time":"2026-12-12T14:39:25.948457+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-transfer","Output":"=== RUN   TestTransitionsAndErrorPriority/author-transfer\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948464+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-transfer","Output":"--- PASS: TestTransitionsAndErrorPriority/author-transfer (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948478+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-transfer","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.948514+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-claim"}
-{"Time":"2026-12-12T14:39:25.948522+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-claim","Output":"=== RUN   TestTransitionsAndErrorPriority/author-claim\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948529+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-claim","Output":"--- PASS: TestTransitionsAndErrorPriority/author-claim (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.94856+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-claim","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.948567+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/deny-default"}
-{"Time":"2026-12-12T14:39:25.948608+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/deny-default","Output":"=== RUN   TestTransitionsAndErrorPriority/deny-default\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.948616+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/deny-default","Output":"--- PASS: TestTransitionsAndErrorPriority/deny-default (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.950461+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/deny-default","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.951041+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority","Output":"--- PASS: TestTransitionsAndErrorPriority (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.951367+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.951661+03:00","Action":"output","Package":"pugs-support/internal/support","Output":"PASS\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.958363+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/default","Output":"--- PASS: TestConfiguration/default (0.02s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.958739+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/default","Elapsed":0.02}
-{"Time":"2026-12-12T14:39:25.958931+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/container"}
-{"Time":"2026-12-12T14:39:25.959036+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/container","Output":"=== RUN   TestConfiguration/container\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959089+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/container","Output":"--- PASS: TestConfiguration/container (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959111+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/container","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.959121+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-loopback"}
-{"Time":"2026-12-12T14:39:25.959127+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-loopback","Output":"=== RUN   TestConfiguration/ipv6-loopback\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959139+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-loopback","Output":"--- PASS: TestConfiguration/ipv6-loopback (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959212+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-loopback","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.95922+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/local-db"}
-{"Time":"2026-12-12T14:39:25.959225+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/local-db","Output":"=== RUN   TestConfiguration/local-db\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959233+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/local-db","Output":"--- PASS: TestConfiguration/local-db (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959283+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/local-db","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.959322+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/required"}
-{"Time":"2026-12-12T14:39:25.959332+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/required","Output":"=== RUN   TestConfiguration/required\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959362+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/required","Output":"--- PASS: TestConfiguration/required (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.95937+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/required","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.959383+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/bad-url"}
-{"Time":"2026-12-12T14:39:25.959395+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/bad-url","Output":"=== RUN   TestConfiguration/bad-url\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959432+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/bad-url","Output":"--- PASS: TestConfiguration/bad-url (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959439+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/bad-url","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.959445+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/scheme"}
-{"Time":"2026-12-12T14:39:25.959474+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/scheme","Output":"=== RUN   TestConfiguration/scheme\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959481+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/scheme","Output":"--- PASS: TestConfiguration/scheme (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959515+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/scheme","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.959522+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/external-db"}
-{"Time":"2026-12-12T14:39:25.959552+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/external-db","Output":"=== RUN   TestConfiguration/external-db\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959559+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/external-db","Output":"--- PASS: TestConfiguration/external-db (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.959565+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/external-db","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.960046+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-password"}
-{"Time":"2026-12-12T14:39:25.960321+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-password","Output":"=== RUN   TestConfiguration/missing-password\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.961819+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-password","Output":"--- PASS: TestConfiguration/missing-password (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.96183+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-password","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.96186+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-database"}
-{"Time":"2026-12-12T14:39:25.961867+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-database","Output":"=== RUN   TestConfiguration/missing-database\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.961874+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-database","Output":"--- PASS: TestConfiguration/missing-database (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.961882+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-database","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.961936+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-ssl"}
-{"Time":"2026-12-12T14:39:25.961965+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-ssl","Output":"=== RUN   TestConfiguration/missing-ssl\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.961974+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-ssl","Output":"--- PASS: TestConfiguration/missing-ssl (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.961989+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-ssl","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.962074+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/unsafe-ssl-fallback"}
-{"Time":"2026-12-12T14:39:25.962109+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/unsafe-ssl-fallback","Output":"=== RUN   TestConfiguration/unsafe-ssl-fallback\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.962117+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/unsafe-ssl-fallback","Output":"--- PASS: TestConfiguration/unsafe-ssl-fallback (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.962149+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/unsafe-ssl-fallback","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.962157+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/duplicate-option"}
-{"Time":"2026-12-12T14:39:25.96218+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/duplicate-option","Output":"=== RUN   TestConfiguration/duplicate-option\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963549+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/duplicate-option","Output":"--- PASS: TestConfiguration/duplicate-option (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963567+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/duplicate-option","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.963586+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/unknown-option"}
-{"Time":"2026-12-12T14:39:25.963593+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/unknown-option","Output":"=== RUN   TestConfiguration/unknown-option\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.9636+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/unknown-option","Output":"--- PASS: TestConfiguration/unknown-option (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963629+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/unknown-option","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.963636+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/fragment"}
-{"Time":"2026-12-12T14:39:25.963662+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/fragment","Output":"=== RUN   TestConfiguration/fragment\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963669+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/fragment","Output":"--- PASS: TestConfiguration/fragment (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963695+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/fragment","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.963701+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/public-bind"}
-{"Time":"2026-12-12T14:39:25.963707+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/public-bind","Output":"=== RUN   TestConfiguration/public-bind\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963735+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/public-bind","Output":"--- PASS: TestConfiguration/public-bind (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963741+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/public-bind","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.963747+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/implicit-wildcard"}
-{"Time":"2026-12-12T14:39:25.963773+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/implicit-wildcard","Output":"=== RUN   TestConfiguration/implicit-wildcard\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.96378+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/implicit-wildcard","Output":"--- PASS: TestConfiguration/implicit-wildcard (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963826+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/implicit-wildcard","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.963832+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-wildcard"}
-{"Time":"2026-12-12T14:39:25.963862+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-wildcard","Output":"=== RUN   TestConfiguration/ipv6-wildcard\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.96387+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-wildcard","Output":"--- PASS: TestConfiguration/ipv6-wildcard (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.963901+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-wildcard","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.963938+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/zero-port"}
-{"Time":"2026-12-12T14:39:25.964699+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/zero-port","Output":"=== RUN   TestConfiguration/zero-port\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.964929+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/zero-port","Output":"--- PASS: TestConfiguration/zero-port (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.96494+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/zero-port","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.964981+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/invalid-port"}
-{"Time":"2026-12-12T14:39:25.964988+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/invalid-port","Output":"=== RUN   TestConfiguration/invalid-port\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.964995+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/invalid-port","Output":"--- PASS: TestConfiguration/invalid-port (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.965021+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/invalid-port","Elapsed":0}
-{"Time":"2026-12-12T14:39:25.965028+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration","Output":"--- PASS: TestConfiguration (0.03s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.965063+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration","Elapsed":0.03}
-{"Time":"2026-12-12T14:39:25.965073+03:00","Action":"output","Package":"pugs-support/internal/config","Output":"PASS\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.992158+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestPostgresHTTPAPI"}
-{"Time":"2026-12-12T14:39:25.992335+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestPostgresHTTPAPI","Output":"=== RUN   TestPostgresHTTPAPI\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.992375+03:00","Action":"run","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed"}
-{"Time":"2026-12-12T14:39:25.992397+03:00","Action":"output","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed","Output":"=== RUN   TestMissingDatabaseFailsClosed\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.993803+03:00","Action":"output","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed","Output":"time=2026-12-12T14:39:25.993+03:00 level=ERROR msg=\"server configuration invalid\"\n"}
-{"Time":"2026-12-12T14:39:25.995978+03:00","Action":"output","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed","Output":"--- PASS: TestMissingDatabaseFailsClosed (0.01s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:25.996031+03:00","Action":"pass","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed","Elapsed":0.01}
-{"Time":"2026-12-12T14:39:25.996044+03:00","Action":"output","Package":"pugs-support/cmd/server","Output":"PASS\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:26.01939+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference"}
-{"Time":"2026-12-12T14:39:26.019456+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:26.019717+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Output":"    concurrent_notes_integration_test.go:17: H1: hiding note text suffices; H2: shared hidden counters/version or inconsistent concurrent snapshot may still expose notes. Separate concurrency experiment, not sequential CHECK-NOTES.\n"}
-{"Time":"2026-12-12T14:39:26.019786+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot"}
-{"Time":"2026-12-12T14:39:26.01986+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:26.044586+03:00","Action":"run","Package":"pugs-support/internal/testutil","Test":"TestPostgresHarnessSafety"}
-{"Time":"2026-12-12T14:39:26.044689+03:00","Action":"output","Package":"pugs-support/internal/testutil","Test":"TestPostgresHarnessSafety","Output":"=== RUN   TestPostgresHarnessSafety\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:26.426507+03:00","Action":"output","Package":"pugs-support/internal/testutil","Test":"TestPostgresHarnessSafety","Output":"--- PASS: TestPostgresHarnessSafety (0.38s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:26.426601+03:00","Action":"pass","Package":"pugs-support/internal/testutil","Test":"TestPostgresHarnessSafety","Elapsed":0.38}
-{"Time":"2026-12-12T14:39:26.42662+03:00","Action":"output","Package":"pugs-support/internal/testutil","Output":"PASS\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:26.935797+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Output":"ok  \tpugs-support/internal/ratelimit\t1.899s\n"}
-{"Time":"2026-12-12T14:39:26.93589+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Elapsed":1.899}
-{"Time":"2026-12-12T14:39:26.942731+03:00","Action":"output","Package":"pugs-support/internal/support","Output":"ok  \tpugs-support/internal/support\t1.854s\n"}
-{"Time":"2026-12-12T14:39:26.942796+03:00","Action":"pass","Package":"pugs-support/internal/support","Elapsed":1.854}
-{"Time":"2026-12-12T14:39:26.962789+03:00","Action":"output","Package":"pugs-support/internal/config","Output":"ok  \tpugs-support/internal/config\t2.336s\n"}
-{"Time":"2026-12-12T14:39:26.962904+03:00","Action":"pass","Package":"pugs-support/internal/config","Elapsed":2.336}
-{"Time":"2026-12-12T14:39:27.002872+03:00","Action":"output","Package":"pugs-support/cmd/server","Output":"ok  \tpugs-support/cmd/server\t2.377s\n"}
-{"Time":"2026-12-12T14:39:27.002997+03:00","Action":"pass","Package":"pugs-support/cmd/server","Elapsed":2.377}
-{"Time":"2026-12-12T14:39:27.219959+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot","Output":"    concurrent_notes_integration_test.go:140: barrier trace: note_before_snapshot; 3 notes committed while read controlled at before_snapshot; identical page/cursor; complete traversal=50; old public revision accepted\n"}
-{"Time":"2026-12-12T14:39:27.324023+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot (1.30s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:27.324166+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot","Elapsed":1.3}
-{"Time":"2026-12-12T14:39:27.324199+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note"}
-{"Time":"2026-12-12T14:39:27.326447+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:27.439475+03:00","Action":"output","Package":"pugs-support/internal/testutil","Output":"ok  \tpugs-support/internal/testutil\t2.351s\n"}
-{"Time":"2026-12-12T14:39:27.439886+03:00","Action":"pass","Package":"pugs-support/internal/testutil","Elapsed":2.351}
-{"Time":"2026-12-12T14:39:29.307606+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note","Output":"    concurrent_notes_integration_test.go:140: barrier trace: snapshot_before_note; 3 notes committed while read controlled at after_snapshot; identical page/cursor; complete traversal=50; old public revision accepted\n"}
-{"Time":"2026-12-12T14:39:29.432287+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note (2.11s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:29.432379+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note","Elapsed":2.11}
-{"Time":"2026-12-12T14:39:29.43241+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author"}
-{"Time":"2026-12-12T14:39:29.432432+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/50/note_before_author\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:30.952957+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author","Output":"    concurrent_notes_integration_test.go:156: barrier trace: append_note locked -\u003e append_public confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:31.041164+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/50/note_before_author (1.61s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:31.041269+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author","Elapsed":1.61}
-{"Time":"2026-12-12T14:39:31.041306+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note"}
-{"Time":"2026-12-12T14:39:31.04209+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/50/author_before_note\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:32.333074+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note","Output":"    concurrent_notes_integration_test.go:161: barrier trace: append_public locked -\u003e append_note confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:32.459064+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/50/author_before_note (1.42s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:32.459158+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note","Elapsed":1.42}
-{"Time":"2026-12-12T14:39:32.459201+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot"}
-{"Time":"2026-12-12T14:39:32.459217+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:33.028937+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot","Output":"    concurrent_notes_integration_test.go:140: barrier trace: note_before_snapshot; 3 notes committed while read controlled at before_snapshot; identical page/cursor; complete traversal=51; old public revision accepted\n"}
-{"Time":"2026-12-12T14:39:33.069245+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot (0.61s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:33.069349+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot","Elapsed":0.61}
-{"Time":"2026-12-12T14:39:33.069373+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note"}
-{"Time":"2026-12-12T14:39:33.069383+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:33.556595+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note","Output":"    concurrent_notes_integration_test.go:140: barrier trace: snapshot_before_note; 3 notes committed while read controlled at after_snapshot; identical page/cursor; complete traversal=51; old public revision accepted\n"}
-{"Time":"2026-12-12T14:39:33.597979+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note (0.53s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:33.598069+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note","Elapsed":0.53}
-{"Time":"2026-12-12T14:39:33.598092+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author"}
-{"Time":"2026-12-12T14:39:33.598103+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/51/note_before_author\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:33.998654+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author","Output":"    concurrent_notes_integration_test.go:156: barrier trace: append_note locked -\u003e append_public confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:34.056198+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/51/note_before_author (0.45s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.056374+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author","Elapsed":0.45}
-{"Time":"2026-12-12T14:39:34.05642+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note"}
-{"Time":"2026-12-12T14:39:34.05644+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/51/author_before_note\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.399497+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note","Output":"    concurrent_notes_integration_test.go:161: barrier trace: append_public locked -\u003e append_note confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:34.451507+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/51/author_before_note (0.40s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.451612+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note","Elapsed":0.4}
-{"Time":"2026-12-12T14:39:34.451628+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Output":"    concurrent_notes_integration_test.go:186: Limit: targeted interleavings only, not all timing side channels/future APIs. Release coverage must include this experiment separately from CHECK-NOTES.\n"}
-{"Time":"2026-12-12T14:39:34.451657+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference (8.43s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.45167+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Elapsed":8.43}
-{"Time":"2026-12-12T14:39:34.451707+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCreateAtomic"}
-{"Time":"2026-12-12T14:39:34.451726+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCreateAtomic","Output":"=== RUN   TestPostgresCreateAtomic\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.554329+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCreateAtomic","Output":"--- PASS: TestPostgresCreateAtomic (0.10s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.5545+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCreateAtomic","Elapsed":0.1}
-{"Time":"2026-12-12T14:39:34.554529+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresTestHooks"}
-{"Time":"2026-12-12T14:39:34.55454+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresTestHooks","Output":"=== RUN   TestPostgresTestHooks\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.581367+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresTestHooks","Output":"--- PASS: TestPostgresTestHooks (0.03s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.581515+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresTestHooks","Elapsed":0.03}
-{"Time":"2026-12-12T14:39:34.581615+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresLifecycle"}
-{"Time":"2026-12-12T14:39:34.581665+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresLifecycle","Output":"=== RUN   TestPostgresLifecycle\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.721987+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification","Output":"    password_test.go:48: Argon2id 64MiB/3/1: elapsed=3.569769625s allocated_bytes=67116832 (Go TotalAlloc delta, not RSS/DoS guarantee)\n"}
-{"Time":"2026-12-12T14:39:34.74274+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresLifecycle","Output":"--- PASS: TestPostgresLifecycle (0.16s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:34.742841+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresLifecycle","Elapsed":0.16}
-{"Time":"2026-12-12T14:39:34.742987+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresACL"}
-{"Time":"2026-12-12T14:39:34.743004+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresACL","Output":"=== RUN   TestPostgresACL\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:35.1735+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresACL","Output":"--- PASS: TestPostgresACL (0.43s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:35.173604+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresACL","Elapsed":0.43}
-{"Time":"2026-12-12T14:39:35.173631+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresMigration"}
-{"Time":"2026-12-12T14:39:35.173643+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresMigration","Output":"=== RUN   TestPostgresMigration\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:35.271993+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresMigration","Output":"--- PASS: TestPostgresMigration (0.10s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:35.272073+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresMigration","Elapsed":0.1}
-{"Time":"2026-12-12T14:39:35.272099+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRuntimePrivileges"}
-{"Time":"2026-12-12T14:39:35.27211+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRuntimePrivileges","Output":"=== RUN   TestPostgresRuntimePrivileges\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:35.5567+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRuntimePrivileges","Output":"--- PASS: TestPostgresRuntimePrivileges (0.28s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:35.556848+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRuntimePrivileges","Elapsed":0.28}
-{"Time":"2026-12-12T14:39:35.556989+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection"}
-{"Time":"2026-12-12T14:39:35.557014+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection","Output":"=== RUN   TestPostgresNotesProjection\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:35.870921+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection","Output":"    notes_integration_test.go:91: CHECK-NOTES sequential sanitized baseline_sha256=57a2a20e14e3735a25be05470d52d6ec82d54b414dfd3a940284fe522c5ed38c result_sha256=57a2a20e14e3735a25be05470d52d6ec82d54b414dfd3a940284fe522c5ed38c; 51 public rows; page limits 20/50; 3 notes; equal public projections\n"}
-{"Time":"2026-12-12T14:39:35.92751+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection","Output":"--- PASS: TestPostgresNotesProjection (0.37s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:35.927593+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection","Elapsed":0.37}
-{"Time":"2026-12-12T14:39:35.927629+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPasswordStorage"}
-{"Time":"2026-12-12T14:39:35.927643+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPasswordStorage","Output":"=== RUN   TestPostgresPasswordStorage\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:42.587868+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPasswordStorage","Output":"--- PASS: TestPostgresPasswordStorage (6.66s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:42.588114+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPasswordStorage","Elapsed":6.66}
-{"Time":"2026-12-12T14:39:42.588203+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces"}
-{"Time":"2026-12-12T14:39:42.588295+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces","Output":"=== RUN   TestPostgresRaces\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:42.588352+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward"}
-{"Time":"2026-12-12T14:39:42.588385+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward","Output":"=== RUN   TestPostgresRaces/claim/forward\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:42.858246+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward","Output":"    races_integration_test.go:128: barrier trace: claim locked -\u003e claim confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:42.88666+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward","Output":"--- PASS: TestPostgresRaces/claim/forward (0.30s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:42.887+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward","Elapsed":0.3}
-{"Time":"2026-12-12T14:39:42.887212+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse"}
-{"Time":"2026-12-12T14:39:42.88726+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse","Output":"=== RUN   TestPostgresRaces/claim/reverse\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.058621+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse","Output":"    races_integration_test.go:128: barrier trace: claim locked -\u003e claim confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:43.082541+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse","Output":"--- PASS: TestPostgresRaces/claim/reverse (0.20s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.084596+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse","Elapsed":0.2}
-{"Time":"2026-12-12T14:39:43.084967+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward"}
-{"Time":"2026-12-12T14:39:43.085025+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward","Output":"=== RUN   TestPostgresRaces/note_transfer/forward\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.221849+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward","Output":"    races_integration_test.go:149: barrier trace: append_note locked -\u003e transfer confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:43.2504+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward","Output":"--- PASS: TestPostgresRaces/note_transfer/forward (0.17s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.250505+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward","Elapsed":0.17}
-{"Time":"2026-12-12T14:39:43.250533+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse"}
-{"Time":"2026-12-12T14:39:43.250544+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse","Output":"=== RUN   TestPostgresRaces/note_transfer/reverse\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.382064+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse","Output":"    races_integration_test.go:143: barrier trace: transfer locked -\u003e append_note confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:43.403398+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse","Output":"--- PASS: TestPostgresRaces/note_transfer/reverse (0.15s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.40359+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse","Elapsed":0.15}
-{"Time":"2026-12-12T14:39:43.403657+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward"}
-{"Time":"2026-12-12T14:39:43.403668+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward","Output":"=== RUN   TestPostgresRaces/close_transfer/forward\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.531142+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward","Output":"    races_integration_test.go:165: barrier trace: close locked -\u003e transfer confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:43.55308+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward","Output":"--- PASS: TestPostgresRaces/close_transfer/forward (0.15s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.553378+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward","Elapsed":0.15}
-{"Time":"2026-12-12T14:39:43.553423+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse"}
-{"Time":"2026-12-12T14:39:43.553438+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse","Output":"=== RUN   TestPostgresRaces/close_transfer/reverse\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.695555+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse","Output":"    races_integration_test.go:162: barrier trace: transfer locked -\u003e close confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
-{"Time":"2026-12-12T14:39:43.728045+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse","Output":"--- PASS: TestPostgresRaces/close_transfer/reverse (0.17s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.728137+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse","Elapsed":0.17}
-{"Time":"2026-12-12T14:39:43.728187+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces","Output":"--- PASS: TestPostgresRaces (1.14s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:43.728207+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces","Elapsed":1.14}
-{"Time":"2026-12-12T14:39:43.728218+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPagination"}
-{"Time":"2026-12-12T14:39:43.728229+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPagination","Output":"=== RUN   TestPostgresPagination\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:44.205255+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPagination","Output":"--- PASS: TestPostgresPagination (0.48s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:44.20538+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPagination","Elapsed":0.48}
-{"Time":"2026-12-12T14:39:44.205409+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRollback"}
-{"Time":"2026-12-12T14:39:44.205419+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRollback","Output":"=== RUN   TestPostgresRollback\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:44.383513+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRollback","Output":"--- PASS: TestPostgresRollback (0.18s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:44.383592+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRollback","Elapsed":0.18}
-{"Time":"2026-12-12T14:39:44.383804+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresInputAndDiagnostics"}
-{"Time":"2026-12-12T14:39:44.383856+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresInputAndDiagnostics","Output":"=== RUN   TestPostgresInputAndDiagnostics\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:44.480345+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresInputAndDiagnostics","Output":"--- PASS: TestPostgresInputAndDiagnostics (0.10s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:44.480432+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresInputAndDiagnostics","Elapsed":0.1}
-{"Time":"2026-12-12T14:39:44.480453+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresSessions"}
-{"Time":"2026-12-12T14:39:44.480464+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresSessions","Output":"=== RUN   TestPostgresSessions\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:49.341109+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification","Output":"--- PASS: TestPasswordHashCostAndVerification (23.44s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:49.341274+03:00","Action":"pass","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification","Elapsed":23.44}
-{"Time":"2026-12-12T14:39:49.341295+03:00","Action":"run","Package":"pugs-support/internal/auth","Test":"TestPasswordHashSlots"}
-{"Time":"2026-12-12T14:39:49.341312+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashSlots","Output":"=== RUN   TestPasswordHashSlots\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:52.070138+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashSlots","Output":"--- PASS: TestPasswordHashSlots (2.73s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:52.070392+03:00","Action":"pass","Package":"pugs-support/internal/auth","Test":"TestPasswordHashSlots","Elapsed":2.73}
-{"Time":"2026-12-12T14:39:52.070437+03:00","Action":"output","Package":"pugs-support/internal/auth","Output":"PASS\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:39:53.09964+03:00","Action":"output","Package":"pugs-support/internal/auth","Output":"ok  \tpugs-support/internal/auth\t28.473s\n"}
-{"Time":"2026-12-12T14:39:53.099933+03:00","Action":"pass","Package":"pugs-support/internal/auth","Elapsed":28.473}
-{"Time":"2026-12-12T14:40:00.245911+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresSessions","Output":"--- PASS: TestPostgresSessions (15.77s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:00.24625+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresSessions","Elapsed":15.77}
-{"Time":"2026-12-12T14:40:00.246355+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresClaimTransfer"}
-{"Time":"2026-12-12T14:40:00.246415+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresClaimTransfer","Output":"=== RUN   TestPostgresClaimTransfer\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:00.357018+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresClaimTransfer","Output":"--- PASS: TestPostgresClaimTransfer (0.11s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:00.357604+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresClaimTransfer","Elapsed":0.11}
-{"Time":"2026-12-12T14:40:00.357696+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCloseReopen"}
-{"Time":"2026-12-12T14:40:00.357707+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCloseReopen","Output":"=== RUN   TestPostgresCloseReopen\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:00.460731+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCloseReopen","Output":"--- PASS: TestPostgresCloseReopen (0.10s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:00.46078+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCloseReopen","Elapsed":0.1}
-{"Time":"2026-12-12T14:40:00.460792+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresAppendIsolation"}
-{"Time":"2026-12-12T14:40:00.460805+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresAppendIsolation","Output":"=== RUN   TestPostgresAppendIsolation\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:00.562561+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresAppendIsolation","Output":"--- PASS: TestPostgresAppendIsolation (0.10s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:00.562767+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresAppendIsolation","Elapsed":0.1}
-{"Time":"2026-12-12T14:40:00.562895+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Output":"PASS\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:01.610202+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Output":"ok  \tpugs-support/internal/store/postgres\t36.521s\n"}
-{"Time":"2026-12-12T14:40:01.610296+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Elapsed":36.522}
-{"Time":"2026-12-12T14:40:06.275482+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestPostgresHTTPAPI","Output":"--- PASS: TestPostgresHTTPAPI (40.28s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.275551+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestPostgresHTTPAPI","Elapsed":40.28}
-{"Time":"2026-12-12T14:40:06.275607+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestAPIRecoveryAndSafeDiagnostics"}
-{"Time":"2026-12-12T14:40:06.275638+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestAPIRecoveryAndSafeDiagnostics","Output":"=== RUN   TestAPIRecoveryAndSafeDiagnostics\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.275802+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestAPIRecoveryAndSafeDiagnostics","Output":"--- PASS: TestAPIRecoveryAndSafeDiagnostics (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.275834+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestAPIRecoveryAndSafeDiagnostics","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.275846+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestHealthContract"}
-{"Time":"2026-12-12T14:40:06.275854+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestHealthContract","Output":"=== RUN   TestHealthContract\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.278607+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestHealthContract","Output":"--- PASS: TestHealthContract (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.278664+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestHealthContract","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.278684+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting"}
-{"Time":"2026-12-12T14:40:06.278691+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting","Output":"=== RUN   TestRouting\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.27879+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/"}
-{"Time":"2026-12-12T14:40:06.278823+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/","Output":"=== RUN   TestRouting/GET/\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.279433+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/","Output":"--- PASS: TestRouting/GET/ (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.279442+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.279457+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/tickets"}
-{"Time":"2026-12-12T14:40:06.279463+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/tickets","Output":"=== RUN   TestRouting/GET/tickets\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.279721+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/tickets","Output":"--- PASS: TestRouting/GET/tickets (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.279774+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/tickets","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.279853+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/"}
-{"Time":"2026-12-12T14:40:06.279865+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/","Output":"=== RUN   TestRouting/GET/healthz/\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.28006+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/","Output":"--- PASS: TestRouting/GET/healthz/ (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.280077+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.280088+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/extra"}
-{"Time":"2026-12-12T14:40:06.280094+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/extra","Output":"=== RUN   TestRouting/GET/healthz/extra\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.280318+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/extra","Output":"--- PASS: TestRouting/GET/healthz/extra (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.280327+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/extra","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.280334+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET//healthz"}
-{"Time":"2026-12-12T14:40:06.280338+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET//healthz","Output":"=== RUN   TestRouting/GET//healthz\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.280632+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET//healthz","Output":"--- PASS: TestRouting/GET//healthz (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.280713+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET//healthz","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.280728+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/other/../healthz"}
-{"Time":"2026-12-12T14:40:06.280737+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/other/../healthz","Output":"=== RUN   TestRouting/GET/other/../healthz\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.281205+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/other/../healthz","Output":"--- PASS: TestRouting/GET/other/../healthz (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.281246+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/other/../healthz","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.281259+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/tickets"}
-{"Time":"2026-12-12T14:40:06.281268+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/tickets","Output":"=== RUN   TestRouting/POST/tickets\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.281549+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/tickets","Output":"--- PASS: TestRouting/POST/tickets (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.281607+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/tickets","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.28166+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/healthz"}
-{"Time":"2026-12-12T14:40:06.281679+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/healthz","Output":"=== RUN   TestRouting/POST/healthz\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.281887+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/healthz","Output":"--- PASS: TestRouting/POST/healthz (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.281905+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/healthz","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.281919+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PUT/healthz"}
-{"Time":"2026-12-12T14:40:06.281926+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PUT/healthz","Output":"=== RUN   TestRouting/PUT/healthz\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.282355+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PUT/healthz","Output":"--- PASS: TestRouting/PUT/healthz (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.282364+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PUT/healthz","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.282378+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/DELETE/healthz"}
-{"Time":"2026-12-12T14:40:06.282384+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/DELETE/healthz","Output":"=== RUN   TestRouting/DELETE/healthz\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.282675+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/DELETE/healthz","Output":"--- PASS: TestRouting/DELETE/healthz (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.282689+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/DELETE/healthz","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.282697+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PATCH/healthz"}
-{"Time":"2026-12-12T14:40:06.282702+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PATCH/healthz","Output":"=== RUN   TestRouting/PATCH/healthz\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.283353+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PATCH/healthz","Output":"--- PASS: TestRouting/PATCH/healthz (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.283362+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PATCH/healthz","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.283368+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/OPTIONS/healthz"}
-{"Time":"2026-12-12T14:40:06.283372+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/OPTIONS/healthz","Output":"=== RUN   TestRouting/OPTIONS/healthz\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.283598+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/OPTIONS/healthz","Output":"--- PASS: TestRouting/OPTIONS/healthz (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.283608+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/OPTIONS/healthz","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.283751+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting","Output":"--- PASS: TestRouting (0.01s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.283759+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting","Elapsed":0.01}
-{"Time":"2026-12-12T14:40:06.283775+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestParallelHealth"}
-{"Time":"2026-12-12T14:40:06.283781+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestParallelHealth","Output":"=== RUN   TestParallelHealth\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.295148+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestParallelHealth","Output":"--- PASS: TestParallelHealth (0.01s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.295182+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestParallelHealth","Elapsed":0.01}
-{"Time":"2026-12-12T14:40:06.295199+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestStrictJSON"}
-{"Time":"2026-12-12T14:40:06.295204+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestStrictJSON","Output":"=== RUN   TestStrictJSON\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.295643+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestStrictJSON","Output":"--- PASS: TestStrictJSON (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.295662+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestStrictJSON","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.295697+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestBodyBoundary"}
-{"Time":"2026-12-12T14:40:06.295703+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestBodyBoundary","Output":"=== RUN   TestBodyBoundary\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.296606+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestBodyBoundary","Output":"--- PASS: TestBodyBoundary (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.296617+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestBodyBoundary","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.296623+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestQueryAndMediaTypes"}
-{"Time":"2026-12-12T14:40:06.296628+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestQueryAndMediaTypes","Output":"=== RUN   TestQueryAndMediaTypes\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.296856+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestQueryAndMediaTypes","Output":"--- PASS: TestQueryAndMediaTypes (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.296871+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestQueryAndMediaTypes","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.296879+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestUnicodeTextBounds"}
-{"Time":"2026-12-12T14:40:06.296884+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestUnicodeTextBounds","Output":"=== RUN   TestUnicodeTextBounds\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.297032+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestUnicodeTextBounds","Output":"--- PASS: TestUnicodeTextBounds (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.297274+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestUnicodeTextBounds","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.297297+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestNoBodyAndUUID"}
-{"Time":"2026-12-12T14:40:06.297302+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestNoBodyAndUUID","Output":"=== RUN   TestNoBodyAndUUID\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.297345+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestNoBodyAndUUID","Output":"--- PASS: TestNoBodyAndUUID (0.00s)\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:06.297406+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestNoBodyAndUUID","Elapsed":0}
-{"Time":"2026-12-12T14:40:06.297419+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Output":"PASS\n","OutputType":"frame"}
-{"Time":"2026-12-12T14:40:07.32874+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Output":"ok  \tpugs-support/internal/httpapi\t42.291s\n"}
-{"Time":"2026-12-12T14:40:07.328887+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Elapsed":42.292}
+{"Time":"2026-12-12T17:15:39.027855+03:00","Action":"start","Package":"pugs-support/cmd/server"}
+{"Time":"2026-12-12T17:15:39.0281+03:00","Action":"start","Package":"pugs-support/cmd/supportctl"}
+{"Time":"2026-12-12T17:15:39.028135+03:00","Action":"output","Package":"pugs-support/cmd/supportctl","Output":"?   \tpugs-support/cmd/supportctl\t[no test files]\n"}
+{"Time":"2026-12-12T17:15:39.028157+03:00","Action":"skip","Package":"pugs-support/cmd/supportctl","Elapsed":0}
+{"Time":"2026-12-12T17:15:39.028151+03:00","Action":"start","Package":"pugs-support/internal/auth"}
+{"Time":"2026-12-12T17:15:39.028195+03:00","Action":"start","Package":"pugs-support/internal/config"}
+{"Time":"2026-12-12T17:15:39.028224+03:00","Action":"start","Package":"pugs-support/internal/httpapi"}
+{"Time":"2026-12-12T17:15:39.028234+03:00","Action":"start","Package":"pugs-support/internal/ratelimit"}
+{"Time":"2026-12-12T17:15:39.028244+03:00","Action":"start","Package":"pugs-support/internal/store/postgres"}
+{"Time":"2026-12-12T17:15:39.028297+03:00","Action":"start","Package":"pugs-support/internal/support"}
+{"Time":"2026-12-12T17:15:39.028552+03:00","Action":"start","Package":"pugs-support/internal/testutil"}
+{"Time":"2026-12-12T17:15:40.4603+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestCursorStrictness"}
+{"Time":"2026-12-12T17:15:40.460398+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestCursorStrictness","Output":"=== RUN   TestCursorStrictness\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463118+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestCursorStrictness","Output":"--- PASS: TestCursorStrictness (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.46315+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestCursorStrictness","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463165+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix"}
+{"Time":"2026-12-12T17:15:40.463168+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix","Output":"=== RUN   TestACLMatrix\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463184+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-new"}
+{"Time":"2026-12-12T17:15:40.463186+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-new","Output":"=== RUN   TestACLMatrix/ACL-01-new\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.46319+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-new","Output":"--- PASS: TestACLMatrix/ACL-01-new (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463208+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-new","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463213+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-work"}
+{"Time":"2026-12-12T17:15:40.463215+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-work","Output":"=== RUN   TestACLMatrix/ACL-01-work\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463296+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-work","Output":"--- PASS: TestACLMatrix/ACL-01-work (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463299+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-01-work","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463303+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-02"}
+{"Time":"2026-12-12T17:15:40.463305+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-02","Output":"=== RUN   TestACLMatrix/ACL-02\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463307+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-02","Output":"--- PASS: TestACLMatrix/ACL-02 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.46331+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-02","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463312+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-03"}
+{"Time":"2026-12-12T17:15:40.463313+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-03","Output":"=== RUN   TestACLMatrix/ACL-03\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463316+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-03","Output":"--- PASS: TestACLMatrix/ACL-03 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463319+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-03","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463321+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-04"}
+{"Time":"2026-12-12T17:15:40.463322+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-04","Output":"=== RUN   TestACLMatrix/ACL-04\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463325+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-04","Output":"--- PASS: TestACLMatrix/ACL-04 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463327+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-04","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463331+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-05"}
+{"Time":"2026-12-12T17:15:40.463333+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-05","Output":"=== RUN   TestACLMatrix/ACL-05\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463335+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-05","Output":"--- PASS: TestACLMatrix/ACL-05 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463337+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-05","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463339+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-06"}
+{"Time":"2026-12-12T17:15:40.463341+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-06","Output":"=== RUN   TestACLMatrix/ACL-06\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463343+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-06","Output":"--- PASS: TestACLMatrix/ACL-06 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463345+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-06","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463347+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07"}
+{"Time":"2026-12-12T17:15:40.46335+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07","Output":"=== RUN   TestACLMatrix/ACL-07\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463352+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07","Output":"--- PASS: TestACLMatrix/ACL-07 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463381+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463384+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07-closed"}
+{"Time":"2026-12-12T17:15:40.463386+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07-closed","Output":"=== RUN   TestACLMatrix/ACL-07-closed\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463388+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07-closed","Output":"--- PASS: TestACLMatrix/ACL-07-closed (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463391+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-07-closed","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463393+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-08"}
+{"Time":"2026-12-12T17:15:40.463395+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-08","Output":"=== RUN   TestACLMatrix/ACL-08\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463397+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-08","Output":"--- PASS: TestACLMatrix/ACL-08 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463399+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-08","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463401+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-09"}
+{"Time":"2026-12-12T17:15:40.463403+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-09","Output":"=== RUN   TestACLMatrix/ACL-09\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463405+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-09","Output":"--- PASS: TestACLMatrix/ACL-09 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463408+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/ACL-09","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463413+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-role"}
+{"Time":"2026-12-12T17:15:40.463414+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-role","Output":"=== RUN   TestACLMatrix/unknown-role\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463417+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-role","Output":"--- PASS: TestACLMatrix/unknown-role (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463419+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-role","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463421+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-state"}
+{"Time":"2026-12-12T17:15:40.463423+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-state","Output":"=== RUN   TestACLMatrix/unknown-state\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463426+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-state","Output":"--- PASS: TestACLMatrix/unknown-state (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463428+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix/unknown-state","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463434+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestACLMatrix","Output":"--- PASS: TestACLMatrix (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463447+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestACLMatrix","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463449+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority"}
+{"Time":"2026-12-12T17:15:40.463454+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority","Output":"=== RUN   TestTransitionsAndErrorPriority\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463457+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-02"}
+{"Time":"2026-12-12T17:15:40.463459+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-02","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-02\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463466+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-02","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-02 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463471+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-02","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463484+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-03"}
+{"Time":"2026-12-12T17:15:40.463486+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-03","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-03\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463489+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-03","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-03 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463492+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-03","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463493+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-author"}
+{"Time":"2026-12-12T17:15:40.463495+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-author","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-04-author\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463498+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-author","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-04-author (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463501+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-author","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463518+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-assignee"}
+{"Time":"2026-12-12T17:15:40.46352+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-assignee","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-04-assignee\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463523+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-assignee","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-04-assignee (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463539+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-04-assignee","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463541+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-05"}
+{"Time":"2026-12-12T17:15:40.463543+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-05","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-05\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463545+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-05","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-05 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463548+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-05","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.46355+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-06"}
+{"Time":"2026-12-12T17:15:40.463551+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-06","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-06\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463554+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-06","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-06 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463556+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-06","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463558+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-07"}
+{"Time":"2026-12-12T17:15:40.46356+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-07","Output":"=== RUN   TestTransitionsAndErrorPriority/TR-07\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463567+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-07","Output":"--- PASS: TestTransitionsAndErrorPriority/TR-07 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.46357+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/TR-07","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463572+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-close"}
+{"Time":"2026-12-12T17:15:40.463574+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-close","Output":"=== RUN   TestTransitionsAndErrorPriority/repeated-close\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463577+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-close","Output":"--- PASS: TestTransitionsAndErrorPriority/repeated-close (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463597+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-close","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463599+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-reopen"}
+{"Time":"2026-12-12T17:15:40.463601+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-reopen","Output":"=== RUN   TestTransitionsAndErrorPriority/repeated-reopen\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463604+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-reopen","Output":"--- PASS: TestTransitionsAndErrorPriority/repeated-reopen (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463607+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/repeated-reopen","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.46361+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/specialist-reopen"}
+{"Time":"2026-12-12T17:15:40.463611+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/specialist-reopen","Output":"=== RUN   TestTransitionsAndErrorPriority/specialist-reopen\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463617+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/specialist-reopen","Output":"--- PASS: TestTransitionsAndErrorPriority/specialist-reopen (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463619+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/specialist-reopen","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463621+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/closed-transfer"}
+{"Time":"2026-12-12T17:15:40.463623+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/closed-transfer","Output":"=== RUN   TestTransitionsAndErrorPriority/closed-transfer\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463626+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/closed-transfer","Output":"--- PASS: TestTransitionsAndErrorPriority/closed-transfer (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463628+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/closed-transfer","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.46363+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-transfer"}
+{"Time":"2026-12-12T17:15:40.463631+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-transfer","Output":"=== RUN   TestTransitionsAndErrorPriority/author-transfer\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463634+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-transfer","Output":"--- PASS: TestTransitionsAndErrorPriority/author-transfer (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463636+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-transfer","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463638+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-claim"}
+{"Time":"2026-12-12T17:15:40.463641+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-claim","Output":"=== RUN   TestTransitionsAndErrorPriority/author-claim\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463643+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-claim","Output":"--- PASS: TestTransitionsAndErrorPriority/author-claim (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463645+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/author-claim","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463647+03:00","Action":"run","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/deny-default"}
+{"Time":"2026-12-12T17:15:40.463649+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/deny-default","Output":"=== RUN   TestTransitionsAndErrorPriority/deny-default\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463651+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/deny-default","Output":"--- PASS: TestTransitionsAndErrorPriority/deny-default (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463654+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority/deny-default","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463656+03:00","Action":"output","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority","Output":"--- PASS: TestTransitionsAndErrorPriority (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.463659+03:00","Action":"pass","Package":"pugs-support/internal/support","Test":"TestTransitionsAndErrorPriority","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.463673+03:00","Action":"output","Package":"pugs-support/internal/support","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467296+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow"}
+{"Time":"2026-12-12T17:15:40.467345+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow","Output":"=== RUN   TestSlidingWindow\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467356+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/5"}
+{"Time":"2026-12-12T17:15:40.467358+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/5","Output":"=== RUN   TestSlidingWindow/5\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467469+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/5","Output":"--- PASS: TestSlidingWindow/5 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467477+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/5","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.467501+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/30"}
+{"Time":"2026-12-12T17:15:40.467504+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/30","Output":"=== RUN   TestSlidingWindow/30\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467612+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/30","Output":"--- PASS: TestSlidingWindow/30 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467618+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow/30","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.467649+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow","Output":"--- PASS: TestSlidingWindow (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467654+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestSlidingWindow","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.467671+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestBoundedKeysAndEviction"}
+{"Time":"2026-12-12T17:15:40.467673+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestBoundedKeysAndEviction","Output":"=== RUN   TestBoundedKeysAndEviction\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467718+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestBoundedKeysAndEviction","Output":"--- PASS: TestBoundedKeysAndEviction (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.467728+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestBoundedKeysAndEviction","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.467732+03:00","Action":"run","Package":"pugs-support/internal/ratelimit","Test":"TestConcurrentQuota"}
+{"Time":"2026-12-12T17:15:40.467734+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestConcurrentQuota","Output":"=== RUN   TestConcurrentQuota\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.468697+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Test":"TestConcurrentQuota","Output":"--- PASS: TestConcurrentQuota (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.468708+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Test":"TestConcurrentQuota","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.468712+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.479907+03:00","Action":"run","Package":"pugs-support/internal/auth","Test":"TestCredentialValidation"}
+{"Time":"2026-12-12T17:15:40.479958+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestCredentialValidation","Output":"=== RUN   TestCredentialValidation\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.479968+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestCredentialValidation","Output":"--- PASS: TestCredentialValidation (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.47997+03:00","Action":"pass","Package":"pugs-support/internal/auth","Test":"TestCredentialValidation","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.479976+03:00","Action":"run","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification"}
+{"Time":"2026-12-12T17:15:40.479977+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification","Output":"=== RUN   TestPasswordHashCostAndVerification\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.495453+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration"}
+{"Time":"2026-12-12T17:15:40.495519+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration","Output":"=== RUN   TestConfiguration\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.495528+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/default"}
+{"Time":"2026-12-12T17:15:40.495531+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/default","Output":"=== RUN   TestConfiguration/default\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.512308+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/default","Output":"--- PASS: TestConfiguration/default (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.512352+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/default","Elapsed":0.02}
+{"Time":"2026-12-12T17:15:40.51277+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/container"}
+{"Time":"2026-12-12T17:15:40.512778+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/container","Output":"=== RUN   TestConfiguration/container\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.512784+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/container","Output":"--- PASS: TestConfiguration/container (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.512787+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/container","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.512789+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-loopback"}
+{"Time":"2026-12-12T17:15:40.51279+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-loopback","Output":"=== RUN   TestConfiguration/ipv6-loopback\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.512793+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-loopback","Output":"--- PASS: TestConfiguration/ipv6-loopback (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.512795+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-loopback","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.512796+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/local-db"}
+{"Time":"2026-12-12T17:15:40.512797+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/local-db","Output":"=== RUN   TestConfiguration/local-db\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.513481+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/local-db","Output":"--- PASS: TestConfiguration/local-db (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.513488+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/local-db","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.51349+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/required"}
+{"Time":"2026-12-12T17:15:40.513492+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/required","Output":"=== RUN   TestConfiguration/required\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.513495+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/required","Output":"--- PASS: TestConfiguration/required (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.513496+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/required","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.513498+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/bad-url"}
+{"Time":"2026-12-12T17:15:40.5135+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/bad-url","Output":"=== RUN   TestConfiguration/bad-url\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.513502+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/bad-url","Output":"--- PASS: TestConfiguration/bad-url (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.513504+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/bad-url","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.513506+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/scheme"}
+{"Time":"2026-12-12T17:15:40.513508+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/scheme","Output":"=== RUN   TestConfiguration/scheme\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.51351+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/scheme","Output":"--- PASS: TestConfiguration/scheme (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.517809+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/scheme","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.517849+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/external-db"}
+{"Time":"2026-12-12T17:15:40.517852+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/external-db","Output":"=== RUN   TestConfiguration/external-db\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518758+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/external-db","Output":"--- PASS: TestConfiguration/external-db (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518771+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/external-db","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518774+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-password"}
+{"Time":"2026-12-12T17:15:40.518776+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-password","Output":"=== RUN   TestConfiguration/missing-password\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.51878+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-password","Output":"--- PASS: TestConfiguration/missing-password (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518782+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-password","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518784+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-database"}
+{"Time":"2026-12-12T17:15:40.518786+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-database","Output":"=== RUN   TestConfiguration/missing-database\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518788+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-database","Output":"--- PASS: TestConfiguration/missing-database (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.51879+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-database","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518792+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-ssl"}
+{"Time":"2026-12-12T17:15:40.518793+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-ssl","Output":"=== RUN   TestConfiguration/missing-ssl\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518795+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-ssl","Output":"--- PASS: TestConfiguration/missing-ssl (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518797+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/missing-ssl","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518799+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/unsafe-ssl-fallback"}
+{"Time":"2026-12-12T17:15:40.518812+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/unsafe-ssl-fallback","Output":"=== RUN   TestConfiguration/unsafe-ssl-fallback\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518815+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/unsafe-ssl-fallback","Output":"--- PASS: TestConfiguration/unsafe-ssl-fallback (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518816+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/unsafe-ssl-fallback","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518818+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/duplicate-option"}
+{"Time":"2026-12-12T17:15:40.51882+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/duplicate-option","Output":"=== RUN   TestConfiguration/duplicate-option\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518823+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/duplicate-option","Output":"--- PASS: TestConfiguration/duplicate-option (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518825+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/duplicate-option","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518826+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/unknown-option"}
+{"Time":"2026-12-12T17:15:40.518828+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/unknown-option","Output":"=== RUN   TestConfiguration/unknown-option\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.51883+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/unknown-option","Output":"--- PASS: TestConfiguration/unknown-option (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518831+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/unknown-option","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518833+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/fragment"}
+{"Time":"2026-12-12T17:15:40.518834+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/fragment","Output":"=== RUN   TestConfiguration/fragment\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518836+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/fragment","Output":"--- PASS: TestConfiguration/fragment (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518838+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/fragment","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518839+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/public-bind"}
+{"Time":"2026-12-12T17:15:40.518841+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/public-bind","Output":"=== RUN   TestConfiguration/public-bind\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518843+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/public-bind","Output":"--- PASS: TestConfiguration/public-bind (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518844+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/public-bind","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518846+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/implicit-wildcard"}
+{"Time":"2026-12-12T17:15:40.518852+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/implicit-wildcard","Output":"=== RUN   TestConfiguration/implicit-wildcard\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518854+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/implicit-wildcard","Output":"--- PASS: TestConfiguration/implicit-wildcard (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518856+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/implicit-wildcard","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518857+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-wildcard"}
+{"Time":"2026-12-12T17:15:40.518859+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-wildcard","Output":"=== RUN   TestConfiguration/ipv6-wildcard\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518861+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-wildcard","Output":"--- PASS: TestConfiguration/ipv6-wildcard (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518863+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/ipv6-wildcard","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518864+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/zero-port"}
+{"Time":"2026-12-12T17:15:40.518865+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/zero-port","Output":"=== RUN   TestConfiguration/zero-port\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518867+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/zero-port","Output":"--- PASS: TestConfiguration/zero-port (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518869+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/zero-port","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518871+03:00","Action":"run","Package":"pugs-support/internal/config","Test":"TestConfiguration/invalid-port"}
+{"Time":"2026-12-12T17:15:40.518872+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/invalid-port","Output":"=== RUN   TestConfiguration/invalid-port\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518874+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration/invalid-port","Output":"--- PASS: TestConfiguration/invalid-port (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518885+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration/invalid-port","Elapsed":0}
+{"Time":"2026-12-12T17:15:40.518888+03:00","Action":"output","Package":"pugs-support/internal/config","Test":"TestConfiguration","Output":"--- PASS: TestConfiguration (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.51889+03:00","Action":"pass","Package":"pugs-support/internal/config","Test":"TestConfiguration","Elapsed":0.02}
+{"Time":"2026-12-12T17:15:40.518892+03:00","Action":"output","Package":"pugs-support/internal/config","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.518916+03:00","Action":"run","Package":"pugs-support/internal/testutil","Test":"TestPostgresHarnessSafety"}
+{"Time":"2026-12-12T17:15:40.518947+03:00","Action":"output","Package":"pugs-support/internal/testutil","Test":"TestPostgresHarnessSafety","Output":"=== RUN   TestPostgresHarnessSafety\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.526248+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference"}
+{"Time":"2026-12-12T17:15:40.526304+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.526311+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Output":"    concurrent_notes_integration_test.go:17: H1: hiding note text suffices; H2: shared hidden counters/version or inconsistent concurrent snapshot may still expose notes. Separate concurrency experiment, not sequential CHECK-NOTES.\n"}
+{"Time":"2026-12-12T17:15:40.526318+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot"}
+{"Time":"2026-12-12T17:15:40.526322+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.556626+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestPostgresHTTPAPI"}
+{"Time":"2026-12-12T17:15:40.556699+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestPostgresHTTPAPI","Output":"=== RUN   TestPostgresHTTPAPI\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.556725+03:00","Action":"run","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed"}
+{"Time":"2026-12-12T17:15:40.556735+03:00","Action":"output","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed","Output":"=== RUN   TestMissingDatabaseFailsClosed\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.559745+03:00","Action":"output","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed","Output":"time=2026-12-12T17:15:40.557+03:00 level=ERROR msg=\"server configuration invalid\"\n"}
+{"Time":"2026-12-12T17:15:40.561278+03:00","Action":"output","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed","Output":"--- PASS: TestMissingDatabaseFailsClosed (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.561288+03:00","Action":"pass","Package":"pugs-support/cmd/server","Test":"TestMissingDatabaseFailsClosed","Elapsed":0.01}
+{"Time":"2026-12-12T17:15:40.561295+03:00","Action":"output","Package":"pugs-support/cmd/server","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.751008+03:00","Action":"output","Package":"pugs-support/internal/testutil","Test":"TestPostgresHarnessSafety","Output":"--- PASS: TestPostgresHarnessSafety (0.24s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:40.751045+03:00","Action":"pass","Package":"pugs-support/internal/testutil","Test":"TestPostgresHarnessSafety","Elapsed":0.24}
+{"Time":"2026-12-12T17:15:40.751055+03:00","Action":"output","Package":"pugs-support/internal/testutil","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:41.466933+03:00","Action":"output","Package":"pugs-support/internal/support","Output":"ok  \tpugs-support/internal/support\t2.439s\n"}
+{"Time":"2026-12-12T17:15:41.467046+03:00","Action":"pass","Package":"pugs-support/internal/support","Elapsed":2.439}
+{"Time":"2026-12-12T17:15:41.472245+03:00","Action":"output","Package":"pugs-support/internal/ratelimit","Output":"ok  \tpugs-support/internal/ratelimit\t2.444s\n"}
+{"Time":"2026-12-12T17:15:41.472293+03:00","Action":"pass","Package":"pugs-support/internal/ratelimit","Elapsed":2.444}
+{"Time":"2026-12-12T17:15:41.495102+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot","Output":"    concurrent_notes_integration_test.go:140: barrier trace: note_before_snapshot; 3 notes committed while read controlled at before_snapshot; identical page/cursor; complete traversal=50; old public revision accepted\n"}
+{"Time":"2026-12-12T17:15:41.514949+03:00","Action":"output","Package":"pugs-support/internal/config","Output":"ok  \tpugs-support/internal/config\t2.487s\n"}
+{"Time":"2026-12-12T17:15:41.515006+03:00","Action":"pass","Package":"pugs-support/internal/config","Elapsed":2.487}
+{"Time":"2026-12-12T17:15:41.53466+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot (1.01s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:41.534696+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_snapshot","Elapsed":1.01}
+{"Time":"2026-12-12T17:15:41.534729+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note"}
+{"Time":"2026-12-12T17:15:41.534736+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:41.567259+03:00","Action":"output","Package":"pugs-support/cmd/server","Output":"ok  \tpugs-support/cmd/server\t2.539s\n"}
+{"Time":"2026-12-12T17:15:41.567316+03:00","Action":"pass","Package":"pugs-support/cmd/server","Elapsed":2.539}
+{"Time":"2026-12-12T17:15:41.75867+03:00","Action":"output","Package":"pugs-support/internal/testutil","Output":"ok  \tpugs-support/internal/testutil\t2.730s\n"}
+{"Time":"2026-12-12T17:15:41.758708+03:00","Action":"pass","Package":"pugs-support/internal/testutil","Elapsed":2.73}
+{"Time":"2026-12-12T17:15:42.203772+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note","Output":"    concurrent_notes_integration_test.go:140: barrier trace: snapshot_before_note; 3 notes committed while read controlled at after_snapshot; identical page/cursor; complete traversal=50; old public revision accepted\n"}
+{"Time":"2026-12-12T17:15:42.301268+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note (0.77s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:42.301323+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/snapshot_before_note","Elapsed":0.77}
+{"Time":"2026-12-12T17:15:42.301339+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author"}
+{"Time":"2026-12-12T17:15:42.301346+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/50/note_before_author\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:44.135349+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author","Output":"    concurrent_notes_integration_test.go:156: barrier trace: append_note locked -\u003e append_public confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:15:44.279508+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/50/note_before_author (1.98s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:44.279557+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/note_before_author","Elapsed":1.98}
+{"Time":"2026-12-12T17:15:44.279576+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note"}
+{"Time":"2026-12-12T17:15:44.279584+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/50/author_before_note\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:45.216446+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note","Output":"    concurrent_notes_integration_test.go:161: barrier trace: append_public locked -\u003e append_note confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:15:45.300109+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/50/author_before_note (1.02s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:45.300187+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/50/author_before_note","Elapsed":1.02}
+{"Time":"2026-12-12T17:15:45.300203+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot"}
+{"Time":"2026-12-12T17:15:45.30021+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:47.161105+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot","Output":"    concurrent_notes_integration_test.go:140: barrier trace: note_before_snapshot; 3 notes committed while read controlled at before_snapshot; identical page/cursor; complete traversal=51; old public revision accepted\n"}
+{"Time":"2026-12-12T17:15:47.211501+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot (1.91s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:47.211551+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_snapshot","Elapsed":1.91}
+{"Time":"2026-12-12T17:15:47.211573+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note"}
+{"Time":"2026-12-12T17:15:47.211585+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:47.431508+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification","Output":"    password_test.go:48: Argon2id 64MiB/3/1: elapsed=3.42422325s allocated_bytes=67112248 (Go TotalAlloc delta, not RSS/DoS guarantee)\n"}
+{"Time":"2026-12-12T17:15:47.974403+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note","Output":"    concurrent_notes_integration_test.go:140: barrier trace: snapshot_before_note; 3 notes committed while read controlled at after_snapshot; identical page/cursor; complete traversal=51; old public revision accepted\n"}
+{"Time":"2026-12-12T17:15:48.077563+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note (0.87s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:48.077593+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/snapshot_before_note","Elapsed":0.87}
+{"Time":"2026-12-12T17:15:48.077604+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author"}
+{"Time":"2026-12-12T17:15:48.077609+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/51/note_before_author\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:51.568682+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author","Output":"    concurrent_notes_integration_test.go:156: barrier trace: append_note locked -\u003e append_public confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:15:51.795426+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/51/note_before_author (3.72s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:51.795513+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/note_before_author","Elapsed":3.72}
+{"Time":"2026-12-12T17:15:51.795679+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note"}
+{"Time":"2026-12-12T17:15:51.795689+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note","Output":"=== RUN   TestPostgresConcurrentNoteNoninterference/51/author_before_note\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:53.582962+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note","Output":"    concurrent_notes_integration_test.go:161: barrier trace: append_public locked -\u003e append_note confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:15:53.936221+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference/51/author_before_note (2.14s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:53.93628+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference/51/author_before_note","Elapsed":2.14}
+{"Time":"2026-12-12T17:15:53.936315+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Output":"    concurrent_notes_integration_test.go:186: Limit: targeted interleavings only, not all timing side channels/future APIs. Release coverage must include this experiment separately from CHECK-NOTES.\n"}
+{"Time":"2026-12-12T17:15:53.936335+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Output":"--- PASS: TestPostgresConcurrentNoteNoninterference (13.41s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:53.936347+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresConcurrentNoteNoninterference","Elapsed":13.41}
+{"Time":"2026-12-12T17:15:53.936373+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCreateAtomic"}
+{"Time":"2026-12-12T17:15:53.936388+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCreateAtomic","Output":"=== RUN   TestPostgresCreateAtomic\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:54.106612+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCreateAtomic","Output":"--- PASS: TestPostgresCreateAtomic (0.17s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:54.106647+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCreateAtomic","Elapsed":0.17}
+{"Time":"2026-12-12T17:15:54.106675+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresTestHooks"}
+{"Time":"2026-12-12T17:15:54.10668+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresTestHooks","Output":"=== RUN   TestPostgresTestHooks\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:54.135941+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresTestHooks","Output":"--- PASS: TestPostgresTestHooks (0.03s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:54.135977+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresTestHooks","Elapsed":0.03}
+{"Time":"2026-12-12T17:15:54.135985+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresLifecycle"}
+{"Time":"2026-12-12T17:15:54.136083+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresLifecycle","Output":"=== RUN   TestPostgresLifecycle\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:54.35808+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresLifecycle","Output":"--- PASS: TestPostgresLifecycle (0.22s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:54.358114+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresLifecycle","Elapsed":0.22}
+{"Time":"2026-12-12T17:15:54.358144+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresACL"}
+{"Time":"2026-12-12T17:15:54.35826+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresACL","Output":"=== RUN   TestPostgresACL\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:56.779671+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresACL","Output":"--- PASS: TestPostgresACL (2.42s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:56.779707+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresACL","Elapsed":2.42}
+{"Time":"2026-12-12T17:15:56.77972+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresMigration"}
+{"Time":"2026-12-12T17:15:56.779723+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresMigration","Output":"=== RUN   TestPostgresMigration\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:56.946168+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresMigration","Output":"--- PASS: TestPostgresMigration (0.17s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:56.946203+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresMigration","Elapsed":0.17}
+{"Time":"2026-12-12T17:15:56.946218+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRuntimePrivileges"}
+{"Time":"2026-12-12T17:15:56.946221+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRuntimePrivileges","Output":"=== RUN   TestPostgresRuntimePrivileges\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:57.472362+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRuntimePrivileges","Output":"--- PASS: TestPostgresRuntimePrivileges (0.53s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:57.472426+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRuntimePrivileges","Elapsed":0.53}
+{"Time":"2026-12-12T17:15:57.472437+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection"}
+{"Time":"2026-12-12T17:15:57.472453+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection","Output":"=== RUN   TestPostgresNotesProjection\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:58.278543+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection","Output":"    notes_integration_test.go:91: CHECK-NOTES sequential sanitized baseline_sha256=ce7076bb0480154a985023ec66f3367001c8112028fa74d022381c95b10d5e59 result_sha256=ce7076bb0480154a985023ec66f3367001c8112028fa74d022381c95b10d5e59; 51 public rows; page limits 20/50; 3 notes; equal public projections\n"}
+{"Time":"2026-12-12T17:15:58.395085+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection","Output":"--- PASS: TestPostgresNotesProjection (0.92s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:15:58.395118+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresNotesProjection","Elapsed":0.92}
+{"Time":"2026-12-12T17:15:58.395132+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPasswordStorage"}
+{"Time":"2026-12-12T17:15:58.395137+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPasswordStorage","Output":"=== RUN   TestPostgresPasswordStorage\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:05.928058+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPasswordStorage","Output":"--- PASS: TestPostgresPasswordStorage (7.44s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:05.928215+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPasswordStorage","Elapsed":7.44}
+{"Time":"2026-12-12T17:16:05.928246+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces"}
+{"Time":"2026-12-12T17:16:05.928253+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces","Output":"=== RUN   TestPostgresRaces\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:05.928269+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward"}
+{"Time":"2026-12-12T17:16:05.928271+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward","Output":"=== RUN   TestPostgresRaces/claim/forward\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:06.235978+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward","Output":"    races_integration_test.go:128: barrier trace: claim locked -\u003e claim confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:16:06.367895+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward","Output":"--- PASS: TestPostgresRaces/claim/forward (0.52s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:06.367937+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/forward","Elapsed":0.52}
+{"Time":"2026-12-12T17:16:06.36796+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse"}
+{"Time":"2026-12-12T17:16:06.367968+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse","Output":"=== RUN   TestPostgresRaces/claim/reverse\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:06.593036+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse","Output":"    races_integration_test.go:128: barrier trace: claim locked -\u003e claim confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:16:06.729243+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse","Output":"--- PASS: TestPostgresRaces/claim/reverse (0.36s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:06.729275+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/claim/reverse","Elapsed":0.36}
+{"Time":"2026-12-12T17:16:06.729288+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward"}
+{"Time":"2026-12-12T17:16:06.729291+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward","Output":"=== RUN   TestPostgresRaces/note_transfer/forward\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:07.009642+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward","Output":"    races_integration_test.go:149: barrier trace: append_note locked -\u003e transfer confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:16:07.203089+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward","Output":"--- PASS: TestPostgresRaces/note_transfer/forward (0.47s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:07.203158+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/forward","Elapsed":0.47}
+{"Time":"2026-12-12T17:16:07.203167+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse"}
+{"Time":"2026-12-12T17:16:07.203169+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse","Output":"=== RUN   TestPostgresRaces/note_transfer/reverse\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:07.364456+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification","Output":"--- PASS: TestPasswordHashCostAndVerification (26.89s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:07.36632+03:00","Action":"pass","Package":"pugs-support/internal/auth","Test":"TestPasswordHashCostAndVerification","Elapsed":26.89}
+{"Time":"2026-12-12T17:16:07.366364+03:00","Action":"run","Package":"pugs-support/internal/auth","Test":"TestPasswordHashSlots"}
+{"Time":"2026-12-12T17:16:07.366385+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashSlots","Output":"=== RUN   TestPasswordHashSlots\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:07.493189+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse","Output":"    races_integration_test.go:143: barrier trace: transfer locked -\u003e append_note confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:16:07.705219+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse","Output":"--- PASS: TestPostgresRaces/note_transfer/reverse (0.50s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:07.705471+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/note_transfer/reverse","Elapsed":0.5}
+{"Time":"2026-12-12T17:16:07.705485+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward"}
+{"Time":"2026-12-12T17:16:07.705489+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward","Output":"=== RUN   TestPostgresRaces/close_transfer/forward\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:08.483008+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward","Output":"    races_integration_test.go:165: barrier trace: close locked -\u003e transfer confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:16:08.592559+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward","Output":"--- PASS: TestPostgresRaces/close_transfer/forward (0.89s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:08.592669+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/forward","Elapsed":0.89}
+{"Time":"2026-12-12T17:16:08.592679+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse"}
+{"Time":"2026-12-12T17:16:08.592685+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse","Output":"=== RUN   TestPostgresRaces/close_transfer/reverse\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:09.144574+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse","Output":"    races_integration_test.go:162: barrier trace: transfer locked -\u003e close confirmed DB lock wait -\u003e leader commit -\u003e follower fresh ACL/version\n"}
+{"Time":"2026-12-12T17:16:09.26119+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse","Output":"--- PASS: TestPostgresRaces/close_transfer/reverse (0.67s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:09.261225+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces/close_transfer/reverse","Elapsed":0.67}
+{"Time":"2026-12-12T17:16:09.261258+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces","Output":"--- PASS: TestPostgresRaces (3.42s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:09.261269+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRaces","Elapsed":3.42}
+{"Time":"2026-12-12T17:16:09.261272+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPagination"}
+{"Time":"2026-12-12T17:16:09.26128+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPagination","Output":"=== RUN   TestPostgresPagination\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:11.618677+03:00","Action":"output","Package":"pugs-support/internal/auth","Test":"TestPasswordHashSlots","Output":"--- PASS: TestPasswordHashSlots (4.25s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:11.619231+03:00","Action":"pass","Package":"pugs-support/internal/auth","Test":"TestPasswordHashSlots","Elapsed":4.25}
+{"Time":"2026-12-12T17:16:11.619394+03:00","Action":"output","Package":"pugs-support/internal/auth","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:12.242733+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPagination","Output":"--- PASS: TestPostgresPagination (2.98s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:12.242814+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresPagination","Elapsed":2.98}
+{"Time":"2026-12-12T17:16:12.242855+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRollback"}
+{"Time":"2026-12-12T17:16:12.242861+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRollback","Output":"=== RUN   TestPostgresRollback\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:12.665636+03:00","Action":"output","Package":"pugs-support/internal/auth","Output":"ok  \tpugs-support/internal/auth\t33.637s\n"}
+{"Time":"2026-12-12T17:16:12.665681+03:00","Action":"pass","Package":"pugs-support/internal/auth","Elapsed":33.637}
+{"Time":"2026-12-12T17:16:12.781607+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRollback","Output":"--- PASS: TestPostgresRollback (0.54s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:12.781719+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresRollback","Elapsed":0.54}
+{"Time":"2026-12-12T17:16:12.781729+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresInputAndDiagnostics"}
+{"Time":"2026-12-12T17:16:12.781732+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresInputAndDiagnostics","Output":"=== RUN   TestPostgresInputAndDiagnostics\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:12.928711+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresInputAndDiagnostics","Output":"--- PASS: TestPostgresInputAndDiagnostics (0.15s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:12.928755+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresInputAndDiagnostics","Elapsed":0.15}
+{"Time":"2026-12-12T17:16:12.928843+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresSessions"}
+{"Time":"2026-12-12T17:16:12.928871+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresSessions","Output":"=== RUN   TestPostgresSessions\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:27.99035+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestPostgresHTTPAPI","Output":"--- PASS: TestPostgresHTTPAPI (47.43s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:27.99057+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestPostgresHTTPAPI","Elapsed":47.43}
+{"Time":"2026-12-12T17:16:27.990584+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestAPIRecoveryAndSafeDiagnostics"}
+{"Time":"2026-12-12T17:16:27.990589+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestAPIRecoveryAndSafeDiagnostics","Output":"=== RUN   TestAPIRecoveryAndSafeDiagnostics\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:27.990673+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestAPIRecoveryAndSafeDiagnostics","Output":"--- PASS: TestAPIRecoveryAndSafeDiagnostics (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:27.990682+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestAPIRecoveryAndSafeDiagnostics","Elapsed":0}
+{"Time":"2026-12-12T17:16:27.99069+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestHealthContract"}
+{"Time":"2026-12-12T17:16:27.990691+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestHealthContract","Output":"=== RUN   TestHealthContract\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:27.994697+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestHealthContract","Output":"--- PASS: TestHealthContract (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:27.994722+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestHealthContract","Elapsed":0}
+{"Time":"2026-12-12T17:16:27.994791+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting"}
+{"Time":"2026-12-12T17:16:27.994796+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting","Output":"=== RUN   TestRouting\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:27.994895+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/"}
+{"Time":"2026-12-12T17:16:27.994902+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/","Output":"=== RUN   TestRouting/GET/\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.005904+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/","Output":"--- PASS: TestRouting/GET/ (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.005934+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/","Elapsed":0.01}
+{"Time":"2026-12-12T17:16:28.00594+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/tickets"}
+{"Time":"2026-12-12T17:16:28.005942+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/tickets","Output":"=== RUN   TestRouting/GET/tickets\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.0069+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/tickets","Output":"--- PASS: TestRouting/GET/tickets (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.007049+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/tickets","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.007063+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/"}
+{"Time":"2026-12-12T17:16:28.007068+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/","Output":"=== RUN   TestRouting/GET/healthz/\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.008439+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/","Output":"--- PASS: TestRouting/GET/healthz/ (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.008453+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.008457+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/extra"}
+{"Time":"2026-12-12T17:16:28.008459+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/extra","Output":"=== RUN   TestRouting/GET/healthz/extra\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.009425+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/extra","Output":"--- PASS: TestRouting/GET/healthz/extra (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.009436+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/healthz/extra","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.00945+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET//healthz"}
+{"Time":"2026-12-12T17:16:28.009452+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET//healthz","Output":"=== RUN   TestRouting/GET//healthz\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.009763+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET//healthz","Output":"--- PASS: TestRouting/GET//healthz (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.009797+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET//healthz","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.009805+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/other/../healthz"}
+{"Time":"2026-12-12T17:16:28.009807+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/other/../healthz","Output":"=== RUN   TestRouting/GET/other/../healthz\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.010137+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/other/../healthz","Output":"--- PASS: TestRouting/GET/other/../healthz (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.01015+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/GET/other/../healthz","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.010156+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/tickets"}
+{"Time":"2026-12-12T17:16:28.010159+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/tickets","Output":"=== RUN   TestRouting/POST/tickets\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.010497+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/tickets","Output":"--- PASS: TestRouting/POST/tickets (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.010522+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/tickets","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.010552+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/healthz"}
+{"Time":"2026-12-12T17:16:28.010556+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/healthz","Output":"=== RUN   TestRouting/POST/healthz\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.011011+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/healthz","Output":"--- PASS: TestRouting/POST/healthz (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.011027+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/POST/healthz","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.011033+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PUT/healthz"}
+{"Time":"2026-12-12T17:16:28.011036+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PUT/healthz","Output":"=== RUN   TestRouting/PUT/healthz\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.011425+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PUT/healthz","Output":"--- PASS: TestRouting/PUT/healthz (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.011438+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PUT/healthz","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.011465+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/DELETE/healthz"}
+{"Time":"2026-12-12T17:16:28.011469+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/DELETE/healthz","Output":"=== RUN   TestRouting/DELETE/healthz\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.011831+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/DELETE/healthz","Output":"--- PASS: TestRouting/DELETE/healthz (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.011836+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/DELETE/healthz","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.011846+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PATCH/healthz"}
+{"Time":"2026-12-12T17:16:28.011848+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PATCH/healthz","Output":"=== RUN   TestRouting/PATCH/healthz\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.012196+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PATCH/healthz","Output":"--- PASS: TestRouting/PATCH/healthz (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.012204+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/PATCH/healthz","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.012223+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestRouting/OPTIONS/healthz"}
+{"Time":"2026-12-12T17:16:28.012226+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/OPTIONS/healthz","Output":"=== RUN   TestRouting/OPTIONS/healthz\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.012641+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting/OPTIONS/healthz","Output":"--- PASS: TestRouting/OPTIONS/healthz (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.012658+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting/OPTIONS/healthz","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.012814+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestRouting","Output":"--- PASS: TestRouting (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.012826+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestRouting","Elapsed":0.02}
+{"Time":"2026-12-12T17:16:28.012846+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestParallelHealth"}
+{"Time":"2026-12-12T17:16:28.012855+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestParallelHealth","Output":"=== RUN   TestParallelHealth\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.062915+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestParallelHealth","Output":"--- PASS: TestParallelHealth (0.05s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.062944+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestParallelHealth","Elapsed":0.05}
+{"Time":"2026-12-12T17:16:28.063003+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestStrictJSON"}
+{"Time":"2026-12-12T17:16:28.063006+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestStrictJSON","Output":"=== RUN   TestStrictJSON\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.063564+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestStrictJSON","Output":"--- PASS: TestStrictJSON (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.063595+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestStrictJSON","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.063632+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestBodyBoundary"}
+{"Time":"2026-12-12T17:16:28.063649+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestBodyBoundary","Output":"=== RUN   TestBodyBoundary\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.064909+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestBodyBoundary","Output":"--- PASS: TestBodyBoundary (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.064939+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestBodyBoundary","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.064945+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestQueryAndMediaTypes"}
+{"Time":"2026-12-12T17:16:28.064947+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestQueryAndMediaTypes","Output":"=== RUN   TestQueryAndMediaTypes\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.065247+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestQueryAndMediaTypes","Output":"--- PASS: TestQueryAndMediaTypes (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.065307+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestQueryAndMediaTypes","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.065312+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestUnicodeTextBounds"}
+{"Time":"2026-12-12T17:16:28.065315+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestUnicodeTextBounds","Output":"=== RUN   TestUnicodeTextBounds\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.06561+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestUnicodeTextBounds","Output":"--- PASS: TestUnicodeTextBounds (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.065626+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestUnicodeTextBounds","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.065634+03:00","Action":"run","Package":"pugs-support/internal/httpapi","Test":"TestNoBodyAndUUID"}
+{"Time":"2026-12-12T17:16:28.065637+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestNoBodyAndUUID","Output":"=== RUN   TestNoBodyAndUUID\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.065846+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Test":"TestNoBodyAndUUID","Output":"--- PASS: TestNoBodyAndUUID (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.065854+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Test":"TestNoBodyAndUUID","Elapsed":0}
+{"Time":"2026-12-12T17:16:28.065857+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.376064+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresSessions","Output":"--- PASS: TestPostgresSessions (15.45s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.376134+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresSessions","Elapsed":15.45}
+{"Time":"2026-12-12T17:16:28.376143+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresClaimTransfer"}
+{"Time":"2026-12-12T17:16:28.376158+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresClaimTransfer","Output":"=== RUN   TestPostgresClaimTransfer\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.493596+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresClaimTransfer","Output":"--- PASS: TestPostgresClaimTransfer (0.12s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.493642+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresClaimTransfer","Elapsed":0.12}
+{"Time":"2026-12-12T17:16:28.493664+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCloseReopen"}
+{"Time":"2026-12-12T17:16:28.493667+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCloseReopen","Output":"=== RUN   TestPostgresCloseReopen\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.613451+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCloseReopen","Output":"--- PASS: TestPostgresCloseReopen (0.12s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.613481+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresCloseReopen","Elapsed":0.12}
+{"Time":"2026-12-12T17:16:28.613493+03:00","Action":"run","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresAppendIsolation"}
+{"Time":"2026-12-12T17:16:28.613498+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresAppendIsolation","Output":"=== RUN   TestPostgresAppendIsolation\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.728857+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresAppendIsolation","Output":"--- PASS: TestPostgresAppendIsolation (0.12s)\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:28.728895+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Test":"TestPostgresAppendIsolation","Elapsed":0.12}
+{"Time":"2026-12-12T17:16:28.728918+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-12-12T17:16:29.101992+03:00","Action":"output","Package":"pugs-support/internal/httpapi","Output":"ok  \tpugs-support/internal/httpapi\t50.073s\n"}
+{"Time":"2026-12-12T17:16:29.102043+03:00","Action":"pass","Package":"pugs-support/internal/httpapi","Elapsed":50.073}
+{"Time":"2026-12-12T17:16:29.770641+03:00","Action":"output","Package":"pugs-support/internal/store/postgres","Output":"ok  \tpugs-support/internal/store/postgres\t50.742s\n"}
+{"Time":"2026-12-12T17:16:29.770677+03:00","Action":"pass","Package":"pugs-support/internal/store/postgres","Elapsed":50.742}

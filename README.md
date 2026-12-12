@@ -12,6 +12,10 @@
 
 ## Среда и область
 
+Все команды выполняются из корня репозитория — единственной реализации продукта.
+Входы продукта: `cmd/`, `internal/`, `api/`, `scripts/`, `security/`, `docs/`,
+`.github/` и корневые файлы конфигурации/документации. Состав проверок закреплён
+в `scripts/product_scope.py`; посторонние материалы рабочего каталога не используются.
 Выполняйте команды из корня репозитория, где находится `compose.yaml`.
 Нужны Docker Desktop/Engine с Compose v2, Go 1.27.5, Python 3.13, C compiler для
 `go test -race`, сеть для первоначальной загрузки pinned образов/анализаторов.
@@ -43,6 +47,20 @@ mode 0600. A/B — user, S1/S2 — specialist. Повтор не меняет с
 и роли: различие вызывает отказ. Сначала миграция под setup role, затем app
 работает под runtime DML role без DDL/superuser. Runtime image non-root/read-only,
 входной порт loopback-only, runtime PostgreSQL без host-порта.
+
+Если стандартные порты или имя Compose уже заняты другим стендом, не трогайте его.
+Для независимого экземпляра задайте параметры **до подготовки** и используйте их
+для всех последующих команд в том же терминале:
+
+```sh
+export COMPOSE_PROJECT_NAME=pugs-root-check
+export PUGS_APP_IMAGE=pugs-support-root:local
+export PUGS_APP_PORT=18080 PUGS_TEST_PORT=15433
+export PUGS_BASE_URL=http://127.0.0.1:18080
+```
+
+Имена контейнеров и volumes изолируются Compose-проектом, host bindings остаются
+loopback-only. Параметры выбранного стенда фиксируются в runtime run-info.
 
 Если образ уже получен как CI artifact, загрузить и использовать его без пересборки:
 
@@ -80,9 +98,10 @@ python3 scripts/prepare_stand.py --test
   trap 's=$?; if [ "$s" = 0 ]; then state=success; else state=failure; fi; python3 scripts/capture_evidence.py verify --status "$state"; exit "$s"' EXIT
   gofmt -l cmd internal > docs/evidence/after/verify/format.txt
   test ! -s docs/evidence/after/verify/format.txt
-  go build ./...
-  go vet -tags=integration ./...
-  go test -tags=integration -race -count=1 -json ./... | tee docs/evidence/after/verify/go-tests.jsonl
+  python3 -m unittest discover -s scripts -p 'test_*.py' -v
+  go build ./cmd/... ./internal/...
+  go vet -tags=integration ./cmd/... ./internal/...
+  go test -tags=integration -race -count=1 -json ./cmd/... ./internal/... | tee docs/evidence/after/verify/go-tests.jsonl
 )
 ```
 
@@ -96,7 +115,7 @@ TestPostgresConcurrentNoteNoninterference: 50/51 записей, notes/read/auth
 
 ## Анализаторы
 
-SAST, секреты и source SCA не требуют запущенного приложения:
+SAST, поиск секретов и SCA исходников не требуют запущенного приложения:
 
 ```sh
 python3 scripts/security_scan.py --static
@@ -126,15 +145,31 @@ python3 scripts/security_scan.py --dast
 
 DAST выполняется только на собственном одноразовом internal-стенде без host-порта,
 с синтетическими A/B/S1/S2 и тем же app image. Публичный проход и четыре auth
-прохода сохраняют reports/coverage; 401-only не считается auth coverage. Active
-scan ограничен минутой на actor и не исчерпывает все rules/payloads. Logout и
+прохода сохраняют reports/coverage. Для каждой роли обязательны успешные чтения
+и публичная запись, для специалиста — также внутренняя запись; 401-only или
+GET/400-only не считаются полноценным auth coverage. Отдельно фиксируются ответы
+на запросы активного сканера. Active scan ограничен минутой на actor и не
+исчерпывает все rules/payloads. Logout и
 переходы проверяет controlled API harness. Исходные request-bearing reports остаются
 закрытыми в `.local/dast/`, наружу идут явно sanitized данные с original SHA-256.
 
+Сканер начинает с явно заданных requestor-запросов: конкретного UUID и валидного JSON,
+а не автоматически импортированных примеров API. Активные входы — JSON-тела;
+заголовки, URL-path и query не входят в этот активный проход. Необязательный cursor
+не генерируется из случайной строки; пагинацию проверяют отдельные Go-тесты.
+HTTP sender обновляет только `public_revision` перед валидным JSON-запросом
+сообщения/заметки, сохраняя атакующий текст и неизвестные поля. Это поддержка
+состояния сканера, не изменение политики API: устаревшие версии проверяются
+контролируемыми HTTP/DB-тестами, а не этим активным проходом.
+
 Exit коды анализаторного сценария: **0** — полный запуск без находок, **2** —
 находки для триажа, **1** — ошибка/незавершённая проверка. Ноль не доказывает
-безопасность всего продукта. Gitleaks сканирует source tree без generated reports
-и полную доступную product history; shallow clone — ошибка. Точные доказанные
+безопасность всего продукта. Gitleaks сканирует текущие файлы продукта без
+сгенерированных отчётов и полную доступную историю путей продукта, включая отчёты.
+Пути явно перечислены в `scripts/product_scope.py`; сканирование подкаталога,
+shallow clone и история с нулём коммитов завершаются ошибкой, а не «чистым» отчётом.
+Манифест сохраняет область, число коммитов, список проверенных файлов и журнал Gitleaks.
+Точные доказанные
 false positives сохраняются с исходным сигналом/обоснованием и повторным отчётом;
 не разрешается молча игнорировать каталог истории или отключать детектор.
 
@@ -145,8 +180,8 @@ false positives сохраняются с исходным сигналом/об
 в DAST. Отдельной evidence job нет; каждая job публикует собственные отчёты.
 Go tests запускаются на runner с PostgreSQL service, не в тестовом образе.
 
-Для работы GitHub Actions содержимое `general/` размещается в корне репозитория:
-GitHub загружает workflow из корневого `.github/workflows/`.
+GitHub Actions запускается непосредственно из корневого `.github/workflows/`;
+перенос файлов или дополнительная публикация подкаталога не требуются.
 
 `docs/evidence/before/` сохраняет необходимые исходные сигналы исправлений,
 `docs/evidence/after/` — последний фактический прогон классов и `run-info.json`

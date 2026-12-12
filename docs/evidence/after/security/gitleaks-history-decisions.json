@@ -1,0 +1,1662 @@
+[
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/verify/run-info.json:generic-api-key:11",
+    "source_sha256": "ccfe524d01451e13d5aff2cf534a2e36424b2c797a4e5c8eaf4f755638db8cf8",
+    "line_sha256": "029207f43d7b37e9b75eada29b5815de306eb7f1a2266a306e196b65a2ba102a",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/auth/password.go",
+    "referenced_sha256": "da821f5cbcd5a8ed7d18e881b927b1d70a19bf8fa6ab2d26e0125d6f95b71ba3"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/verify/run-info.json:generic-api-key:12",
+    "source_sha256": "ccfe524d01451e13d5aff2cf534a2e36424b2c797a4e5c8eaf4f755638db8cf8",
+    "line_sha256": "c23a666e438ec325eeab24ab822d351ace8003027c7a18b979cd9dda053d6eac",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/auth/password_test.go",
+    "referenced_sha256": "a57d19dbba0469b7d33fd21c60dd5101500da343735534f3bc1901663a95b65d"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/verify/run-info.json:generic-api-key:16",
+    "source_sha256": "ccfe524d01451e13d5aff2cf534a2e36424b2c797a4e5c8eaf4f755638db8cf8",
+    "line_sha256": "7a54732edefa4e876951d5392a127e0bebc3ba7d18a8a119ede2fa8d47064f9b",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api.go",
+    "referenced_sha256": "f0d87a7993d15fe6fed27ab354efdc14eeb955f123016e38e2c4eecf63531b4b"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/verify/run-info.json:generic-api-key:17",
+    "source_sha256": "ccfe524d01451e13d5aff2cf534a2e36424b2c797a4e5c8eaf4f755638db8cf8",
+    "line_sha256": "97172935398580c247666f7cbee9dcf4339594eaa5e7b174a34a450cd5930382",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api_integration_test.go",
+    "referenced_sha256": "8e1501350b1621fdf94cb33ab30a18b98f0818330c411a122b5562c27a116778"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/verify/run-info.json:generic-api-key:18",
+    "source_sha256": "ccfe524d01451e13d5aff2cf534a2e36424b2c797a4e5c8eaf4f755638db8cf8",
+    "line_sha256": "f76b91821cd7e5282999931c1b858fa566bdc6d66478fda4184891ab523665fa",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api_test.go",
+    "referenced_sha256": "37a8742f9db06f2c76bfd9be4091dc19094f076bdde828ffc7e76fb46e218c95"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/verify/run-info.json:generic-api-key:36",
+    "source_sha256": "ccfe524d01451e13d5aff2cf534a2e36424b2c797a4e5c8eaf4f755638db8cf8",
+    "line_sha256": "060219784f1fa15064b2e4125a09f6ea904dc7b74e6f3293ed6a604821a70a14",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/store/postgres/password_integration_test.go",
+    "referenced_sha256": "61bae7cf0ac58fc352aafd538264cbaa73aa675e5f33a5299b36452126bb0ac7"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/verify/run-info.json:generic-api-key:66",
+    "source_sha256": "ccfe524d01451e13d5aff2cf534a2e36424b2c797a4e5c8eaf4f755638db8cf8",
+    "line_sha256": "24d0a4341dec430632eea862d65256826eb7b9b9fb96386d1eed66eaa4fdf4e3",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "api/openapi.yaml",
+    "referenced_sha256": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/verify/run-info.json:generic-api-key:69",
+    "source_sha256": "ccfe524d01451e13d5aff2cf534a2e36424b2c797a4e5c8eaf4f755638db8cf8",
+    "line_sha256": "4f3b94b9f2a7877988b4c43a4dc5e0a2090faa848b0f5901190fa4a283144235",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "security/zap_auth.js",
+    "referenced_sha256": "a029e53492d978636893890c97499d5890eadf65c4233c4f4c9ff508276524af"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/stand/run-info.json:generic-api-key:11",
+    "source_sha256": "b75fd3556c94d04ceeabc442bb8bcaf276a88842d79971abc9e5ee25c101a9fc",
+    "line_sha256": "029207f43d7b37e9b75eada29b5815de306eb7f1a2266a306e196b65a2ba102a",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/auth/password.go",
+    "referenced_sha256": "da821f5cbcd5a8ed7d18e881b927b1d70a19bf8fa6ab2d26e0125d6f95b71ba3"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/stand/run-info.json:generic-api-key:12",
+    "source_sha256": "b75fd3556c94d04ceeabc442bb8bcaf276a88842d79971abc9e5ee25c101a9fc",
+    "line_sha256": "c23a666e438ec325eeab24ab822d351ace8003027c7a18b979cd9dda053d6eac",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/auth/password_test.go",
+    "referenced_sha256": "a57d19dbba0469b7d33fd21c60dd5101500da343735534f3bc1901663a95b65d"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/stand/run-info.json:generic-api-key:16",
+    "source_sha256": "b75fd3556c94d04ceeabc442bb8bcaf276a88842d79971abc9e5ee25c101a9fc",
+    "line_sha256": "7a54732edefa4e876951d5392a127e0bebc3ba7d18a8a119ede2fa8d47064f9b",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api.go",
+    "referenced_sha256": "f0d87a7993d15fe6fed27ab354efdc14eeb955f123016e38e2c4eecf63531b4b"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/stand/run-info.json:generic-api-key:17",
+    "source_sha256": "b75fd3556c94d04ceeabc442bb8bcaf276a88842d79971abc9e5ee25c101a9fc",
+    "line_sha256": "97172935398580c247666f7cbee9dcf4339594eaa5e7b174a34a450cd5930382",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api_integration_test.go",
+    "referenced_sha256": "8e1501350b1621fdf94cb33ab30a18b98f0818330c411a122b5562c27a116778"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/stand/run-info.json:generic-api-key:18",
+    "source_sha256": "b75fd3556c94d04ceeabc442bb8bcaf276a88842d79971abc9e5ee25c101a9fc",
+    "line_sha256": "f76b91821cd7e5282999931c1b858fa566bdc6d66478fda4184891ab523665fa",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api_test.go",
+    "referenced_sha256": "37a8742f9db06f2c76bfd9be4091dc19094f076bdde828ffc7e76fb46e218c95"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/stand/run-info.json:generic-api-key:36",
+    "source_sha256": "b75fd3556c94d04ceeabc442bb8bcaf276a88842d79971abc9e5ee25c101a9fc",
+    "line_sha256": "060219784f1fa15064b2e4125a09f6ea904dc7b74e6f3293ed6a604821a70a14",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/store/postgres/password_integration_test.go",
+    "referenced_sha256": "61bae7cf0ac58fc352aafd538264cbaa73aa675e5f33a5299b36452126bb0ac7"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/stand/run-info.json:generic-api-key:66",
+    "source_sha256": "b75fd3556c94d04ceeabc442bb8bcaf276a88842d79971abc9e5ee25c101a9fc",
+    "line_sha256": "24d0a4341dec430632eea862d65256826eb7b9b9fb96386d1eed66eaa4fdf4e3",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "api/openapi.yaml",
+    "referenced_sha256": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/stand/run-info.json:generic-api-key:69",
+    "source_sha256": "b75fd3556c94d04ceeabc442bb8bcaf276a88842d79971abc9e5ee25c101a9fc",
+    "line_sha256": "4f3b94b9f2a7877988b4c43a4dc5e0a2090faa848b0f5901190fa4a283144235",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "security/zap_auth.js",
+    "referenced_sha256": "a029e53492d978636893890c97499d5890eadf65c4233c4f4c9ff508276524af"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/dast/run-info.json:generic-api-key:11",
+    "source_sha256": "5296edf86aed3683e7315f55114155a520ac52df12e46c7ba3c10463c96b8fe0",
+    "line_sha256": "029207f43d7b37e9b75eada29b5815de306eb7f1a2266a306e196b65a2ba102a",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/auth/password.go",
+    "referenced_sha256": "da821f5cbcd5a8ed7d18e881b927b1d70a19bf8fa6ab2d26e0125d6f95b71ba3"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/dast/run-info.json:generic-api-key:12",
+    "source_sha256": "5296edf86aed3683e7315f55114155a520ac52df12e46c7ba3c10463c96b8fe0",
+    "line_sha256": "c23a666e438ec325eeab24ab822d351ace8003027c7a18b979cd9dda053d6eac",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/auth/password_test.go",
+    "referenced_sha256": "a57d19dbba0469b7d33fd21c60dd5101500da343735534f3bc1901663a95b65d"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/dast/run-info.json:generic-api-key:16",
+    "source_sha256": "5296edf86aed3683e7315f55114155a520ac52df12e46c7ba3c10463c96b8fe0",
+    "line_sha256": "7a54732edefa4e876951d5392a127e0bebc3ba7d18a8a119ede2fa8d47064f9b",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api.go",
+    "referenced_sha256": "f0d87a7993d15fe6fed27ab354efdc14eeb955f123016e38e2c4eecf63531b4b"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/dast/run-info.json:generic-api-key:17",
+    "source_sha256": "5296edf86aed3683e7315f55114155a520ac52df12e46c7ba3c10463c96b8fe0",
+    "line_sha256": "97172935398580c247666f7cbee9dcf4339594eaa5e7b174a34a450cd5930382",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api_integration_test.go",
+    "referenced_sha256": "8e1501350b1621fdf94cb33ab30a18b98f0818330c411a122b5562c27a116778"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/dast/run-info.json:generic-api-key:18",
+    "source_sha256": "5296edf86aed3683e7315f55114155a520ac52df12e46c7ba3c10463c96b8fe0",
+    "line_sha256": "f76b91821cd7e5282999931c1b858fa566bdc6d66478fda4184891ab523665fa",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api_test.go",
+    "referenced_sha256": "37a8742f9db06f2c76bfd9be4091dc19094f076bdde828ffc7e76fb46e218c95"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/dast/run-info.json:generic-api-key:36",
+    "source_sha256": "5296edf86aed3683e7315f55114155a520ac52df12e46c7ba3c10463c96b8fe0",
+    "line_sha256": "060219784f1fa15064b2e4125a09f6ea904dc7b74e6f3293ed6a604821a70a14",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/store/postgres/password_integration_test.go",
+    "referenced_sha256": "61bae7cf0ac58fc352aafd538264cbaa73aa675e5f33a5299b36452126bb0ac7"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/dast/run-info.json:generic-api-key:66",
+    "source_sha256": "5296edf86aed3683e7315f55114155a520ac52df12e46c7ba3c10463c96b8fe0",
+    "line_sha256": "24d0a4341dec430632eea862d65256826eb7b9b9fb96386d1eed66eaa4fdf4e3",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "api/openapi.yaml",
+    "referenced_sha256": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/dast/run-info.json:generic-api-key:69",
+    "source_sha256": "5296edf86aed3683e7315f55114155a520ac52df12e46c7ba3c10463c96b8fe0",
+    "line_sha256": "4f3b94b9f2a7877988b4c43a4dc5e0a2090faa848b0f5901190fa4a283144235",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "security/zap_auth.js",
+    "referenced_sha256": "a029e53492d978636893890c97499d5890eadf65c4233c4f4c9ff508276524af"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/run-info.json:generic-api-key:11",
+    "source_sha256": "2d32f57873aa40f43148a070b1ac2dc38152a86912b70a6f563993529bf8e299",
+    "line_sha256": "029207f43d7b37e9b75eada29b5815de306eb7f1a2266a306e196b65a2ba102a",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/auth/password.go",
+    "referenced_sha256": "da821f5cbcd5a8ed7d18e881b927b1d70a19bf8fa6ab2d26e0125d6f95b71ba3"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/run-info.json:generic-api-key:12",
+    "source_sha256": "2d32f57873aa40f43148a070b1ac2dc38152a86912b70a6f563993529bf8e299",
+    "line_sha256": "c23a666e438ec325eeab24ab822d351ace8003027c7a18b979cd9dda053d6eac",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/auth/password_test.go",
+    "referenced_sha256": "a57d19dbba0469b7d33fd21c60dd5101500da343735534f3bc1901663a95b65d"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/run-info.json:generic-api-key:16",
+    "source_sha256": "2d32f57873aa40f43148a070b1ac2dc38152a86912b70a6f563993529bf8e299",
+    "line_sha256": "7a54732edefa4e876951d5392a127e0bebc3ba7d18a8a119ede2fa8d47064f9b",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api.go",
+    "referenced_sha256": "f0d87a7993d15fe6fed27ab354efdc14eeb955f123016e38e2c4eecf63531b4b"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/run-info.json:generic-api-key:17",
+    "source_sha256": "2d32f57873aa40f43148a070b1ac2dc38152a86912b70a6f563993529bf8e299",
+    "line_sha256": "97172935398580c247666f7cbee9dcf4339594eaa5e7b174a34a450cd5930382",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api_integration_test.go",
+    "referenced_sha256": "8e1501350b1621fdf94cb33ab30a18b98f0818330c411a122b5562c27a116778"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/run-info.json:generic-api-key:18",
+    "source_sha256": "2d32f57873aa40f43148a070b1ac2dc38152a86912b70a6f563993529bf8e299",
+    "line_sha256": "f76b91821cd7e5282999931c1b858fa566bdc6d66478fda4184891ab523665fa",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/httpapi/api_test.go",
+    "referenced_sha256": "37a8742f9db06f2c76bfd9be4091dc19094f076bdde828ffc7e76fb46e218c95"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/run-info.json:generic-api-key:36",
+    "source_sha256": "2d32f57873aa40f43148a070b1ac2dc38152a86912b70a6f563993529bf8e299",
+    "line_sha256": "060219784f1fa15064b2e4125a09f6ea904dc7b74e6f3293ed6a604821a70a14",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "internal/store/postgres/password_integration_test.go",
+    "referenced_sha256": "61bae7cf0ac58fc352aafd538264cbaa73aa675e5f33a5299b36452126bb0ac7"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/run-info.json:generic-api-key:66",
+    "source_sha256": "2d32f57873aa40f43148a070b1ac2dc38152a86912b70a6f563993529bf8e299",
+    "line_sha256": "24d0a4341dec430632eea862d65256826eb7b9b9fb96386d1eed66eaa4fdf4e3",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "api/openapi.yaml",
+    "referenced_sha256": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/run-info.json:generic-api-key:69",
+    "source_sha256": "2d32f57873aa40f43148a070b1ac2dc38152a86912b70a6f563993529bf8e299",
+    "line_sha256": "4f3b94b9f2a7877988b4c43a4dc5e0a2090faa848b0f5901190fa4a283144235",
+    "reason": "source_sha256 entry matches source file bytes in the scanned revision",
+    "referenced_source": "security/zap_auth.js",
+    "referenced_sha256": "a029e53492d978636893890c97499d5890eadf65c4233c4f4c9ff508276524af"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:119",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "8fe3d9222c7e36eaf5ab5873d2b82d223bf162be27083f86811d459e95aaaedb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:191",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "d2adba1d0829c43a1bbf769f7f2a6a130077b859c7a07c6cdab49f19a3ddfd73",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:265",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "4dbd12711b641d616c445964b3bae8980266da45ed99618584940e2da8cfa509",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:423",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "cd1ea81400940725900b9b3e2fa2815dc784977abaad185377c270656dd175bc",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:439",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "cbb8284a0f96063d34f06e12e3fcfcca211fc8dc6e5dcd9b501d3ab47b0c0ab8",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:443",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "14b7c280c99efc7e85b920b3063279b8db77ca2c299ff43c59778135e0855ce0",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:447",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "0659f4c1185d0ec729d202c525e5f53325f20a4c5c3166de55216b2804cf8c9a",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:526",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "55b3fcc489008d071963b96e94236529140f93c32599efa950007d85f5350e5e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:530",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "cbb0ced1f89c5315e96e10bd11ead754d87fa0cd0539f96bc9d4bba750c44919",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:611",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "2e362fdb9b3110af594b27caf76fe476d0e4ad1aff1a8004c101ed9cff53a62c",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:683",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "4a91a72ec29eadc35c8d85e0e05945a43d230f23254eaa8d83c1311e98f38a5e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:760",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "de72d8593938b1ca496662b1b338900e4e0f51ae2fb40066a2b1d8eefe933d8e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:840",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "df9053ad5b8a082c5e8e9d7837d2a17dce39df8be1b199610c1fcdcc13bd36be",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:917",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "3fb1563af0579c77feb3c4f4058bc456d52400b8e7c388297ed51c13a57ecaee",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1019",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "2ace3845b16c7cb41a68fd40d71b3882bf02bdadd583ccc4c893cd85b57551c2",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1096",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "e81a6497112409b3c3d7730321859602bf7b8f6b56c35762f5e4cfa47f3eebba",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1173",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "f5ec31f24d80f12049ecfdc1805b107f5200a3545f606436001f3137a7ea1b82",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1257",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "73c92de03a53661d9d52fa439c26ad2bd07c7cda5006030f5d09019a49e16ebb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1337",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "1f8806dfc6bb0f8daf842f579bb664244cff8038e29ec2d28466bcfc931b3c81",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1417",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "3a09d686d8fe38cc1d8b6574e9776f0943299df003bce897864543018bd6d2c6",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1497",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "80f034113d290791b5ca12b6c273f7877c71d444e6c7da5f05f9fe7d92d961f1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1577",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "e96e7a47f293916f442042024fa548ae1a633984705ce89b4770e1b6ab309f0b",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1654",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "69cb1018c84abb30c1a9fcbab43aaecbb08c3d70821467b937b784d9db853d8c",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1731",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "58eea36fd7357fca9d07451737fa272655be07642d98e59e8f3e700b8c556e99",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1809",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "7d47258013e0922519f865d8809f9fc8cc414d73ea7316268b5abfbe8e5d5c7d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1889",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "cac845515088fbed9d6755f5efac23473e84b9f462884f80083f6b69f40ffe91",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:1968",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "16626477647c3d83d6a043d0872483bed78e39d4f2c9382062fff4e7cbe0ec4d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2045",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "3ed6a623f698b5f315cec97504eb863ffe49afd201ba53f1a9391a44d2d7f745",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2122",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "54354b652fa5e215a3f21d7c575da6539d1ecc82513bd4118bf20cc7599f61b0",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2199",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "866183ed39b5fdbf6ec666ccfde84fa8e5aeae8fe4ab071dcede85a019516979",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2279",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "c48be387029992e426e29e0fd95e7e16e599dc8581c59ba1c1dfb12d1b9d423f",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2360",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "5bc029937cb5417028a3f201884f44387e5b8927335194d59e3bbf7ccafc32d4",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2439",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "4cfbe1dc18a2c2397e2ab99907ab6d73afd96d39909f107392918241d2ea8b3a",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2522",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "e84ab41f3244c36d90a05355139dbe45e1582dbe00b4893acb1c87c280fe68dd",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2605",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "3bbdd75bff77d0fe15b3a961967a521018437d53c8812b34fd9e2287fcc93eee",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2685",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "fabba2fd7ba455d3341ed8d998036e2620d0ee7a742ba8df4a6fb0d36cbd5356",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2771",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "9f87bf56968de9dba8b524e1dc4e748c2041e5dcdddbe5192df954c0a98fed26",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2875",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "0d226577f2a7a15a58d3b1c6492d13cc4d4c1fe65de32f4307aa23f8966ab906",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:2990",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "bd55aa633177d7fd6f66999908ad51484b00925d59e5e6e63cb6af2eb9f6b3b1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3068",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "690f5ef000ba1d59852bd194e525846f75f340cf5a4e2364dcd2d824b2e7f153",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3252",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "e0d0ee82ddde6e368593d4290295b8020b781b4e49e0cfc40463b469421db97d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3340",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "a85329db97b0b93bc5ffee4fd890d351cdd8030ed61fbacd646c88f3927f8d70",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3414",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "afaefb25551a43092aecaa4af49003fa4cc6e4154731e9b65e33d6c12a6dfa11",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3496",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "082ef2d29af182a7d1c0ae10a88ccfc555a8ead346bf8026c66486feacf031f7",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3576",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "b59ca2fc83595201a2476ffee67ed5bd8ad03347ee4618218ee6b23607ffca68",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3772",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "3113087b9bff269570d236c1fb117b61974026a47483235aeb4a574f93233a52",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3849",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "d88033e5fb67b6e2d92f7fe2cd1550fc2d145952696e868572de1f4fb0764680",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:3926",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "9ddb7fe7650398dfac3793446f446f5b651d9a9fcca6544c3e586a368f7bf1f8",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4006",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "ab1c72f031e5a0650486ea345409518cdb8a7be9c7058a50c9ece8fe8da3ee56",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4085",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "32e7b4265cbc937f2f48b09e20fd39c225f202be9c74124212a13d7ec0edfb50",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4157",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "b5418277daf24f575a2b2767392c58083462761c63e5b1723d419dae564cd519",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4229",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "1efaeabc9b4b5030f432b0fae95c2483b6441fb9f8eee068881ce929b86e8224",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4312",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "3405ba52a293c46a2d58177b4cc34fba9e31d62d82eb8fcda4146f2a275a46d9",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4384",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "4c6e7f608a7c7c6716a134b52b64fb823eae2d73133a11c5adeadb4184de7252",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4456",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "0162b541255921d2e2d89f7529736579c37c8865fc14f624bee5bab7c0bf4144",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4536",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "ae18894418ac4d418d87b285ad1c6b81b7f15cd99d3077f231d414093e9ed4ad",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4622",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "78f60098f35aa57b7ab8dd7d0ecc52bd89dbf9bdd800fbc55659c3e944e5d3ac",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4702",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "d9728387e65aa2b7a1f4ee02989b7dd963f783e17691d56a949e2560100f72ae",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4811",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "53c5da07f9745842639d03143d6b0884c8da95a0413673f28e4e9f0c7e706566",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4889",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "f1c79fa786a1cad5808fd59876283de5a3b069e4e77c718d5f80927a409a6051",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:4966",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "0ad1a072bf19313b185aba26572c782893a7f04c4a336759aec729f5e17c1dbb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:21248",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "3eae3a5f276e9e656b0a8eff021ec5f48429bb18412c083e9a53072d6e26d5a2",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:21317",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "8dcc5b37c02a043d51a657b50f2c85a78a32f337a38d668bb4b9306afabc00d1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:21390",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "4768efa90d74c37f26ea459ab9b16d37bb606f1fd856fe274e5a9a7702c2be54",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:21458",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "d3d8ff5e1c75b6058cd56304a081acf64c92cbe8aafdb4c53d50b057ce609748",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:21528",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "53243e5da667a7fa1f192b687eb8546046c6ce483b026ae17e048add21d1c3fa",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:21629",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "0d226577f2a7a15a58d3b1c6492d13cc4d4c1fe65de32f4307aa23f8966ab906",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:21785",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "1832f0d19cdb66e0e1f05684022cd1e618a063fe3d8ed33fa28a34aa85ab3f5b",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:21915",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "c5b14efd02886f0bf4059044c9be5679a443bbb930873304bbcab41da3093a79",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:22065",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "612cba50a2ba0ede9282ae863085967dbbe9d8375cb77f5059af9613ba75eead",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:23775",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "09008e72d94ec8c6192c24b1c663fe0aab84e6b006e54ef7b7c181b9a3b17181",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:23853",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "8ee7514ff7a897404267e288cc32f29dd58ca15ecffb2ebdf0550e26af03a704",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:24144",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "a162975a0d1da942d282879dd0e951102ffb133dd2c6f58b17553e6570778469",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:24468",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "7355d144d6231cc45f06aabccda3f41a99d0ff3edaa3ded71348efce7ea52293",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:24472",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "778289b7c1efd0f6376a5f79baaf6cab256febfc5a0806dcd3105c61a1dcb0e7",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:24476",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "b8cc4d9f40d3c933375de61f1cbde20184d998ef4b4f9afcd947ac3520b1af48",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:24480",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "e5e609ac14ec3ccd347fbba3a20c5eae7f258af76c7035e76a9b752ea09edb48",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/after/security/govulncheck-source.json:sourcegraph-access-token:24699",
+    "source_sha256": "e4f0fe51413b4d9e083b7a1389a318e7084bbe11f1927aadfce66fc2b363a28a",
+    "line_sha256": "819bb2a220391c53fc6dffe77ae1548981fdf2cf8708a5d534e044bac26710a6",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:140",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "3eae3a5f276e9e656b0a8eff021ec5f48429bb18412c083e9a53072d6e26d5a2",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:209",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "8dcc5b37c02a043d51a657b50f2c85a78a32f337a38d668bb4b9306afabc00d1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:282",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "4768efa90d74c37f26ea459ab9b16d37bb606f1fd856fe274e5a9a7702c2be54",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:350",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "d3d8ff5e1c75b6058cd56304a081acf64c92cbe8aafdb4c53d50b057ce609748",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:420",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "53243e5da667a7fa1f192b687eb8546046c6ce483b026ae17e048add21d1c3fa",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:521",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "0d226577f2a7a15a58d3b1c6492d13cc4d4c1fe65de32f4307aa23f8966ab906",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:677",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "1832f0d19cdb66e0e1f05684022cd1e618a063fe3d8ed33fa28a34aa85ab3f5b",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:807",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "c5b14efd02886f0bf4059044c9be5679a443bbb930873304bbcab41da3093a79",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:957",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "612cba50a2ba0ede9282ae863085967dbbe9d8375cb77f5059af9613ba75eead",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:2655",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "a162975a0d1da942d282879dd0e951102ffb133dd2c6f58b17553e6570778469",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:2979",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "7355d144d6231cc45f06aabccda3f41a99d0ff3edaa3ded71348efce7ea52293",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:2983",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "778289b7c1efd0f6376a5f79baaf6cab256febfc5a0806dcd3105c61a1dcb0e7",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:2987",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "b8cc4d9f40d3c933375de61f1cbde20184d998ef4b4f9afcd947ac3520b1af48",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:2991",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "e5e609ac14ec3ccd347fbba3a20c5eae7f258af76c7035e76a9b752ea09edb48",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3210",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "819bb2a220391c53fc6dffe77ae1548981fdf2cf8708a5d534e044bac26710a6",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3277",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "8fe3d9222c7e36eaf5ab5873d2b82d223bf162be27083f86811d459e95aaaedb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3349",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "d2adba1d0829c43a1bbf769f7f2a6a130077b859c7a07c6cdab49f19a3ddfd73",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3423",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "4dbd12711b641d616c445964b3bae8980266da45ed99618584940e2da8cfa509",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3581",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "cd1ea81400940725900b9b3e2fa2815dc784977abaad185377c270656dd175bc",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3597",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "cbb8284a0f96063d34f06e12e3fcfcca211fc8dc6e5dcd9b501d3ab47b0c0ab8",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3601",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "14b7c280c99efc7e85b920b3063279b8db77ca2c299ff43c59778135e0855ce0",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3605",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "0659f4c1185d0ec729d202c525e5f53325f20a4c5c3166de55216b2804cf8c9a",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3684",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "55b3fcc489008d071963b96e94236529140f93c32599efa950007d85f5350e5e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3688",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "cbb0ced1f89c5315e96e10bd11ead754d87fa0cd0539f96bc9d4bba750c44919",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3769",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "2e362fdb9b3110af594b27caf76fe476d0e4ad1aff1a8004c101ed9cff53a62c",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3841",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "4a91a72ec29eadc35c8d85e0e05945a43d230f23254eaa8d83c1311e98f38a5e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3918",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "de72d8593938b1ca496662b1b338900e4e0f51ae2fb40066a2b1d8eefe933d8e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:3998",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "df9053ad5b8a082c5e8e9d7837d2a17dce39df8be1b199610c1fcdcc13bd36be",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4075",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "3fb1563af0579c77feb3c4f4058bc456d52400b8e7c388297ed51c13a57ecaee",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4177",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "2ace3845b16c7cb41a68fd40d71b3882bf02bdadd583ccc4c893cd85b57551c2",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4254",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "e81a6497112409b3c3d7730321859602bf7b8f6b56c35762f5e4cfa47f3eebba",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4331",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "f5ec31f24d80f12049ecfdc1805b107f5200a3545f606436001f3137a7ea1b82",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4415",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "73c92de03a53661d9d52fa439c26ad2bd07c7cda5006030f5d09019a49e16ebb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4495",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "1f8806dfc6bb0f8daf842f579bb664244cff8038e29ec2d28466bcfc931b3c81",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4575",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "3a09d686d8fe38cc1d8b6574e9776f0943299df003bce897864543018bd6d2c6",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4655",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "80f034113d290791b5ca12b6c273f7877c71d444e6c7da5f05f9fe7d92d961f1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4735",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "e96e7a47f293916f442042024fa548ae1a633984705ce89b4770e1b6ab309f0b",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4812",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "69cb1018c84abb30c1a9fcbab43aaecbb08c3d70821467b937b784d9db853d8c",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4889",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "58eea36fd7357fca9d07451737fa272655be07642d98e59e8f3e700b8c556e99",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:4967",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "7d47258013e0922519f865d8809f9fc8cc414d73ea7316268b5abfbe8e5d5c7d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5047",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "cac845515088fbed9d6755f5efac23473e84b9f462884f80083f6b69f40ffe91",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5126",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "16626477647c3d83d6a043d0872483bed78e39d4f2c9382062fff4e7cbe0ec4d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5203",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "3ed6a623f698b5f315cec97504eb863ffe49afd201ba53f1a9391a44d2d7f745",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5280",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "54354b652fa5e215a3f21d7c575da6539d1ecc82513bd4118bf20cc7599f61b0",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5357",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "866183ed39b5fdbf6ec666ccfde84fa8e5aeae8fe4ab071dcede85a019516979",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5437",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "c48be387029992e426e29e0fd95e7e16e599dc8581c59ba1c1dfb12d1b9d423f",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5518",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "5bc029937cb5417028a3f201884f44387e5b8927335194d59e3bbf7ccafc32d4",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5597",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "4cfbe1dc18a2c2397e2ab99907ab6d73afd96d39909f107392918241d2ea8b3a",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5680",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "e84ab41f3244c36d90a05355139dbe45e1582dbe00b4893acb1c87c280fe68dd",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5763",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "3bbdd75bff77d0fe15b3a961967a521018437d53c8812b34fd9e2287fcc93eee",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5843",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "fabba2fd7ba455d3341ed8d998036e2620d0ee7a742ba8df4a6fb0d36cbd5356",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:5929",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "9f87bf56968de9dba8b524e1dc4e748c2041e5dcdddbe5192df954c0a98fed26",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6033",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "0d226577f2a7a15a58d3b1c6492d13cc4d4c1fe65de32f4307aa23f8966ab906",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6148",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "bd55aa633177d7fd6f66999908ad51484b00925d59e5e6e63cb6af2eb9f6b3b1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6226",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "690f5ef000ba1d59852bd194e525846f75f340cf5a4e2364dcd2d824b2e7f153",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6410",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "e0d0ee82ddde6e368593d4290295b8020b781b4e49e0cfc40463b469421db97d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6498",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "a85329db97b0b93bc5ffee4fd890d351cdd8030ed61fbacd646c88f3927f8d70",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6572",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "afaefb25551a43092aecaa4af49003fa4cc6e4154731e9b65e33d6c12a6dfa11",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6654",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "082ef2d29af182a7d1c0ae10a88ccfc555a8ead346bf8026c66486feacf031f7",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6734",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "b59ca2fc83595201a2476ffee67ed5bd8ad03347ee4618218ee6b23607ffca68",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:6930",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "3113087b9bff269570d236c1fb117b61974026a47483235aeb4a574f93233a52",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7007",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "d88033e5fb67b6e2d92f7fe2cd1550fc2d145952696e868572de1f4fb0764680",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7084",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "9ddb7fe7650398dfac3793446f446f5b651d9a9fcca6544c3e586a368f7bf1f8",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7164",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "ab1c72f031e5a0650486ea345409518cdb8a7be9c7058a50c9ece8fe8da3ee56",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7243",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "32e7b4265cbc937f2f48b09e20fd39c225f202be9c74124212a13d7ec0edfb50",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7315",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "b5418277daf24f575a2b2767392c58083462761c63e5b1723d419dae564cd519",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7387",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "1efaeabc9b4b5030f432b0fae95c2483b6441fb9f8eee068881ce929b86e8224",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7470",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "3405ba52a293c46a2d58177b4cc34fba9e31d62d82eb8fcda4146f2a275a46d9",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7542",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "4c6e7f608a7c7c6716a134b52b64fb823eae2d73133a11c5adeadb4184de7252",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7614",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "0162b541255921d2e2d89f7529736579c37c8865fc14f624bee5bab7c0bf4144",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7694",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "ae18894418ac4d418d87b285ad1c6b81b7f15cd99d3077f231d414093e9ed4ad",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7780",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "78f60098f35aa57b7ab8dd7d0ecc52bd89dbf9bdd800fbc55659c3e944e5d3ac",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7860",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "d9728387e65aa2b7a1f4ee02989b7dd963f783e17691d56a949e2560100f72ae",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:7969",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "53c5da07f9745842639d03143d6b0884c8da95a0413673f28e4e9f0c7e706566",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:8047",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "f1c79fa786a1cad5808fd59876283de5a3b069e4e77c718d5f80927a409a6051",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:8124",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "0ad1a072bf19313b185aba26572c782893a7f04c4a336759aec729f5e17c1dbb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:24393",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "09008e72d94ec8c6192c24b1c663fe0aab84e6b006e54ef7b7c181b9a3b17181",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-source.json:sourcegraph-access-token:24471",
+    "source_sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+    "line_sha256": "8ee7514ff7a897404267e288cc32f29dd58ca15ecffb2ebdf0550e26af03a704",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:113",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "a162975a0d1da942d282879dd0e951102ffb133dd2c6f58b17553e6570778469",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:437",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "7355d144d6231cc45f06aabccda3f41a99d0ff3edaa3ded71348efce7ea52293",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:441",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "778289b7c1efd0f6376a5f79baaf6cab256febfc5a0806dcd3105c61a1dcb0e7",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:445",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "b8cc4d9f40d3c933375de61f1cbde20184d998ef4b4f9afcd947ac3520b1af48",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:449",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "e5e609ac14ec3ccd347fbba3a20c5eae7f258af76c7035e76a9b752ea09edb48",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:668",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "819bb2a220391c53fc6dffe77ae1548981fdf2cf8708a5d534e044bac26710a6",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:756",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "3eae3a5f276e9e656b0a8eff021ec5f48429bb18412c083e9a53072d6e26d5a2",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:825",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "8dcc5b37c02a043d51a657b50f2c85a78a32f337a38d668bb4b9306afabc00d1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:898",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "4768efa90d74c37f26ea459ab9b16d37bb606f1fd856fe274e5a9a7702c2be54",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:966",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "d3d8ff5e1c75b6058cd56304a081acf64c92cbe8aafdb4c53d50b057ce609748",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:1036",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "53243e5da667a7fa1f192b687eb8546046c6ce483b026ae17e048add21d1c3fa",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:1137",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "0d226577f2a7a15a58d3b1c6492d13cc4d4c1fe65de32f4307aa23f8966ab906",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:1293",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "1832f0d19cdb66e0e1f05684022cd1e618a063fe3d8ed33fa28a34aa85ab3f5b",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:1423",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "c5b14efd02886f0bf4059044c9be5679a443bbb930873304bbcab41da3093a79",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:1573",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "612cba50a2ba0ede9282ae863085967dbbe9d8375cb77f5059af9613ba75eead",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3283",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "09008e72d94ec8c6192c24b1c663fe0aab84e6b006e54ef7b7c181b9a3b17181",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3361",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "8ee7514ff7a897404267e288cc32f29dd58ca15ecffb2ebdf0550e26af03a704",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3656",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "8fe3d9222c7e36eaf5ab5873d2b82d223bf162be27083f86811d459e95aaaedb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3728",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "d2adba1d0829c43a1bbf769f7f2a6a130077b859c7a07c6cdab49f19a3ddfd73",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3802",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "4dbd12711b641d616c445964b3bae8980266da45ed99618584940e2da8cfa509",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3960",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "cd1ea81400940725900b9b3e2fa2815dc784977abaad185377c270656dd175bc",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3976",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "cbb8284a0f96063d34f06e12e3fcfcca211fc8dc6e5dcd9b501d3ab47b0c0ab8",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3980",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "14b7c280c99efc7e85b920b3063279b8db77ca2c299ff43c59778135e0855ce0",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:3984",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "0659f4c1185d0ec729d202c525e5f53325f20a4c5c3166de55216b2804cf8c9a",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4063",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "55b3fcc489008d071963b96e94236529140f93c32599efa950007d85f5350e5e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4067",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "cbb0ced1f89c5315e96e10bd11ead754d87fa0cd0539f96bc9d4bba750c44919",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4148",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "2e362fdb9b3110af594b27caf76fe476d0e4ad1aff1a8004c101ed9cff53a62c",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4220",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "4a91a72ec29eadc35c8d85e0e05945a43d230f23254eaa8d83c1311e98f38a5e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4297",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "de72d8593938b1ca496662b1b338900e4e0f51ae2fb40066a2b1d8eefe933d8e",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4377",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "df9053ad5b8a082c5e8e9d7837d2a17dce39df8be1b199610c1fcdcc13bd36be",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4454",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "3fb1563af0579c77feb3c4f4058bc456d52400b8e7c388297ed51c13a57ecaee",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4556",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "2ace3845b16c7cb41a68fd40d71b3882bf02bdadd583ccc4c893cd85b57551c2",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4633",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "e81a6497112409b3c3d7730321859602bf7b8f6b56c35762f5e4cfa47f3eebba",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4710",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "f5ec31f24d80f12049ecfdc1805b107f5200a3545f606436001f3137a7ea1b82",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4794",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "73c92de03a53661d9d52fa439c26ad2bd07c7cda5006030f5d09019a49e16ebb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4874",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "1f8806dfc6bb0f8daf842f579bb664244cff8038e29ec2d28466bcfc931b3c81",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:4954",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "3a09d686d8fe38cc1d8b6574e9776f0943299df003bce897864543018bd6d2c6",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5034",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "80f034113d290791b5ca12b6c273f7877c71d444e6c7da5f05f9fe7d92d961f1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5114",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "e96e7a47f293916f442042024fa548ae1a633984705ce89b4770e1b6ab309f0b",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5191",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "69cb1018c84abb30c1a9fcbab43aaecbb08c3d70821467b937b784d9db853d8c",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5268",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "58eea36fd7357fca9d07451737fa272655be07642d98e59e8f3e700b8c556e99",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5346",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "7d47258013e0922519f865d8809f9fc8cc414d73ea7316268b5abfbe8e5d5c7d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5426",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "cac845515088fbed9d6755f5efac23473e84b9f462884f80083f6b69f40ffe91",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5505",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "16626477647c3d83d6a043d0872483bed78e39d4f2c9382062fff4e7cbe0ec4d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5582",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "3ed6a623f698b5f315cec97504eb863ffe49afd201ba53f1a9391a44d2d7f745",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5659",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "54354b652fa5e215a3f21d7c575da6539d1ecc82513bd4118bf20cc7599f61b0",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5736",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "866183ed39b5fdbf6ec666ccfde84fa8e5aeae8fe4ab071dcede85a019516979",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5816",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "c48be387029992e426e29e0fd95e7e16e599dc8581c59ba1c1dfb12d1b9d423f",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5897",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "5bc029937cb5417028a3f201884f44387e5b8927335194d59e3bbf7ccafc32d4",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:5976",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "4cfbe1dc18a2c2397e2ab99907ab6d73afd96d39909f107392918241d2ea8b3a",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6059",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "e84ab41f3244c36d90a05355139dbe45e1582dbe00b4893acb1c87c280fe68dd",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6142",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "3bbdd75bff77d0fe15b3a961967a521018437d53c8812b34fd9e2287fcc93eee",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6222",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "fabba2fd7ba455d3341ed8d998036e2620d0ee7a742ba8df4a6fb0d36cbd5356",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6308",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "9f87bf56968de9dba8b524e1dc4e748c2041e5dcdddbe5192df954c0a98fed26",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6412",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "0d226577f2a7a15a58d3b1c6492d13cc4d4c1fe65de32f4307aa23f8966ab906",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6527",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "bd55aa633177d7fd6f66999908ad51484b00925d59e5e6e63cb6af2eb9f6b3b1",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6605",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "690f5ef000ba1d59852bd194e525846f75f340cf5a4e2364dcd2d824b2e7f153",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6789",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "e0d0ee82ddde6e368593d4290295b8020b781b4e49e0cfc40463b469421db97d",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6877",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "a85329db97b0b93bc5ffee4fd890d351cdd8030ed61fbacd646c88f3927f8d70",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:6951",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "afaefb25551a43092aecaa4af49003fa4cc6e4154731e9b65e33d6c12a6dfa11",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7033",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "082ef2d29af182a7d1c0ae10a88ccfc555a8ead346bf8026c66486feacf031f7",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7113",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "b59ca2fc83595201a2476ffee67ed5bd8ad03347ee4618218ee6b23607ffca68",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7309",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "3113087b9bff269570d236c1fb117b61974026a47483235aeb4a574f93233a52",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7386",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "d88033e5fb67b6e2d92f7fe2cd1550fc2d145952696e868572de1f4fb0764680",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7463",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "9ddb7fe7650398dfac3793446f446f5b651d9a9fcca6544c3e586a368f7bf1f8",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7543",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "ab1c72f031e5a0650486ea345409518cdb8a7be9c7058a50c9ece8fe8da3ee56",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7622",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "32e7b4265cbc937f2f48b09e20fd39c225f202be9c74124212a13d7ec0edfb50",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7694",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "b5418277daf24f575a2b2767392c58083462761c63e5b1723d419dae564cd519",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7766",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "1efaeabc9b4b5030f432b0fae95c2483b6441fb9f8eee068881ce929b86e8224",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7849",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "3405ba52a293c46a2d58177b4cc34fba9e31d62d82eb8fcda4146f2a275a46d9",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7921",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "4c6e7f608a7c7c6716a134b52b64fb823eae2d73133a11c5adeadb4184de7252",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:7993",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "0162b541255921d2e2d89f7529736579c37c8865fc14f624bee5bab7c0bf4144",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:8073",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "ae18894418ac4d418d87b285ad1c6b81b7f15cd99d3077f231d414093e9ed4ad",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:8159",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "78f60098f35aa57b7ab8dd7d0ecc52bd89dbf9bdd800fbc55659c3e944e5d3ac",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:8239",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "d9728387e65aa2b7a1f4ee02989b7dd963f783e17691d56a949e2560100f72ae",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:8348",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "53c5da07f9745842639d03143d6b0884c8da95a0413673f28e4e9f0c7e706566",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:8426",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "f1c79fa786a1cad5808fd59876283de5a3b069e4e77c718d5f80927a409a6051",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  },
+  {
+    "fingerprint": "38afde509ce27098d5494de59c633024b356722a:docs/evidence/before/static/govulncheck-binary.json:sourcegraph-access-token:8503",
+    "source_sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+    "line_sha256": "0ad1a072bf19313b185aba26572c782893a7f04c4a336759aec729f5e17c1dbb",
+    "reason": "Exact public advisory fix-commit URL, no credentials/query/userinfo"
+  }
+]
