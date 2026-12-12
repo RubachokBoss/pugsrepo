@@ -1,0 +1,29 @@
+docs/findings-register.md
+  s_1d38661ba907de::t_73f93ba3f3e7a8 48-57
+.github/workflows/ci.yml
+  s_1d38661ba907de::t_1d22a6478f6d6c 72
+scripts/security_scan.py
+  s_1d38661ba907de::t_1d22a6478f6d6c 30-32,34-71,188,190-196,199-210
+  s_1d38661ba907de::t_1df459cc5afae3 33,197-198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2074f3d4f05a74ccab3bbdbeadbb80c27b40f0f6",
+  "prompts": {},
+  "humans": {
+    "h_1057f54fc71554": {
+      "author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  },
+  "sessions": {
+    "s_1d38661ba907de": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d95dbdecdffeoC1adYm4ihZ6Bb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
