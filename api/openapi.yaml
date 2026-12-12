@@ -3,7 +3,7 @@ info:
   title: Pugs Support
   version: 1.0.0
   description: |
-    Cumulative delivery 1/3; only listed paths are implemented.
+    Cumulative delivery 2/3; only listed paths are implemented.
     Shared schemas/descriptions also describe the final target, not test results.
     Synthetic isolated educational API, not public production. No cookie auth/CORS.
     Protected requests accept exactly one Authorization Bearer header; client role,
@@ -83,6 +83,78 @@ paths:
         '401': {$ref: '#/components/responses/Unauthenticated'}
         '413': {$ref: '#/components/responses/TooLarge'}
         '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets:
+    get:
+      operationId: listTickets
+      description: ACL applied before keyset pagination. created_at DESC, id DESC. No total count. No snapshot promised between pages.
+      parameters: &pageParams
+        - {$ref: '#/components/parameters/Limit'}
+        - {$ref: '#/components/parameters/Cursor'}
+      responses:
+        '200':
+          description: Accessible public cards only.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/TicketPage'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}:
+    parameters: &ticketParams
+      - {$ref: '#/components/parameters/TicketID'}
+    get:
+      operationId: detailTicket
+      description: Consistent public snapshot. Author always reads own card. Specialists read new/unassigned or their assigned in-progress/closed card; otherwise 404.
+      responses:
+        '200': {$ref: '#/components/responses/Ticket'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}/messages:
+    parameters: *ticketParams
+    get:
+      operationId: listMessages
+      description: Public-only rows filtered before pagination, oldest first by independent per-ticket public sequence (including equal timestamps). Cursor never encodes note sequence/count. Same ACL as card.
+      parameters: *pageParams
+      responses:
+        '200':
+          description: Public messages, no internal metadata.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/MessagePage'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}/notes:
+    parameters: *ticketParams
+    get:
+      operationId: listNotes
+      description: Current assignee only, in_progress/closed. Author or pre-claim specialist 403 on accessible card; inaccessible card 404. Independent internal sequence, oldest first; no count. Former assignee loses even own notes after transfer commit.
+      parameters: *pageParams
+      responses:
+        '200':
+          description: Internal notes, never included in public responses.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/NotePage'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '413': {$ref: '#/components/responses/TooLarge'}
         '500': {$ref: '#/components/responses/Internal'}
         '503': {$ref: '#/components/responses/Unavailable'}
 components:

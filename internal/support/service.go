@@ -49,3 +49,38 @@ type Service struct {
 }
 
 func NewService(store Repository, clock Clock) *Service { return &Service{store: store, clock: clock} }
+
+func (s *Service) List(ctx context.Context, actor Actor, page PageInput) (Page[Ticket], error) {
+	if err := ValidatePage(page, "tickets", ""); err != nil {
+		return Page[Ticket]{}, err
+	}
+	return s.store.ListTickets(ctx, actor, page)
+}
+
+func (s *Service) Detail(ctx context.Context, actor Actor, id string) (Ticket, error) {
+	var result Ticket
+	err := s.store.ReadSnapshot(ctx, id, func(ticket Ticket, _ ReadStore) error {
+		if err := Authorize(actor, ticket, "detail", 0); err != nil {
+			return err
+		}
+		result = ticket
+		return nil
+	})
+	return result, err
+}
+
+func (s *Service) PublicHistory(ctx context.Context, actor Actor, id string, page PageInput) (Page[PublicMessage], error) {
+	if err := ValidatePage(page, "messages", id); err != nil {
+		return Page[PublicMessage]{}, err
+	}
+	var result Page[PublicMessage]
+	err := s.store.ReadSnapshot(ctx, id, func(ticket Ticket, reader ReadStore) error {
+		if err := Authorize(actor, ticket, "messages", 0); err != nil {
+			return err
+		}
+		var err error
+		result, err = reader.PublicHistory(page)
+		return err
+	})
+	return result, err
+}

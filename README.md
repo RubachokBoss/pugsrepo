@@ -1,6 +1,6 @@
-# Pugs Support — промежуточный снимок 1/3
+# Pugs Support — промежуточный снимок 2/3
 
-M1: сервер, PostgreSQL, пароли и отзывные сессии.
+M1 + M2: идентификация, ACL, чтение карточек и двух отдельных историй.
 
 Это проекция готового general/, не фактическая история авторства.
 Общая схема БД, DTO, строгий JSON, лимиты и среда запуска — зависимости init;
@@ -9,6 +9,8 @@ M1: сервер, PostgreSQL, пароли и отзывные сессии.
 ## Доступный API
 
 - `GET/HEAD /healthz`, `POST /api/v1/sessions`, `DELETE /api/v1/sessions/current`.
+- `GET /api/v1/tickets`, `GET /api/v1/tickets/{id}`,
+  `GET /api/v1/tickets/{id}/messages`, `GET /api/v1/tickets/{id}/notes`.
 
 Создание обращений, добавление сообщений/заметок и переходы добавит M3.
 Недоступные пути дают 404, POST на имеющиеся read-only пути — 405.

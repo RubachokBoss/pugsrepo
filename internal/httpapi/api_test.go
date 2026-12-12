@@ -25,7 +25,7 @@ func (panicSessions) Logout(context.Context, string) error { return nil }
 func TestAPIRecoveryAndSafeDiagnostics(t *testing.T) {
 	var logs bytes.Buffer
 	handler := NewAPI(panicSessions{}, nil, auth.RealClock{}, slog.New(slog.NewJSONHandler(&logs, nil)))
-	r := httptest.NewRequest("DELETE", "/api/v1/sessions/current?secret=synthetic-password-token-SQL-note-marker", nil)
+	r := httptest.NewRequest("GET", "/api/v1/tickets?secret=synthetic-password-token-SQL-note-marker", nil)
 	r.Header.Set("Authorization", "Bearer secret-marker")
 	r.Header.Set("X-Request-ID", "synthetic-password-token-SQL-note-marker")
 	w := httptest.NewRecorder()

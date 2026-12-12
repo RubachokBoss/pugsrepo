@@ -1,0 +1,55 @@
+# Canonical AF plan. The runner supplies concrete synthetic fixture examples and
+# requestor URLs in a private copy; this file never contains credentials/tokens.
+env:
+  contexts:
+    - name: pugs
+      urls: [http://app:8080]
+      includePaths: ['http://app:8080/api/v1/.*', 'http://app:8080/healthz']
+      excludePaths:
+        - 'http://app:8080/api/v1/sessions.*'
+        - 'http://app:8080/api/v1/tickets/[^/]+/(claim|transfer|close|reopen)'
+  parameters:
+    failOnError: true
+    failOnWarning: false
+    continueOnFailure: false
+    progressToStdout: true
+jobs:
+  - type: script
+    parameters:
+      action: add
+      type: httpsender
+      engine: Graal.js
+      name: pugs-auth
+      source: /home/zap/zap_auth.js
+  - type: script
+    parameters: {action: enable, name: pugs-auth}
+  - type: openapi
+    parameters:
+      apiFile: /home/zap/openapi.yaml
+      context: pugs
+      targetUrl: http://app:8080
+  - type: requestor
+    requests:
+      - {url: 'http://app:8080/healthz', method: GET, responseCode: 200}
+  - type: activeScan
+    parameters:
+      context: pugs
+      maxRuleDurationInMins: 1
+      maxScanDurationInMins: 1
+      threadPerHost: 1
+      delayInMs: 2200
+      handleAntiCSRFTokens: false
+    policyDefinition:
+      defaultStrength: Low
+      defaultThreshold: Medium
+  - type: passiveScan-wait
+    parameters: {maxDuration: 2}
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /home/zap
+      reportFile: pugs-report.json
+      reportTitle: Pugs synthetic isolated API
+      displayReport: false
+  - type: exitStatus
+    parameters: {errorLevel: High, warnLevel: Low, okExitValue: 0, errorExitValue: 1, warnExitValue: 2}

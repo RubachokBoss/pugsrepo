@@ -17,6 +17,7 @@ import (
 	"pugs-support/internal/config"
 	"pugs-support/internal/httpapi"
 	"pugs-support/internal/store/postgres"
+	"pugs-support/internal/support"
 
 	"github.com/jackc/pgx/v5/pgxpool"
 )
@@ -56,7 +57,7 @@ func run() int {
 
 	server := &http.Server{
 		Addr:              cfg.ListenAddr,
-		Handler:           httpapi.NewAPI(auth.NewSessions(store, hasher, clock), nil, clock, logger),
+		Handler:           httpapi.NewAPI(auth.NewSessions(store, hasher, clock), support.NewService(store, clock), clock, logger),
 		ReadHeaderTimeout: 5 * time.Second,
 		ReadTimeout:       10 * time.Second,
 		WriteTimeout:      10 * time.Second,

@@ -69,6 +69,19 @@ func findRoute(path, method string) route {
 		return route{operation: "login", allow: "POST"}
 	case "/api/v1/sessions/current":
 		return route{operation: "logout", allow: "DELETE"}
+	case "/api/v1/tickets":
+		return route{operation: "list", allow: "GET"}
+	}
+	parts := strings.Split(path, "/")
+	if len(parts) < 5 || len(parts) > 6 || parts[1] != "api" || parts[2] != "v1" || parts[3] != "tickets" || parts[4] == "" {
+		return route{}
+	}
+	if len(parts) == 5 {
+		return route{operation: "detail", id: parts[4], allow: "GET"}
+	}
+	switch parts[5] {
+	case "messages", "notes":
+		return route{operation: parts[5], id: parts[4], allow: "GET"}
 	}
 	return route{}
 }
@@ -215,6 +228,27 @@ func (a *api) dispatch(r *http.Request, route route, data []byte, actor support.
 		return result, 201, err
 	case "logout":
 		return nil, 204, a.sessions.Logout(ctx, token)
+	case "list":
+		page, err := pageQuery(r, "tickets", "")
+		if err != nil {
+			return nil, 0, err
+		}
+		result, err := a.tickets.List(ctx, actor, page)
+		return result, 200, err
+	case "detail":
+		result, err := a.tickets.Detail(ctx, actor, route.id)
+		return result, 200, err
+	case "messages", "notes":
+		page, err := pageQuery(r, route.operation, route.id)
+		if err != nil {
+			return nil, 0, err
+		}
+		if route.operation == "messages" {
+			result, err := a.tickets.PublicHistory(ctx, actor, route.id, page)
+			return result, 200, err
+		}
+		result, err := a.tickets.NoteHistory(ctx, actor, route.id, page)
+		return result, 200, err
 	default:
 		return nil, 0, support.ErrNotFound
 	}
