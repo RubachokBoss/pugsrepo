@@ -1,0 +1,26 @@
+scripts/test_security_scan.py
+  s_1d38661ba907de::t_e96e05d07336d8 1-159
+.github/workflows/ci.yml
+  s_1d38661ba907de::t_e96e05d07336d8 72-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0c07677509926f5fa2a7a9343bbaae946c41f8ce",
+  "prompts": {},
+  "humans": {
+    "h_1057f54fc71554": {
+      "author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  },
+  "sessions": {
+    "s_1d38661ba907de": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d95dbdecdffeoC1adYm4ihZ6Bb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
