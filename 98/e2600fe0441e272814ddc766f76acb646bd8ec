@@ -1,0 +1,72 @@
+AI_USAGE.md
+  s_98d455790c1a7b::t_d5b0482e3a018c 1
+CONTRIBUTIONS.md
+  s_98d455790c1a7b::t_ecaa9506613669 1,50-51,53-58
+PROJECT.md
+  s_98d455790c1a7b::t_743861ef21de4f 1,50,52-88
+README.md
+  s_98d455790c1a7b::t_5d02a0f981b0f0 1,3,12-13
+api/openapi.yaml
+  s_98d455790c1a7b::t_3925cd88d27469 6,88-159
+cmd/server/main.go
+  s_98d455790c1a7b::t_3ebb67e5a500a4 20,60
+docs/design-decisions.md
+  s_98d455790c1a7b::t_56c2118cc4c963 1,79,81-174
+docs/evidence-index.md
+  s_98d455790c1a7b::t_dee081594c73a1 1
+docs/findings-register.md
+  s_98d455790c1a7b::t_af3117c0b34bfc 1,36-41
+docs/release-decision.md
+  s_98d455790c1a7b::t_e5b8ca21195809 1
+docs/security-requirements.md
+  s_98d455790c1a7b::t_00ccb22a8f776d 1,41,43-86
+docs/threat-model.md
+  s_98d455790c1a7b::t_aa110b94b69d9f 1,109,111-144,151-172
+internal/httpapi/api.go
+  s_98d455790c1a7b::t_53a5eee0c539e1 72-84,231-251
+internal/httpapi/api_test.go
+  s_98d455790c1a7b::t_c357594f5f4942 28
+internal/store/postgres/reads.go
+  s_98d455790c1a7b::t_e9d513e02607c7 1-112
+internal/store/postgres/tickets.go
+  s_98d455790c1a7b::t_0794d9a861c0af 1-50
+internal/support/cursor_test.go
+  s_98d455790c1a7b::t_821c96c8213197 1-36
+internal/support/policy.go
+  s_98d455790c1a7b::t_5be3ecf8ec6391 1-45
+internal/support/policy_test.go
+  s_98d455790c1a7b::t_0b79e84b0fb9d3 1-40
+internal/support/service.go
+  s_98d455790c1a7b::t_c20f14b0102fd3 52-86
+internal/support/writes.go
+  s_98d455790c1a7b::t_448a037c4f40f2 1-19
+scripts/dast.py
+  s_98d455790c1a7b::t_845c9eb6ddb668 1-211
+scripts/dast_probe.py
+  s_98d455790c1a7b::t_a0990b1179222c 1-41
+security/zap.yaml
+  s_98d455790c1a7b::t_08b7c9c19ead63 1-55
+security/zap_auth.js
+  s_98d455790c1a7b::t_9a837c5e86e4c2 1-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "98e2600fe0441e272814ddc766f76acb646bd8ec",
+  "prompts": {},
+  "humans": {
+    "h_1057f54fc71554": {
+      "author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  },
+  "sessions": {
+    "s_98d455790c1a7b": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d95cb990effezufn8f3BwRqltZ",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
