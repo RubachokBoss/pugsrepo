@@ -1,0 +1,467 @@
+openapi: 3.1.0
+info:
+  title: Pugs Support
+  version: 1.0.0
+  description: |
+    Synthetic isolated educational API, not public production. No cookie auth/CORS.
+    Protected requests accept exactly one Authorization Bearer header; client role,
+    author and identity never grant rights. No tokens in query/cursors.
+    All API responses use Cache-Control: no-store; JSON except 204. No ETag.
+    JSON bodies are strict objects: unknown/duplicate keys, missing/null required
+    fields, malformed UTF-8, second JSON values and trailing data are rejected.
+    Unknown/duplicate query parameters are rejected. GET/DELETE bodies are forbidden.
+    POST Content-Type is application/json, optionally charset=utf-8; otherwise 400.
+    Body limit 16384 UTF-8 bytes before decoding; larger bodies produce 413.
+    API request budget <=10 seconds; demo client <=15 seconds (health <=3).
+    No automatic mutation retries: timeout may follow commit; reread before writing.
+    Current object access is checked before operation permission and state/revision.
+    Missing and inaccessible objects both return the same safe 404.
+    Mutations: 30 admitted arrivals per actor per sliding 60 seconds, 31st gives 429.
+    Login: five attempts per normalized login/network peer per 60 seconds; sixth 429.
+    At most two password hashes concurrently; third gives 429/Retry-After 1.
+    Limited denials do not extend the window; forwarded headers are not the peer.
+security:
+  - bearerAuth: []
+paths:
+  /healthz:
+    get:
+      operationId: health
+      security: []
+      description: HTTP liveness only; query/body ignored. Other methods except HEAD return standard 405; noncanonical paths return standard 404, without redirects.
+      responses:
+        '200':
+          description: Live HTTP process, not database readiness or security evidence.
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: false
+                required: [status]
+                properties:
+                  status: {type: string, const: ok}
+              example: {status: ok}
+    head:
+      operationId: healthHead
+      security: []
+      responses:
+        '200': {description: 'Same headers as GET health, no body.'}
+  /api/v1/sessions:
+    post:
+      operationId: login
+      security: []
+      description: Server identity; unknown login and wrong password have identical safe 401. Fresh opaque session for eight hours. Token returned only here; only its SHA-256 is stored.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/LoginInput'}
+      responses:
+        '201':
+          description: New session. Password/token hashes and salts never returned.
+          headers: &noStore
+            Cache-Control: {$ref: '#/components/headers/NoStore'}
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Session'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/sessions/current:
+    delete:
+      operationId: logout
+      description: Revoke only the current session; no body. Reusing the token returns 401. A request authenticated before concurrent logout may finish.
+      responses:
+        '204':
+          description: Revoked, no response body.
+          headers: *noStore
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets:
+    get:
+      operationId: listTickets
+      description: ACL applied before keyset pagination. created_at DESC, id DESC. No total count. No snapshot promised between pages.
+      parameters: &pageParams
+        - {$ref: '#/components/parameters/Limit'}
+        - {$ref: '#/components/parameters/Cursor'}
+      responses:
+        '200':
+          description: Accessible public cards only.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/TicketPage'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+    post:
+      operationId: createTicket
+      description: User only. Atomically create new/null-assignee card with server author, revision/count 1 and first public message. Non-idempotent.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/CreateTicketInput'}
+            example: {title: Synthetic example, body: Synthetic support request}
+      responses:
+        '201': {$ref: '#/components/responses/CreatedTicket'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}:
+    parameters: &ticketParams
+      - {$ref: '#/components/parameters/TicketID'}
+    get:
+      operationId: detailTicket
+      description: Consistent public snapshot. Author always reads own card. Specialists read new/unassigned or their assigned in-progress/closed card; otherwise 404.
+      responses:
+        '200': {$ref: '#/components/responses/Ticket'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}/messages:
+    parameters: *ticketParams
+    get:
+      operationId: listMessages
+      description: Public-only rows filtered before pagination, oldest first by independent per-ticket public sequence (including equal timestamps). Cursor never encodes note sequence/count. Same ACL as card.
+      parameters: *pageParams
+      responses:
+        '200':
+          description: Public messages, no internal metadata.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/MessagePage'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+    post:
+      operationId: appendPublic
+      description: Author in new/in_progress or current assignee in_progress. Atomically increments public revision/count/time. Closed gives 409 for authorized role; specialist before claim 403. Non-idempotent; stale revision 409 only after ACL.
+      requestBody: &messageInput
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/AppendInput'}
+            example: {body: Synthetic reply, public_revision: 2}
+      responses: &writeResponses
+        '201':
+          description: Committed public message.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/PublicMessage'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}/notes:
+    parameters: *ticketParams
+    get:
+      operationId: listNotes
+      description: Current assignee only, in_progress/closed. Author or pre-claim specialist 403 on accessible card; inaccessible card 404. Independent internal sequence, oldest first; no count. Former assignee loses even own notes after transfer commit.
+      parameters: *pageParams
+      responses:
+        '200':
+          description: Internal notes, never included in public responses.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/NotePage'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+    post:
+      operationId: appendNote
+      description: Current assignee in_progress only; compare public revision under lock. Note changes NO public field/revision/count/time/order/cursor. Non-idempotent; repeated note may add another note at same public revision. Closed 409; no permission 403; lost access 404.
+      requestBody: *messageInput
+      responses:
+        '201':
+          description: Committed internal note.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Note'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}/claim:
+    parameters: *ticketParams
+    post:
+      operationId: claim
+      description: Specialist claims new/unassigned -> in_progress/self. Atomic ACL/version recheck; concurrent loser has lost access and gets 404. Increment public revision/time.
+      requestBody: &revisionInput
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/RevisionInput'}
+            example: {public_revision: 1}
+      responses: &transitionResponses
+        '200': {$ref: '#/components/responses/Ticket'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}/transfer:
+    parameters: *ticketParams
+    post:
+      operationId: transfer
+      description: Current assignee, in_progress, another existing specialist only. Self/user/absent target gives 400. Preserve author/history; increment public revision/time. New assignee reads all notes; subsequent requests from old assignee get 404.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/TransferInput'}
+            example: {public_revision: 2, assignee_id: '00000000-0000-4000-8000-000000000004'}
+      responses: *transitionResponses
+  /api/v1/tickets/{id}/close:
+    parameters: *ticketParams
+    post:
+      operationId: close
+      description: Author closes new with null assignee; author/current assignee closes in_progress preserving assignee. Repeated close 409; increment public revision/time.
+      requestBody: *revisionInput
+      responses: *transitionResponses
+  /api/v1/tickets/{id}/reopen:
+    parameters: *ticketParams
+    post:
+      operationId: reopen
+      description: Author only; closed/null -> new/null, closed/assigned -> in_progress/same assignee. Specialist 403, not closed 409. Preserve history, increment public revision/time.
+      requestBody: *revisionInput
+      responses: *transitionResponses
+components:
+  securitySchemes:
+    bearerAuth: {type: http, scheme: bearer, bearerFormat: Opaque 32-byte random base64url token without padding}
+  headers:
+    NoStore:
+      schema: {type: string, const: no-store}
+      description: Never cache protected data or errors.
+  parameters:
+    TicketID:
+      name: id
+      in: path
+      required: true
+      schema: {$ref: '#/components/schemas/UUID'}
+    Limit:
+      name: limit
+      in: query
+      schema: {type: integer, minimum: 1, maximum: 50, default: 20}
+    Cursor:
+      name: cursor
+      in: query
+      description: At most 1024 ASCII bytes; base64url JSON version/kind/collection/ticket/boundary. Must match path collection/object, grants no authority; public cursor contains no note metadata. No cross-request snapshot promise.
+      schema: {type: string, minLength: 1, maxLength: 1024, pattern: '^[A-Za-z0-9_-]+$'}
+  schemas:
+    UUID: {type: string, format: uuid}
+    Timestamp: {type: string, format: date-time, pattern: 'Z$', description: UTC RFC3339}
+    Revision: {type: integer, format: int64, minimum: 1}
+    Title: {type: string, minLength: 1, maxLength: 200, description: Trim then validate Unicode code points; whitespace-only rejected.}
+    Body: {type: string, minLength: 1, maxLength: 4000, description: Trim then validate Unicode code points; whitespace-only rejected.}
+    LoginInput:
+      type: object
+      additionalProperties: false
+      required: [login, password]
+      properties:
+        login: {type: string, description: 'Trim and ASCII lowercase, then [a-z][a-z0-9._-]{2,31}. Same rules in local provisioning.'}
+        password: {type: string, minLength: 12, maxLength: 128, description: At most 1024 UTF-8 bytes; never trim or normalize.}
+    Session:
+      type: object
+      additionalProperties: false
+      required: [token, expires_at, actor]
+      properties:
+        token: {type: string, minLength: 43, maxLength: 43, pattern: '^[A-Za-z0-9_-]{43}$'}
+        expires_at: {$ref: '#/components/schemas/Timestamp'}
+        actor:
+          type: object
+          additionalProperties: false
+          required: [id, role]
+          properties:
+            id: {$ref: '#/components/schemas/UUID'}
+            role: {type: string, enum: [user, specialist]}
+    CreateTicketInput:
+      type: object
+      additionalProperties: false
+      required: [title, body]
+      properties:
+        title: {$ref: '#/components/schemas/Title'}
+        body: {$ref: '#/components/schemas/Body'}
+    RevisionInput:
+      type: object
+      additionalProperties: false
+      required: [public_revision]
+      properties:
+        public_revision: {$ref: '#/components/schemas/Revision'}
+    AppendInput:
+      type: object
+      additionalProperties: false
+      required: [body, public_revision]
+      properties:
+        body: {$ref: '#/components/schemas/Body'}
+        public_revision: {$ref: '#/components/schemas/Revision'}
+    TransferInput:
+      type: object
+      additionalProperties: false
+      required: [public_revision, assignee_id]
+      properties:
+        public_revision: {$ref: '#/components/schemas/Revision'}
+        assignee_id: {$ref: '#/components/schemas/UUID'}
+    Ticket:
+      type: object
+      additionalProperties: false
+      required: [id, author_id, assignee_id, state, title, created_at, public_updated_at, public_revision, public_message_count]
+      properties:
+        id: {$ref: '#/components/schemas/UUID'}
+        author_id: {$ref: '#/components/schemas/UUID'}
+        assignee_id: {type: [string, 'null'], format: uuid}
+        state: {type: string, enum: [new, in_progress, closed]}
+        title: {$ref: '#/components/schemas/Title'}
+        created_at: {$ref: '#/components/schemas/Timestamp'}
+        public_updated_at: {$ref: '#/components/schemas/Timestamp'}
+        public_revision: {$ref: '#/components/schemas/Revision'}
+        public_message_count: {type: integer, format: int64, minimum: 1}
+    PublicMessage:
+      type: object
+      additionalProperties: false
+      required: [id, ticket_id, author_id, body, created_at]
+      properties:
+        id: {$ref: '#/components/schemas/UUID'}
+        ticket_id: {$ref: '#/components/schemas/UUID'}
+        author_id: {$ref: '#/components/schemas/UUID'}
+        body: {$ref: '#/components/schemas/Body'}
+        created_at: {$ref: '#/components/schemas/Timestamp'}
+    Note:
+      description: Internal DTO, only through authorized notes path. No seq or total count.
+      allOf:
+        - {$ref: '#/components/schemas/PublicMessage'}
+    TicketPage:
+      type: object
+      additionalProperties: false
+      required: [items, next_cursor]
+      properties:
+        items: {type: array, items: {$ref: '#/components/schemas/Ticket'}}
+        next_cursor: {type: [string, 'null'], maxLength: 1024, description: Null when no next row.}
+    MessagePage:
+      type: object
+      additionalProperties: false
+      required: [items, next_cursor]
+      properties:
+        items: {type: array, items: {$ref: '#/components/schemas/PublicMessage'}}
+        next_cursor: {type: [string, 'null'], maxLength: 1024}
+    NotePage:
+      type: object
+      additionalProperties: false
+      required: [items, next_cursor]
+      properties:
+        items: {type: array, items: {$ref: '#/components/schemas/Note'}}
+        next_cursor: {type: [string, 'null'], maxLength: 1024}
+    Error:
+      type: object
+      additionalProperties: false
+      required: [error]
+      properties:
+        error:
+          type: object
+          additionalProperties: false
+          required: [code, message, request_id]
+          properties:
+            code: {type: string, enum: [INVALID_INPUT, UNAUTHENTICATED, FORBIDDEN, NOT_FOUND, METHOD_NOT_ALLOWED, CONFLICT, PAYLOAD_TOO_LARGE, RATE_LIMITED, INTERNAL_ERROR, SERVICE_UNAVAILABLE]}
+            message: {type: string, description: Fixed safe text for code; no reflected input, object versions, SQL, stack traces or secrets.}
+            request_id: {type: string, description: Random server-generated ID; caller request ID ignored.}
+  responses:
+    Ticket:
+      description: Committed transition or consistent public snapshot.
+      headers: *noStore
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Ticket'}
+    CreatedTicket:
+      description: Card and first message committed atomically.
+      headers: *noStore
+      content:
+        application/json:
+          schema: {$ref: '#/components/schemas/Ticket'}
+    InvalidInput:
+      description: INVALID_INPUT; fix request. Includes malformed UUID/cursor/version/recipient/media type.
+      headers: *noStore
+      content: &errorContent
+        application/json:
+          schema: {$ref: '#/components/schemas/Error'}
+    Unauthenticated:
+      description: UNAUTHENTICATED; absent/invalid/expired/revoked session or wrong credentials, without account enumeration.
+      headers:
+        Cache-Control: {$ref: '#/components/headers/NoStore'}
+        WWW-Authenticate: {schema: {type: string, const: Bearer}}
+      content: *errorContent
+    Forbidden:
+      description: FORBIDDEN; card accessible, operation not allowed for actor.
+      headers: *noStore
+      content: *errorContent
+    NotFound:
+      description: NOT_FOUND; Resource not found. Same safe response for inaccessible/missing object or API path.
+      headers: *noStore
+      content: *errorContent
+    MethodNotAllowed:
+      description: METHOD_NOT_ALLOWED for unsupported API method. Unknown paths use 404. Standard non-API 404/405 do not require this envelope.
+      headers:
+        Cache-Control: {$ref: '#/components/headers/NoStore'}
+        Allow: {schema: {type: string}, description: 'Supported methods only, no privileged data.'}
+      content: *errorContent
+    Conflict:
+      description: CONFLICT; authorized action but invalid state/stale public revision; reread, no automatic retry.
+      headers: *noStore
+      content: *errorContent
+    TooLarge:
+      description: PAYLOAD_TOO_LARGE; body exceeds 16384 bytes before decode, no subject write.
+      headers: *noStore
+      content: *errorContent
+    RateLimited:
+      description: RATE_LIMITED; wait per Retry-After; no subject write.
+      headers:
+        Cache-Control: {$ref: '#/components/headers/NoStore'}
+        Retry-After: {schema: {type: integer, minimum: 1}, description: Integer seconds; 1 for busy hash slots.}
+      content: *errorContent
+    Internal:
+      description: INTERNAL_ERROR; safe unexpected failure, use request_id for diagnostics.
+      headers: *noStore
+      content: *errorContent
+    Unavailable:
+      description: SERVICE_UNAVAILABLE; storage unavailable or operation timed out; lost response does not imply no commit.
+      headers: *noStore
+      content: *errorContent

@@ -1,0 +1,1208 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:35331f37-c55d-4814-849c-0937bcb73d15",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-12T11:39:21+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.77.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "ebaf1597-c55a-4ae8-a075-1ee374321d49",
+      "type": "container",
+      "name": "/Users/romanikolaev/Projects/pugsrepo/general/.local/runtime-scan.tar",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:0762a1f6557d1e88a761ab05aa7f65a10dc0e559913ea13befb873d907e1a396"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:275a30dd8ce958b21daa9ad962c6fbc09f98306ee2f486b65c9075dc257b1412"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:4cde6b0bb6f50a5f255eef7b2a42162c661cf776b803225dcac9a659e396bb6b"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:4d049f83d9cf21d1f5cc0e11deaf36df02790d0e60c1a3829538fb4b61685368"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:621c35e751a51a9a9dc3e80aa0b7fe8be2a93402ea6ccd307d30852cd7776cda"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:6f1cdceb6a3146f0ccb986521156bef8a422cdbb0863396f7f751f575ba308f4"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:ad51d0769d16ba578106a177987dfe3d2e02c1668c852b795b2f6b024068242a"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:af5aa97ebe6ce1604747ec1e21af7136ded391bcabe4acef882e718a87c86bcc"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:b5764396d8d3f88c6c91b8e97022f147ec721afcf85710d96775922e0df881af"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:b64fe4bb89ff075efc03878811052cbaf4f9dd891aed968e9ed6993fedf1f4a7"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:bd3cdfae1d3fdd83a2231d608969b38b82349777c2fff9a7c12d54f8ac5c9b38"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:f0e42608573850bddc6e1dcabb8a6ea34676a336964b3dbf006a4451f448be9f"
+        },
+        {
+          "name": "aquasecurity:trivy:DiffID",
+          "value": "sha256:f9f7f169c90e2326a763092d913d29f2d983777345874be17a0f86703085ecd7"
+        },
+        {
+          "name": "aquasecurity:trivy:ImageID",
+          "value": "sha256:8c904dd683ce1e83aecd043bbc620632e7dc4ba60ea49d5da1db83893711cf60"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:com.docker.compose.project",
+          "value": "pugs-support"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:com.docker.compose.service",
+          "value": "migrate"
+        },
+        {
+          "name": "aquasecurity:trivy:Labels:com.docker.compose.version",
+          "value": "2.32.4"
+        },
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        },
+        {
+          "name": "aquasecurity:trivy:Size",
+          "value": "24338944"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "14cae4ff-8c34-49a5-8e87-a73e418d451c",
+      "type": "library",
+      "name": "golang.org/x/sync",
+      "version": "v0.25.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7499e27ebd27315f3f4819c1bdda387921869eb7373b8145c7a22abed2dc991b"
+        }
+      ],
+      "purl": "pkg:golang/golang.org/x/sync@v0.25.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/sync@v0.25.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:7499e27ebd27315f3f4819c1bdda387921869eb7373b8145c7a22abed2dc991b"
+        }
+      ]
+    },
+    {
+      "bom-ref": "18713421-8aed-4b49-920f-e9b4b648f3bf",
+      "type": "library",
+      "name": "golang.org/x/text",
+      "version": "v0.44.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "608b5da7f9903469ec9ab82971d039c90ddb9d1c427e8fd38ff881c865bd186a"
+        }
+      ],
+      "purl": "pkg:golang/golang.org/x/text@v0.44.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/text@v0.44.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:608b5da7f9903469ec9ab82971d039c90ddb9d1c427e8fd38ff881c865bd186a"
+        }
+      ]
+    },
+    {
+      "bom-ref": "1c273305-c23f-4eb3-98bc-f125ebde03ae",
+      "type": "library",
+      "name": "golang.org/x/crypto",
+      "version": "v0.60.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "65930a7384c94c1ef75d4e87ddc7c0948e5b3964e79f8ec3530028a79d95bff2"
+        }
+      ],
+      "purl": "pkg:golang/golang.org/x/crypto@v0.60.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/crypto@v0.60.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:65930a7384c94c1ef75d4e87ddc7c0948e5b3964e79f8ec3530028a79d95bff2"
+        }
+      ]
+    },
+    {
+      "bom-ref": "21bb5188-b980-4a3a-8b99-6a7dab76be73",
+      "type": "operating-system",
+      "name": "debian",
+      "version": "13.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "os-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "debian"
+        }
+      ]
+    },
+    {
+      "bom-ref": "2414c0d2-660d-4363-884b-85bc119a8137",
+      "type": "library",
+      "name": "github.com/jackc/pgservicefile",
+      "version": "v0.0.0-20240606120523-5a60cdf6a761",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "882127a287bb525c0e418a4a16105a6cf322e1a3407e83833c414d8809c2971a"
+        }
+      ],
+      "purl": "pkg:golang/github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:882127a287bb525c0e418a4a16105a6cf322e1a3407e83833c414d8809c2971a"
+        }
+      ]
+    },
+    {
+      "bom-ref": "27bf30b9-90d2-43b8-8b1a-6763d758a2dd",
+      "type": "library",
+      "name": "github.com/jackc/pgservicefile",
+      "version": "v0.0.0-20240606120523-5a60cdf6a761",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "882127a287bb525c0e418a4a16105a6cf322e1a3407e83833c414d8809c2971a"
+        }
+      ],
+      "purl": "pkg:golang/github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgservicefile@v0.0.0-20240606120523-5a60cdf6a761"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:882127a287bb525c0e418a4a16105a6cf322e1a3407e83833c414d8809c2971a"
+        }
+      ]
+    },
+    {
+      "bom-ref": "2fc0eb4f-ea68-4d46-a913-3798b0b74af4",
+      "type": "library",
+      "name": "pugs-support",
+      "purl": "pkg:golang/pugs-support",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pugs-support"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "3027cf11-dc42-4f85-a5a9-2bc3b1c1a3cc",
+      "type": "library",
+      "name": "golang.org/x/crypto",
+      "version": "v0.60.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "65930a7384c94c1ef75d4e87ddc7c0948e5b3964e79f8ec3530028a79d95bff2"
+        }
+      ],
+      "purl": "pkg:golang/golang.org/x/crypto@v0.60.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/crypto@v0.60.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:65930a7384c94c1ef75d4e87ddc7c0948e5b3964e79f8ec3530028a79d95bff2"
+        }
+      ]
+    },
+    {
+      "bom-ref": "3ab9122e-4ef1-44f9-8ce8-3298ae1c9a83",
+      "type": "library",
+      "name": "github.com/jackc/pgx/v5",
+      "version": "v5.9.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dd984eccc5a7478c89f915b55c89883ec0f568d4b3e13e1fc8fef39506f9ea1c"
+        }
+      ],
+      "purl": "pkg:golang/github.com/jackc/pgx/v5@v5.9.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgx/v5@v5.9.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:dd984eccc5a7478c89f915b55c89883ec0f568d4b3e13e1fc8fef39506f9ea1c"
+        }
+      ]
+    },
+    {
+      "bom-ref": "42b018c3-3364-4ef7-87a1-280222a9768f",
+      "type": "library",
+      "name": "golang.org/x/text",
+      "version": "v0.44.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "608b5da7f9903469ec9ab82971d039c90ddb9d1c427e8fd38ff881c865bd186a"
+        }
+      ],
+      "purl": "pkg:golang/golang.org/x/text@v0.44.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/text@v0.44.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:608b5da7f9903469ec9ab82971d039c90ddb9d1c427e8fd38ff881c865bd186a"
+        }
+      ]
+    },
+    {
+      "bom-ref": "432f07a3-9570-4c16-b1cb-05fde06593d2",
+      "type": "library",
+      "name": "golang.org/x/sync",
+      "version": "v0.25.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7499e27ebd27315f3f4819c1bdda387921869eb7373b8145c7a22abed2dc991b"
+        }
+      ],
+      "purl": "pkg:golang/golang.org/x/sync@v0.25.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "golang.org/x/sync@v0.25.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:7499e27ebd27315f3f4819c1bdda387921869eb7373b8145c7a22abed2dc991b"
+        }
+      ]
+    },
+    {
+      "bom-ref": "4d4a5248-e355-45ac-be98-ca60a5663c4d",
+      "type": "application",
+      "name": "usr/local/bin/pugs-server",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "790d6736-5e79-4377-b8d8-a5cbdbcecba0",
+      "type": "library",
+      "name": "stdlib",
+      "version": "v1.27.5",
+      "purl": "pkg:golang/stdlib@v1.27.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "stdlib@v1.27.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "7d764c0c-0527-49e1-9de3-f94510dcc822",
+      "type": "library",
+      "name": "github.com/jackc/puddle/v2",
+      "version": "v2.2.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d1f27c3e13fd70d062ee4454a68a2a18e94a28329e8a26fd3feb59c1ee2707a"
+        }
+      ],
+      "purl": "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/puddle/v2@v2.2.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:3d1f27c3e13fd70d062ee4454a68a2a18e94a28329e8a26fd3feb59c1ee2707a"
+        }
+      ]
+    },
+    {
+      "bom-ref": "9fd7c29c-874d-46d6-a962-d1e43c2505f6",
+      "type": "library",
+      "name": "github.com/jackc/pgpassfile",
+      "version": "v1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ffa1e6ab2d774acdb30aaeb655d346f2d335c1c867f338d218e049ea2729b083"
+        }
+      ],
+      "purl": "pkg:golang/github.com/jackc/pgpassfile@v1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgpassfile@v1.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:ffa1e6ab2d774acdb30aaeb655d346f2d335c1c867f338d218e049ea2729b083"
+        }
+      ]
+    },
+    {
+      "bom-ref": "a06d0187-8e37-4e90-869f-f6859d12b98b",
+      "type": "library",
+      "name": "github.com/jackc/pgpassfile",
+      "version": "v1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ffa1e6ab2d774acdb30aaeb655d346f2d335c1c867f338d218e049ea2729b083"
+        }
+      ],
+      "purl": "pkg:golang/github.com/jackc/pgpassfile@v1.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgpassfile@v1.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:ffa1e6ab2d774acdb30aaeb655d346f2d335c1c867f338d218e049ea2729b083"
+        }
+      ]
+    },
+    {
+      "bom-ref": "ab346d95-f9b6-4c47-954e-da30eaba9279",
+      "type": "library",
+      "name": "github.com/jackc/pgx/v5",
+      "version": "v5.9.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dd984eccc5a7478c89f915b55c89883ec0f568d4b3e13e1fc8fef39506f9ea1c"
+        }
+      ],
+      "purl": "pkg:golang/github.com/jackc/pgx/v5@v5.9.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:56b88c90fe4d10107edaf48087f5c27161f96a031fb766effe77e7aada93929f"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:2dd10bb0df992d5d070960ed19b1ef3bcbaa6331ba197725a4b75f1014714331"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/pgx/v5@v5.9.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:dd984eccc5a7478c89f915b55c89883ec0f568d4b3e13e1fc8fef39506f9ea1c"
+        }
+      ]
+    },
+    {
+      "bom-ref": "dd5bea83-dfca-4a6a-9cec-b5c9c2b263a2",
+      "type": "library",
+      "name": "stdlib",
+      "version": "v1.27.5",
+      "purl": "pkg:golang/stdlib@v1.27.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "stdlib@v1.27.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e009034f-e72e-4ee1-8696-e2dcfab89ab7",
+      "type": "library",
+      "name": "pugs-support",
+      "purl": "pkg:golang/pugs-support",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "pugs-support"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "e4b6d3c8-78f7-4031-9d1d-e8f9fd8b7bc4",
+      "type": "library",
+      "name": "github.com/jackc/puddle/v2",
+      "version": "v2.2.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d1f27c3e13fd70d062ee4454a68a2a18e94a28329e8a26fd3feb59c1ee2707a"
+        }
+      ],
+      "purl": "pkg:golang/github.com/jackc/puddle/v2@v2.2.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:14d11f2e859afb8797a1ab6c286e8543e80e899fa0b742e3e06b7d91cf9f03fc"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:648571af3f44851229a4bf0123bd001ef902edd7bf7042b46e0af1112f1584a5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "github.com/jackc/puddle/v2@v2.2.2"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "gobinary"
+        },
+        {
+          "name": "aquasecurity:trivy:SourcedDigest",
+          "value": "go-module-h1:sha256:3d1f27c3e13fd70d062ee4454a68a2a18e94a28329e8a26fd3feb59c1ee2707a"
+        }
+      ]
+    },
+    {
+      "bom-ref": "efdcb367-b328-47c9-88cb-6382bb1ef261",
+      "type": "application",
+      "name": "usr/local/bin/supportctl",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "gobinary"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:deb/debian/base-files@13.8%2Bdeb13u8?arch=arm64&distro=debian-13.8",
+      "type": "library",
+      "supplier": {
+        "name": "Santiago Vila <sanvila@debian.org>"
+      },
+      "name": "base-files",
+      "version": "13.8+deb13u8",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        },
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "name": "verbatim"
+          }
+        }
+      ],
+      "purl": "pkg:deb/debian/base-files@13.8%2Bdeb13u8?arch=arm64&distro=debian-13.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:f9f7f169c90e2326a763092d913d29f2d983777345874be17a0f86703085ecd7"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:51e6e4c56634f5c3470c8eccf503409d2fedd4af67c64c1dc051553803bcda89"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "base-files@13.8+deb13u8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "debian"
+        },
+        {
+          "name": "aquasecurity:trivy:RepositoryClass",
+          "value": "official"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "base-files"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "13.8+deb13u8"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:deb/debian/ca-certificates@20250419%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "type": "library",
+      "supplier": {
+        "name": "Julien Cristau <jcristau@debian.org>"
+      },
+      "name": "ca-certificates",
+      "version": "20250419+deb13u1",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        },
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        },
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:deb/debian/ca-certificates@20250419%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:0762a1f6557d1e88a761ab05aa7f65a10dc0e559913ea13befb873d907e1a396"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:5689407c3340e75a085703d3366e55b6105152a2574d971cb884f24228292c1d"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "ca-certificates@20250419+deb13u1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "debian"
+        },
+        {
+          "name": "aquasecurity:trivy:RepositoryClass",
+          "value": "official"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "ca-certificates"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "20250419+deb13u1"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:deb/debian/media-types@13.0.0?arch=all&distro=debian-13.8",
+      "type": "library",
+      "supplier": {
+        "name": "Mime-Support Packagers <team+debian-mimesupport-packagers@tracker.debian.org>"
+      },
+      "name": "media-types",
+      "version": "13.0.0",
+      "licenses": [
+        {
+          "license": {
+            "name": "ad-hoc"
+          }
+        }
+      ],
+      "purl": "pkg:deb/debian/media-types@13.0.0?arch=all&distro=debian-13.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:275a30dd8ce958b21daa9ad962c6fbc09f98306ee2f486b65c9075dc257b1412"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "media-types@13.0.0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "debian"
+        },
+        {
+          "name": "aquasecurity:trivy:RepositoryClass",
+          "value": "official"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "media-types"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "13.0.0"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:deb/debian/netbase@6.5?arch=all&distro=debian-13.8",
+      "type": "library",
+      "supplier": {
+        "name": "Marco d'Itri <md@linux.it>"
+      },
+      "name": "netbase",
+      "version": "6.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-only"
+          }
+        }
+      ],
+      "purl": "pkg:deb/debian/netbase@6.5?arch=all&distro=debian-13.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:621c35e751a51a9a9dc3e80aa0b7fe8be2a93402ea6ccd307d30852cd7776cda"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "netbase@6.5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "debian"
+        },
+        {
+          "name": "aquasecurity:trivy:RepositoryClass",
+          "value": "official"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "netbase"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "6.5"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:deb/debian/tzdata-legacy@2026f-0%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "type": "library",
+      "supplier": {
+        "name": "GNU Libc Maintainers <debian-glibc@lists.debian.org>"
+      },
+      "name": "tzdata-legacy",
+      "version": "2026f-0+deb13u1",
+      "licenses": [
+        {
+          "license": {
+            "name": "public-domain"
+          }
+        }
+      ],
+      "purl": "pkg:deb/debian/tzdata-legacy@2026f-0%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:b5764396d8d3f88c6c91b8e97022f147ec721afcf85710d96775922e0df881af"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:777e9d0975e474519f4f14ff87e547cbb8f9fff4cfc4f1a147ac81906880e503"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tzdata-legacy@2026f-0+deb13u1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "debian"
+        },
+        {
+          "name": "aquasecurity:trivy:RepositoryClass",
+          "value": "official"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "tzdata"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcRelease",
+          "value": "0+deb13u1"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "2026f"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:deb/debian/tzdata@2026f-0%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "type": "library",
+      "supplier": {
+        "name": "GNU Libc Maintainers <debian-glibc@lists.debian.org>"
+      },
+      "name": "tzdata",
+      "version": "2026f-0+deb13u1",
+      "licenses": [
+        {
+          "license": {
+            "name": "public-domain"
+          }
+        }
+      ],
+      "purl": "pkg:deb/debian/tzdata@2026f-0%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:LayerDiffID",
+          "value": "sha256:b64fe4bb89ff075efc03878811052cbaf4f9dd891aed968e9ed6993fedf1f4a7"
+        },
+        {
+          "name": "aquasecurity:trivy:LayerDigest",
+          "value": "sha256:fc4330146a1cc76e06ce6def693f5da42c16e2615be6f49e1ea5b6e249ff8262"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "tzdata@2026f-0+deb13u1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "debian"
+        },
+        {
+          "name": "aquasecurity:trivy:RepositoryClass",
+          "value": "official"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcName",
+          "value": "tzdata"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcRelease",
+          "value": "0+deb13u1"
+        },
+        {
+          "name": "aquasecurity:trivy:SrcVersion",
+          "value": "2026f"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "14cae4ff-8c34-49a5-8e87-a73e418d451c",
+      "dependsOn": []
+    },
+    {
+      "ref": "18713421-8aed-4b49-920f-e9b4b648f3bf",
+      "dependsOn": []
+    },
+    {
+      "ref": "1c273305-c23f-4eb3-98bc-f125ebde03ae",
+      "dependsOn": []
+    },
+    {
+      "ref": "21bb5188-b980-4a3a-8b99-6a7dab76be73",
+      "dependsOn": [
+        "pkg:deb/debian/base-files@13.8%2Bdeb13u8?arch=arm64&distro=debian-13.8",
+        "pkg:deb/debian/ca-certificates@20250419%2Bdeb13u1?arch=all&distro=debian-13.8",
+        "pkg:deb/debian/media-types@13.0.0?arch=all&distro=debian-13.8",
+        "pkg:deb/debian/netbase@6.5?arch=all&distro=debian-13.8",
+        "pkg:deb/debian/tzdata-legacy@2026f-0%2Bdeb13u1?arch=all&distro=debian-13.8",
+        "pkg:deb/debian/tzdata@2026f-0%2Bdeb13u1?arch=all&distro=debian-13.8"
+      ]
+    },
+    {
+      "ref": "2414c0d2-660d-4363-884b-85bc119a8137",
+      "dependsOn": []
+    },
+    {
+      "ref": "27bf30b9-90d2-43b8-8b1a-6763d758a2dd",
+      "dependsOn": []
+    },
+    {
+      "ref": "2fc0eb4f-ea68-4d46-a913-3798b0b74af4",
+      "dependsOn": [
+        "18713421-8aed-4b49-920f-e9b4b648f3bf",
+        "2414c0d2-660d-4363-884b-85bc119a8137",
+        "3027cf11-dc42-4f85-a5a9-2bc3b1c1a3cc",
+        "432f07a3-9570-4c16-b1cb-05fde06593d2",
+        "790d6736-5e79-4377-b8d8-a5cbdbcecba0",
+        "7d764c0c-0527-49e1-9de3-f94510dcc822",
+        "9fd7c29c-874d-46d6-a962-d1e43c2505f6",
+        "ab346d95-f9b6-4c47-954e-da30eaba9279"
+      ]
+    },
+    {
+      "ref": "3027cf11-dc42-4f85-a5a9-2bc3b1c1a3cc",
+      "dependsOn": []
+    },
+    {
+      "ref": "3ab9122e-4ef1-44f9-8ce8-3298ae1c9a83",
+      "dependsOn": []
+    },
+    {
+      "ref": "42b018c3-3364-4ef7-87a1-280222a9768f",
+      "dependsOn": []
+    },
+    {
+      "ref": "432f07a3-9570-4c16-b1cb-05fde06593d2",
+      "dependsOn": []
+    },
+    {
+      "ref": "4d4a5248-e355-45ac-be98-ca60a5663c4d",
+      "dependsOn": [
+        "e009034f-e72e-4ee1-8696-e2dcfab89ab7"
+      ]
+    },
+    {
+      "ref": "790d6736-5e79-4377-b8d8-a5cbdbcecba0",
+      "dependsOn": []
+    },
+    {
+      "ref": "7d764c0c-0527-49e1-9de3-f94510dcc822",
+      "dependsOn": []
+    },
+    {
+      "ref": "9fd7c29c-874d-46d6-a962-d1e43c2505f6",
+      "dependsOn": []
+    },
+    {
+      "ref": "a06d0187-8e37-4e90-869f-f6859d12b98b",
+      "dependsOn": []
+    },
+    {
+      "ref": "ab346d95-f9b6-4c47-954e-da30eaba9279",
+      "dependsOn": []
+    },
+    {
+      "ref": "dd5bea83-dfca-4a6a-9cec-b5c9c2b263a2",
+      "dependsOn": []
+    },
+    {
+      "ref": "e009034f-e72e-4ee1-8696-e2dcfab89ab7",
+      "dependsOn": [
+        "14cae4ff-8c34-49a5-8e87-a73e418d451c",
+        "1c273305-c23f-4eb3-98bc-f125ebde03ae",
+        "27bf30b9-90d2-43b8-8b1a-6763d758a2dd",
+        "3ab9122e-4ef1-44f9-8ce8-3298ae1c9a83",
+        "42b018c3-3364-4ef7-87a1-280222a9768f",
+        "a06d0187-8e37-4e90-869f-f6859d12b98b",
+        "dd5bea83-dfca-4a6a-9cec-b5c9c2b263a2",
+        "e4b6d3c8-78f7-4031-9d1d-e8f9fd8b7bc4"
+      ]
+    },
+    {
+      "ref": "e4b6d3c8-78f7-4031-9d1d-e8f9fd8b7bc4",
+      "dependsOn": []
+    },
+    {
+      "ref": "ebaf1597-c55a-4ae8-a075-1ee374321d49",
+      "dependsOn": [
+        "21bb5188-b980-4a3a-8b99-6a7dab76be73",
+        "4d4a5248-e355-45ac-be98-ca60a5663c4d",
+        "efdcb367-b328-47c9-88cb-6382bb1ef261"
+      ]
+    },
+    {
+      "ref": "efdcb367-b328-47c9-88cb-6382bb1ef261",
+      "dependsOn": [
+        "2fc0eb4f-ea68-4d46-a913-3798b0b74af4"
+      ]
+    },
+    {
+      "ref": "pkg:deb/debian/base-files@13.8%2Bdeb13u8?arch=arm64&distro=debian-13.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:deb/debian/ca-certificates@20250419%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:deb/debian/media-types@13.0.0?arch=all&distro=debian-13.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:deb/debian/netbase@6.5?arch=all&distro=debian-13.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:deb/debian/tzdata-legacy@2026f-0%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:deb/debian/tzdata@2026f-0%2Bdeb13u1?arch=all&distro=debian-13.8",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}

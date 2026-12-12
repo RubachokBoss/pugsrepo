@@ -1,0 +1,1 @@
+PASS: local health contract (GET/HEAD, repeats, 404/405); not security SR evidence

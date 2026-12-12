@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "run_id": "20261211T211920Z-1d098bf98610",
+  "class": "static",
+  "time": "2026-12-11T21:19:20.416930+00:00",
+  "source": {
+    "assessed_commit": "afe1ffe26b190a994b998d67cc5115529a8ef2b5",
+    "scope": "general",
+    "kind": "local snapshot",
+    "dirty": true,
+    "git_status": [
+      "?? general/.dockerignore",
+      "?? general/.env.example",
+      "?? general/.gitignore",
+      "?? general/AI_USAGE.md",
+      "?? general/CONTRIBUTIONS.md",
+      "?? general/Dockerfile",
+      "?? general/PROJECT.md",
+      "?? general/api/openapi.yaml",
+      "?? general/cmd/server/main.go",
+      "?? general/cmd/server/main_test.go",
+      "?? general/cmd/supportctl/main.go",
+      "?? general/compose.yaml",
+      "?? general/docs/design-decisions.md",
+      "?? general/docs/security-requirements.md",
+      "?? general/docs/threat-model.md",
+      "?? general/evidence/README.md",
+      "?? general/evidence/baseline-README.md",
+      "?? general/evidence/baseline-ek1.json",
+      "?? general/evidence/bootstrap-health.txt",
+      "?? general/evidence/bootstrap-http-binding.json",
+      "?? general/evidence/bootstrap-http-demo.json",
+      "?? general/evidence/bootstrap-integration.jsonl",
+      "?? general/evidence/bootstrap-no-database.txt",
+      "?? general/evidence/bootstrap-provisioning.json",
+      "?? general/evidence/bootstrap-restart.json",
+      "?? general/evidence/bootstrap-server.log",
+      "?? general/evidence/bootstrap-verification.json",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/build.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/build.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/compose-config.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/compose-config.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/database-up.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/database-up.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/docker.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/docker.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/format.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/format.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/integration.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/integration.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/runner-build.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/runner-build.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/script-tests.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/script-tests.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/test-db-cleanup.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/test-db-cleanup.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/test-db-create.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/test-db-create.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/unit.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/unit.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/verification.json",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/vet.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/vet.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/compose-config.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/compose-config.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/database-up.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/database-up.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/docker.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/docker.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/integration.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/integration.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/runner-build.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/runner-build.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/test-db-cleanup.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/test-db-cleanup.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/test-db-create.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/test-db-create.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/verification.json",
+      "?? general/evidence/runs/20261211T211710Z-300e2a823a5e/manifest.json",
+      "?? general/evidence/runtime-stand.json",
+      "?? general/evidence/setup-tools.json",
+      "?? general/go.mod",
+      "?? general/go.sum",
+      "?? general/internal/auth/password.go",
+      "?? general/internal/auth/password_test.go",
+      "?? general/internal/auth/session.go",
+      "?? general/internal/config/config.go",
+      "?? general/internal/config/config_test.go",
+      "?? general/internal/httpapi/api.go",
+      "?? general/internal/httpapi/api_integration_test.go",
+      "?? general/internal/httpapi/api_test.go",
+      "?? general/internal/httpapi/errors.go",
+      "?? general/internal/httpapi/handler.go",
+      "?? general/internal/httpapi/handler_test.go",
+      "?? general/internal/httpapi/json.go",
+      "?? general/internal/httpapi/json_test.go",
+      "?? general/internal/ratelimit/limiter.go",
+      "?? general/internal/ratelimit/limiter_test.go",
+      "?? general/internal/store/postgres/concurrent_notes_integration_test.go",
+      "?? general/internal/store/postgres/create_integration_test.go",
+      "?? general/internal/store/postgres/hooks.go",
+      "?? general/internal/store/postgres/hooks_integration.go",
+      "?? general/internal/store/postgres/hooks_integration_test.go",
+      "?? general/internal/store/postgres/lifecycle_integration_test.go",
+      "?? general/internal/store/postgres/migrate.go",
+      "?? general/internal/store/postgres/migrate_integration_test.go",
+      "?? general/internal/store/postgres/migrations/001_initial.sql",
+      "?? general/internal/store/postgres/notes_integration_test.go",
+      "?? general/internal/store/postgres/password_integration_test.go",
+      "?? general/internal/store/postgres/races_integration_test.go",
+      "?? general/internal/store/postgres/readiness.go",
+      "?? general/internal/store/postgres/reads.go",
+      "?? general/internal/store/postgres/reads_integration_test.go",
+      "?? general/internal/store/postgres/rollback_integration_test.go",
+      "?? general/internal/store/postgres/sessions.go",
+      "?? general/internal/store/postgres/sessions_integration_test.go",
+      "?? general/internal/store/postgres/store.go",
+      "?? general/internal/store/postgres/tickets.go",
+      "?? general/internal/store/postgres/transitions_integration_test.go",
+      "?? general/internal/store/postgres/users.go",
+      "?? general/internal/store/postgres/writes_integration_test.go",
+      "?? general/internal/support/cursor.go",
+      "?? general/internal/support/cursor_test.go",
+      "?? general/internal/support/errors.go",
+      "?? general/internal/support/model.go",
+      "?? general/internal/support/policy.go",
+      "?? general/internal/support/policy_test.go",
+      "?? general/internal/support/service.go",
+      "?? general/internal/support/writes.go",
+      "?? general/internal/testutil/postgres.go",
+      "?? general/internal/testutil/postgres_integration_test.go",
+      "?? general/requirements-dev.txt",
+      "?? general/scripts/capture_evidence.py",
+      "?? general/scripts/check_baseline.py",
+      "?? general/scripts/check_docs.py",
+      "?? general/scripts/demo.py",
+      "?? general/scripts/prepare_stand.py",
+      "?? general/scripts/resolve_tools.py",
+      "?? general/scripts/security_scan.py",
+      "?? general/scripts/smoke.py",
+      "?? general/scripts/test_capture_evidence.py",
+      "?? general/scripts/test_check_baseline.py",
+      "?? general/scripts/test_demo.py",
+      "?? general/scripts/test_openapi.py",
+      "?? general/scripts/test_prepare_stand.py",
+      "?? general/scripts/test_resolve_tools.py",
+      "?? general/scripts/test_security_scan.py",
+      "?? general/scripts/test_verify.py",
+      "?? general/scripts/verify.py",
+      "?? general/security/tools.lock.json"
+    ],
+    "content_manifest": {
+      "files": {
+        ".dockerignore": {
+          "sha256": "e55762b4ba6066786508915c1a9218e92cec46883220bbe918cb18a9d5b72e10",
+          "bytes": 131
+        },
+        ".env.example": {
+          "sha256": "32a34a4766b55c818d28f97ef35ccd2a8239d16bd81ea394477b1b818657a418",
+          "bytes": 634
+        },
+        ".gitignore": {
+          "sha256": "047e1dd6003afa065ae79e09c8477ce383b533ecec307f29c8a7f6bf58bcfaf0",
+          "bytes": 162
+        },
+        "Dockerfile": {
+          "sha256": "b49922a31b275b4e4ca5d6a1b706dc525a7f96cc27355382cc58c26619634b6f",
+          "bytes": 729
+        },
+        "Dockerfile.test": {
+          "sha256": "4ee384d4b6f3785249b68c662d77d8847f5bd74f417aa38dffd5bffdb3704a7e",
+          "bytes": 390
+        },
+        "PROJECT.md": {
+          "sha256": "e095c51ce6c195960126280a2ea060c1f6dff3062a3b89df5648fceafedf2e6b",
+          "bytes": 24749
+        },
+        "api/openapi.yaml": {
+          "sha256": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6",
+          "bytes": 22126
+        },
+        "cmd/server/main.go": {
+          "sha256": "b98a4afb2a91410ba65177c59159b1532fe883f0f998d3be2e20ce7bb275bca3",
+          "bytes": 2487
+        },
+        "cmd/server/main_test.go": {
+          "sha256": "760c5b35ac5dce3567dcfc6ec4c15cebb08f93283091bd243438af5de6068941",
+          "bytes": 208
+        },
+        "cmd/supportctl/main.go": {
+          "sha256": "56b12f5c0d14f36a0d0ecf664c896cc32816b0865b270d4c376b5bb64d9e470b",
+          "bytes": 4049
+        },
+        "compose.yaml": {
+          "sha256": "5ac62f519f0296858511aee549de45869c47de758085e374aa9e438a0d60a36b",
+          "bytes": 2292
+        },
+        "docs/design-decisions.md": {
+          "sha256": "cba77d2161f81bcb3ac30c7fdf11351a5f0d88ed15bb3c221618433ac5e5b2cd",
+          "bytes": 37285
+        },
+        "docs/security-requirements.md": {
+          "sha256": "db19876f893ca20911b89d7c059ce6390087449fcd53688c70e7f5c3f1ffe4c1",
+          "bytes": 17744
+        },
+        "docs/threat-model.md": {
+          "sha256": "4e277be8b937ef30cda1ed29e64a7df77580d650b834d9b0af715d58896e16a7",
+          "bytes": 27125
+        },
+        "evidence/README.md": {
+          "sha256": "34ce8f2b0e68541fbe26d40cfaa323d791ea732b7e93e227c082ce108a8687c8",
+          "bytes": 4521
+        },
+        "go.mod": {
+          "sha256": "9ca9e15cb7529b3504914d92d2db8790def46e99aa9329989f7637b94f430152",
+          "bytes": 408
+        },
+        "go.sum": {
+          "sha256": "a1b9ed3276f8c27407ce76e9acdffab5c00d0d4567a837bad825ce81da9f3a9e",
+          "bytes": 3442
+        },
+        "internal/auth/password.go": {
+          "sha256": "da821f5cbcd5a8ed7d18e881b927b1d70a19bf8fa6ab2d26e0125d6f95b71ba3",
+          "bytes": 3429
+        },
+        "internal/auth/password_test.go": {
+          "sha256": "a57d19dbba0469b7d33fd21c60dd5101500da343735534f3bc1901663a95b65d",
+          "bytes": 2953
+        },
+        "internal/auth/session.go": {
+          "sha256": "a1a4c44319f4a87b5f11dfaeca1eaa6703cc0951f2d5997d3404165dc068fd9d",
+          "bytes": 3428
+        },
+        "internal/config/config.go": {
+          "sha256": "c999dd57270fb94655d01d25e2febba79daf2e89076829a328d4f9fb4dc37bb6",
+          "bytes": 2436
+        },
+        "internal/config/config_test.go": {
+          "sha256": "c055a0287c28ffd5f187f198bc1885199b7944b766dec6b604597b636da207df",
+          "bytes": 2155
+        },
+        "internal/httpapi/api.go": {
+          "sha256": "fbda1510fc744f0b73b17f98feae190de9187af5488087667506a5297c3630b0",
+          "bytes": 8957
+        },
+        "internal/httpapi/api_integration_test.go": {
+          "sha256": "078d336340ba3a4120d4222f75fbadfde590465de70683242b41598c54f9224d",
+          "bytes": 5294
+        },
+        "internal/httpapi/api_test.go": {
+          "sha256": "ae67b56cb83c5d1919f300adf00854e9b17bddf99daf959dba4828e0dae168e1",
+          "bytes": 1408
+        },
+        "internal/httpapi/errors.go": {
+          "sha256": "57168c3c7b711ef315e00dfb3f6841dd9f0572a3f0d4f3e444eaa1f91b60e802",
+          "bytes": 2722
+        },
+        "internal/httpapi/handler.go": {
+          "sha256": "47c8e4c547a67ab0845b2fdfa97a4294f7b6d980c34f7eceacd21b6d2540372a",
+          "bytes": 516
+        },
+        "internal/httpapi/handler_test.go": {
+          "sha256": "e91bcfa5c149a0c89acf27720a71ced0a8aa63985b4a1db4210377d14d4d94ab",
+          "bytes": 3843
+        },
+        "internal/httpapi/json.go": {
+          "sha256": "c7f02dac7dcbab50e2367a12be0cce0121d9635781990c2111cb2aa95f7f3c91",
+          "bytes": 4436
+        },
+        "internal/httpapi/json_test.go": {
+          "sha256": "c80a4da67fa7cb1459f19795b53859d5e577aa269ec02d0b96bdc937562ac963",
+          "bytes": 3787
+        },
+        "internal/ratelimit/limiter.go": {
+          "sha256": "f808133b65c3644d3516599615add1b957b543a477728f9e0045573929e1d81c",
+          "bytes": 1661
+        },
+        "internal/ratelimit/limiter_test.go": {
+          "sha256": "f361deb52f1f686d23ebecf4bbf4b7e97a2dcdc76ae7badeb5d50d37192a3640",
+          "bytes": 1677
+        },
+        "internal/store/postgres/concurrent_notes_integration_test.go": {
+          "sha256": "075db9291c3d7c4ced90474eefa0b2a3e98d11fe189811def01c173c0de0ec60",
+          "bytes": 6658
+        },
+        "internal/store/postgres/create_integration_test.go": {
+          "sha256": "ea229cf1cc3a38471f1fe7a88c6103818dded0fe6a1b9968c8dd46a077720989",
+          "bytes": 2476
+        },
+        "internal/store/postgres/hooks.go": {
+          "sha256": "ece5f3c32bef47f7cb70fe60c57bb797915fb923e4ce0efd6ca66070cd42ad96",
+          "bytes": 298
+        },
+        "internal/store/postgres/hooks_integration.go": {
+          "sha256": "bdcb0948e3a390a025c10ad4344a97831c2debec18f56b502949b978279ce417",
+          "bytes": 388
+        },
+        "internal/store/postgres/hooks_integration_test.go": {
+          "sha256": "de9033adb543961cb84b2e9d4369388974050e21ca9de84bc8eb938217b61106",
+          "bytes": 836
+        },
+        "internal/store/postgres/lifecycle_integration_test.go": {
+          "sha256": "f2319e50456704c896acdb6121f79e6116800ce207b57b2c0bce82e1cc3d459d",
+          "bytes": 5221
+        },
+        "internal/store/postgres/migrate.go": {
+          "sha256": "1fefad1f4957f15a3f225fe838cebdfb21bd061087cc9084f5677694c56ee280",
+          "bytes": 3103
+        },
+        "internal/store/postgres/migrate_integration_test.go": {
+          "sha256": "b898c172b0e3b1f2ae1f0821203f543dfd76dc8af8dea019bcdc0521a2043b4b",
+          "bytes": 3700
+        },
+        "internal/store/postgres/migrations/001_initial.sql": {
+          "sha256": "4791c67873d5634d875d92ffb0b442e5226dc19731b810fd515dc7e793f49794",
+          "bytes": 2156
+        },
+        "internal/store/postgres/notes_integration_test.go": {
+          "sha256": "8137c196acfe3b5da73759020453f6a4f051d49220337e2ef87ffc5c503a8091",
+          "bytes": 3892
+        },
+        "internal/store/postgres/password_integration_test.go": {
+          "sha256": "61bae7cf0ac58fc352aafd538264cbaa73aa675e5f33a5299b36452126bb0ac7",
+          "bytes": 1046
+        },
+        "internal/store/postgres/races_integration_test.go": {
+          "sha256": "6e1fe6b40b6d0054071721583758bf2b907201518a3a7d6a2584925ca55a1133",
+          "bytes": 6844
+        },
+        "internal/store/postgres/readiness.go": {
+          "sha256": "3a64a35b36e104abde721cda3f15c3f7f2df0fd66123d9617b02bb8b4307673d",
+          "bytes": 1279
+        },
+        "internal/store/postgres/reads.go": {
+          "sha256": "a13cf51eb678a6b85d5730fdf07a41735d74fb5ee66d32ed12410e60bccae34c",
+          "bytes": 3867
+        },
+        "internal/store/postgres/reads_integration_test.go": {
+          "sha256": "8537b79f8223044e6a56241bc87c5b5b4ce6ce39e98a88600196753e10fea901",
+          "bytes": 2673
+        },
+        "internal/store/postgres/rollback_integration_test.go": {
+          "sha256": "c5ab4d52ce33a95d6823dabd7741800a9c536fc4bb0b3ade395c23e680225b64",
+          "bytes": 2803
+        },
+        "internal/store/postgres/sessions.go": {
+          "sha256": "5ef657aef5022c8db9cdf9fcb34c6a4417cc393382de1ddf90c85d9b89270c28",
+          "bytes": 1514
+        },
+        "internal/store/postgres/sessions_integration_test.go": {
+          "sha256": "2df864dd40091ee922c4fa17324ed3b67733a9090d9595dfc36b9d63c1b31fd3",
+          "bytes": 2788
+        },
+        "internal/store/postgres/store.go": {
+          "sha256": "f4dfd6cd10bfe8888c1bd4f905f799e5cb9a9878555b7258076192c080cacb0a",
+          "bytes": 187
+        },
+        "internal/store/postgres/tickets.go": {
+          "sha256": "7f10c514d07642578f5b1364f8a2ab765cac292533158cd5714aecccf1418394",
+          "bytes": 4947
+        },
+        "internal/store/postgres/transitions_integration_test.go": {
+          "sha256": "3602b1fb083d6365c8cff6d26748328511063cd52c4a8177650c350090407dda",
+          "bytes": 4397
+        },
+        "internal/store/postgres/users.go": {
+          "sha256": "19650d14f43d2302e7d4019954d04a02ee72263054fd90fa70ba5110e46f118e",
+          "bytes": 763
+        },
+        "internal/store/postgres/writes_integration_test.go": {
+          "sha256": "f3fedfedacfa143f661f3ff0456c6261357fc63d401f2546e6be39d8295f7012",
+          "bytes": 2814
+        },
+        "internal/support/cursor.go": {
+          "sha256": "e186720108cda4a262797604ee15c0132cfbb50259e70414ea590cb706b23524",
+          "bytes": 2541
+        },
+        "internal/support/cursor_test.go": {
+          "sha256": "22b266dd3af78c11cf1be082e4f7ecc99b084d503d27e7eabd694e00aefd0071",
+          "bytes": 1319
+        },
+        "internal/support/errors.go": {
+          "sha256": "b2840eb0637a41d9786d77be72ccc79e00be5b62b2c783c6f063417c49e96651",
+          "bytes": 217
+        },
+        "internal/support/model.go": {
+          "sha256": "3730324d3dd8b68eb9d97e937a7c390e8f5c382926271af9ea5d83e85874037f",
+          "bytes": 1376
+        },
+        "internal/support/policy.go": {
+          "sha256": "4c1230bc97e2d8a18ada2d0569d9cd145f01edaa84f5daf03fccf4013e229152",
+          "bytes": 2012
+        },
+        "internal/support/policy_test.go": {
+          "sha256": "fbd63bdbeb0a27479c53ec9b7ac64d940d7e27bda54196197dbdd2d322877064",
+          "bytes": 4190
+        },
+        "internal/support/service.go": {
+          "sha256": "e7e081a092ef9ee56299426db355aa4f6dfdd6e30bb82fa99e3db713445d978e",
+          "bytes": 3560
+        },
+        "internal/support/writes.go": {
+          "sha256": "51b4f2ddb5e00d2b1a0c12906d0d0c91a19cb2f193e119495f6eade252880619",
+          "bytes": 4479
+        },
+        "internal/testutil/postgres.go": {
+          "sha256": "ba39f1e10b0325fd96d926fba0fa9725aa62b38a9df5c5bfe70aeaf9d4a8125c",
+          "bytes": 2061
+        },
+        "internal/testutil/postgres_integration_test.go": {
+          "sha256": "3f9f5d9ec239a7f7b354dc7d909ef73a9b9c11af384de0e0572c92af5e112f68",
+          "bytes": 971
+        },
+        "requirements-dev.txt": {
+          "sha256": "96f80c201dec96ce849efb8255878c300b5e758db29a08fbffb9ec57a14ca517",
+          "bytes": 123
+        },
+        "scripts/capture_evidence.py": {
+          "sha256": "17e8d9eae80e142b09268adb57dfb3465f4f67bf96559df4bb42e85c38f31cdd",
+          "bytes": 8395
+        },
+        "scripts/check_baseline.py": {
+          "sha256": "5804fb2792eb9755a44f5585e99ea0414c52382ca192cbaae792124852cea0ab",
+          "bytes": 5388
+        },
+        "scripts/check_docs.py": {
+          "sha256": "2bbfa1a42e0a9f0dd54bae453cebf92253df72b1de398d19d61a0e127e6129c1",
+          "bytes": 11503
+        },
+        "scripts/demo.py": {
+          "sha256": "910df412622cf7276430166c3c0207efcd7cdbb6f7ed8d1c7ee6f34a38a7d7ad",
+          "bytes": 6998
+        },
+        "scripts/prepare_stand.py": {
+          "sha256": "19243268dfec2d4474fde6d2e6eb3fbe3e584eccefd000d21adab8f97266fc35",
+          "bytes": 6662
+        },
+        "scripts/resolve_tools.py": {
+          "sha256": "b531158cabe1ef3a41bfa92b8dddee34c06ef0bcac9b31816aff59de0fbc08d8",
+          "bytes": 8403
+        },
+        "scripts/security_scan.py": {
+          "sha256": "ae0be25872d5f5f3e77483671b375f3c9b313362cc3654f5143062a141b5cc61",
+          "bytes": 9205
+        },
+        "scripts/smoke.py": {
+          "sha256": "143c14c7d037b3f38c2e5553b396bd9d7ff9a29d4674d415a63436eeae3809a8",
+          "bytes": 2841
+        },
+        "scripts/test_capture_evidence.py": {
+          "sha256": "c882b563d5f95768d5c90838b0ce07d3af6a95e31a8f42ecffe59ff0d39247a1",
+          "bytes": 1309
+        },
+        "scripts/test_check_baseline.py": {
+          "sha256": "2c01f17c6e7e43f9f63c476b0a297aa2be3a7738855269ae458c9e232fb8c736",
+          "bytes": 2732
+        },
+        "scripts/test_demo.py": {
+          "sha256": "bd6f0e0ca143a73b27be917c3bbc2950d2e4ecede2cd76e6aa4e53386ebefcde",
+          "bytes": 678
+        },
+        "scripts/test_openapi.py": {
+          "sha256": "38c0ec98449fb7343d1fca55d536aca3c1b101b58bd9450f04e363da1da70ae3",
+          "bytes": 3519
+        },
+        "scripts/test_prepare_stand.py": {
+          "sha256": "0a0affcfe35907df9bba1ee3808eb28f716dff0480a286bddf9ee4d73a5a4315",
+          "bytes": 2489
+        },
+        "scripts/test_resolve_tools.py": {
+          "sha256": "98982b37b61f312fc9901e42de731f7d8423eb887e39f01853d6bc589af6b9a3",
+          "bytes": 2348
+        },
+        "scripts/test_security_scan.py": {
+          "sha256": "1845184b41d02d538a9a915d6aad22fc1c24e4b5d96b290fa83a142f3b5766e3",
+          "bytes": 931
+        },
+        "scripts/test_verify.py": {
+          "sha256": "f6e80b815afbf214f1157992501099812113837eea84b8923496edc7f0ce310d",
+          "bytes": 1455
+        },
+        "scripts/verify.py": {
+          "sha256": "b9d1394c73aaed8a477ad865a8053359da62506e52cc3e0281b7d91cd838f101",
+          "bytes": 7179
+        },
+        "security/tools.lock.json": {
+          "sha256": "383cc22094b4b75987d375c62ab629634169671d706d192bcb36cf2b0ada1bf6",
+          "bytes": 6232
+        }
+      },
+      "sha256": "afe7150d3439882ca7a30636e0f8d644cb84389bd570a815d6fa1413af688c61",
+      "exclusions": [
+        ".git",
+        ".local (secrets/tools/caches)",
+        "generated evidence including runs/bootstrap",
+        "editable evidence-index/findings-register/release-decision (separate publication hashes)",
+        "human journals (separate publication hashes)"
+      ]
+    }
+  },
+  "ci": null,
+  "toolchain": {
+    "go_version": "go version go1.27.4 darwin/arm64",
+    "go_env": {
+      "CGO_ENABLED": "1",
+      "GOARCH": "arm64",
+      "GOOS": "darwin",
+      "GOVERSION": "go1.27.4"
+    },
+    "python": "3.13.7 (main, Aug 14 2025, 11:12:11) [Clang 17.0.0 (clang-1700.0.13.3)]"
+  },
+  "config_hashes": {
+    "compose.yaml": "5ac62f519f0296858511aee549de45869c47de758085e374aa9e438a0d60a36b",
+    "security/tools.lock.json": "383cc22094b4b75987d375c62ab629634169671d706d192bcb36cf2b0ada1bf6"
+  },
+  "scope": "synthetic local/CI checks only; not human risk acceptance",
+  "steps": [
+    {
+      "name": "gosec",
+      "command": [
+        "/Users/romanikolaev/Projects/pugsrepo/general/.local/tools/darwin-arm64/gosec",
+        "-fmt=json",
+        "-out=/Users/romanikolaev/Projects/pugsrepo/general/evidence/runs/20261211T211920Z-1d098bf98610/gosec.json",
+        "./..."
+      ],
+      "start": "2026-12-11T21:19:27.907693+00:00",
+      "exit_code": 0,
+      "status": "passed",
+      "findings": 0,
+      "report": "gosec.json",
+      "tool_version": "2.30.0",
+      "sanitized": true,
+      "end": "2026-12-11T21:19:57.253114+00:00"
+    },
+    {
+      "name": "gitleaks-tree",
+      "command": [
+        "/Users/romanikolaev/Projects/pugsrepo/general/.local/tools/darwin-arm64/gitleaks",
+        "dir",
+        "/Users/romanikolaev/Projects/pugsrepo/general/.local/security-tree/20261211T211920Z-1d098bf98610",
+        "--redact=100",
+        "--no-banner",
+        "--report-format=json",
+        "--exit-code=1",
+        "--report-path=/Users/romanikolaev/Projects/pugsrepo/general/evidence/runs/20261211T211920Z-1d098bf98610/gitleaks-tree.json"
+      ],
+      "start": "2026-12-11T21:19:57.354499+00:00",
+      "exit_code": 0,
+      "status": "passed",
+      "findings": 0,
+      "report": "gitleaks-tree.json",
+      "tool_version": "8.30.1",
+      "sanitized": true,
+      "end": "2026-12-11T21:19:57.837476+00:00"
+    },
+    {
+      "name": "gitleaks-history",
+      "command": [
+        "/Users/romanikolaev/Projects/pugsrepo/general/.local/tools/darwin-arm64/gitleaks",
+        "git",
+        "/Users/romanikolaev/Projects/pugsrepo",
+        "--redact=100",
+        "--no-banner",
+        "--report-format=json",
+        "--exit-code=1",
+        "--report-path=/Users/romanikolaev/Projects/pugsrepo/general/evidence/runs/20261211T211920Z-1d098bf98610/gitleaks-history.json",
+        "--log-opts=--all --full-history -- general"
+      ],
+      "start": "2026-12-11T21:19:57.837501+00:00",
+      "exit_code": 0,
+      "status": "passed",
+      "findings": 0,
+      "report": "gitleaks-history.json",
+      "tool_version": "8.30.1",
+      "sanitized": true,
+      "end": "2026-12-11T21:19:58.108483+00:00"
+    },
+    {
+      "name": "govulncheck-source",
+      "command": [
+        "/Users/romanikolaev/Projects/pugsrepo/general/.local/tools/darwin-arm64/govulncheck",
+        "-json",
+        "./..."
+      ],
+      "start": "2026-12-11T21:20:01.149975+00:00",
+      "exit_code": 0,
+      "status": "findings",
+      "findings": 85,
+      "report": "govulncheck-source.json",
+      "tool_version": "v1.10.0",
+      "sanitized": true,
+      "end": "2026-12-11T21:20:03.689261+00:00"
+    },
+    {
+      "name": "govulncheck-binary",
+      "command": [
+        "/Users/romanikolaev/Projects/pugsrepo/general/.local/tools/darwin-arm64/govulncheck",
+        "-json",
+        "-mode=binary",
+        "/Users/romanikolaev/Projects/pugsrepo/general/.local/runtime-server"
+      ],
+      "start": "2026-12-11T21:20:03.916238+00:00",
+      "exit_code": 0,
+      "status": "findings",
+      "findings": 587,
+      "report": "govulncheck-binary.json",
+      "tool_version": "v1.10.0",
+      "sanitized": true,
+      "end": "2026-12-11T21:20:05.684242+00:00"
+    }
+  ],
+  "status": "findings",
+  "stand": {
+    "app": {
+      "image_id": "sha256:070fc51382d58ecf5e3e22ea234885006a8b14e63340478f3555ae98f5e994e0",
+      "repo_digests": [
+        "pugs-support-app@sha256:070fc51382d58ecf5e3e22ea234885006a8b14e63340478f3555ae98f5e994e0"
+      ],
+      "platform": "linux/arm64",
+      "user": "65532:65532",
+      "state": "running",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8080"
+          }
+        ]
+      },
+      "networks": [
+        "pugs-support_ingress",
+        "pugs-support_stand"
+      ],
+      "read_only_rootfs": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "secret_environment": "excluded; never serialized"
+    },
+    "db": {
+      "image_id": "sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328",
+      "repo_digests": [
+        "postgres@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328"
+      ],
+      "platform": "linux/arm64",
+      "user": "",
+      "state": "running",
+      "ports": {},
+      "networks": [
+        "pugs-support_stand"
+      ],
+      "read_only_rootfs": false,
+      "cap_drop": null,
+      "security_opt": null,
+      "secret_environment": "excluded; never serialized"
+    }
+  },
+  "analysis_build_env": {
+    "GOOS": "linux",
+    "GOARCH": "arm64",
+    "CGO_ENABLED": "0"
+  },
+  "git_history": {
+    "shallow": false,
+    "scope": "general",
+    "scoped_commits": 0
+  },
+  "secret_tree_scope": {
+    "selection": "git ls-files cached+untracked, exclude-standard, product scope only",
+    "files": 142
+  },
+  "govulncheck_binary_sha256": "e048308b228f942aa0783ce1b4ebdb5f808e30d7f8c10598cdbf4e819c5bbbe0",
+  "govulncheck_version": "Go: go1.27.4\nScanner: govulncheck@v1.10.0\nDB: https://vuln.go.dev\nDB updated: 2026-12-10 21:46:02 +0000 UTC",
+  "runtime_binary": {
+    "sha256": "6ffd358495ac8966d3cf1d0c0ae4b7688048a684b9bae2ef4aae799ff76749c1",
+    "build_info": "/Users/romanikolaev/Projects/pugsrepo/general/.local/runtime-server: go1.27.4\n\tpath\tpugs-support/cmd/server\n\tmod\tpugs-support\t(devel)\t\n\tdep\tgithub.com/jackc/pgpassfile\tv1.0.0\th1:/6Hmqy13Ss2zCq62VdNG8tM1wchn8zjSGOBJ6icpsIM=\n\tdep\tgithub.com/jackc/pgservicefile\tv0.0.0-20240606120523-5a60cdf6a761\th1:iCEnooe7UlwOQYpKFhBabPMi4aNAfoODPEFNiAnClxo=\n\tdep\tgithub.com/jackc/pgx/v5\tv5.9.2\th1:3ZhOzMWnR4yJ+RW1XImIPsD1aNSz4T4fyP7zlQb56hw=\n\tdep\tgithub.com/jackc/puddle/v2\tv2.2.2\th1:PR8nw+E/1w0GLuRFSmiioY6UooMp6KJv0/61nB7icHo=\n\tdep\tgolang.org/x/crypto\tv0.58.0\th1:COkYLr4k7nDI4r6QtMML2AfzeIswWHAJthLS6K/M/54=\n\tdep\tgolang.org/x/sync\tv0.24.0\th1:iqiDrGoDgyuvAKrhLQthUEzU/R378N78gXbBjxed7oA=\n\tdep\tgolang.org/x/text\tv0.43.0\th1:1QivrlhwAsnMOcqgOdl9my7s9OyZl8O5/UGUTJVXoWc=\n\tbuild\t-buildmode=exe\n\tbuild\t-compiler=gc\n\tbuild\t-trimpath=true\n\tbuild\tCGO_ENABLED=0\n\tbuild\tGOARCH=arm64\n\tbuild\tGOOS=linux\n\tbuild\tGOARM64=v8.0"
+  },
+  "artifacts": {
+    "gitleaks-history.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    "gitleaks-history.stderr": {
+      "sha256": "04ec832618b19166f127866a54afb40d466486ea8a58bd5963c9d6a2e410c17d",
+      "bytes": 178
+    },
+    "gitleaks-history.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "gitleaks-tree.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    "gitleaks-tree.stderr": {
+      "sha256": "7824a45f954602422caf10c8b9bf3ce0fdd24b43c2c7f05db04c78d1f1d593b1",
+      "bytes": 135
+    },
+    "gitleaks-tree.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "gosec.json": {
+      "sha256": "0eb9bc7682c7b5da4412f47a8eef97bcaf4daba192b309cf6accdac278503114",
+      "bytes": 141
+    },
+    "gosec.stderr": {
+      "sha256": "2dbcb97efe3ba52be76fff34c5114f9808081eacef3b2d573427cf5ae2ee8c97",
+      "bytes": 4450
+    },
+    "gosec.stdout": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "govulncheck-binary.json": {
+      "sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+      "bytes": 879806
+    },
+    "govulncheck-binary.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "govulncheck-binary.stdout": {
+      "sha256": "868c41b15373d4515bd838257df7711b96edcdcd796bcf29a79ac7a676f267b3",
+      "bytes": 879806
+    },
+    "govulncheck-source.json": {
+      "sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+      "bytes": 869444
+    },
+    "govulncheck-source.stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "govulncheck-source.stdout": {
+      "sha256": "aadc843b42a079eece5438fc0ced1fc16bb6e176c0c3e884aaf836436ca995b5",
+      "bytes": 869444
+    }
+  },
+  "publication_document_hashes": {
+    "evidence-index.md": null,
+    "findings-register.md": null,
+    "release-decision.md": null,
+    "CONTRIBUTIONS.md": "5ff43819a1ef0cae4d42558476a907d3548e2f9a7049d1064f06188e01101a59",
+    "AI_USAGE.md": "b5c7aeb233046611ad043bf2977a9e6433cbb56c3c993523306a829a002962f8"
+  },
+  "finished_at": "2026-12-11T21:20:05.696022+00:00"
+}

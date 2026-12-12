@@ -1,0 +1,190 @@
+{
+  "stage": "stand",
+  "started_at": "2026-12-12T11:39:08.117531+00:00",
+  "commit": "afe1ffe26b190a994b998d67cc5115529a8ef2b5",
+  "scope": "general",
+  "working_tree": "dirty/untracked local snapshot",
+  "source_sha256": {
+    "cmd/server/main.go": "b98a4afb2a91410ba65177c59159b1532fe883f0f998d3be2e20ce7bb275bca3",
+    "cmd/server/main_test.go": "760c5b35ac5dce3567dcfc6ec4c15cebb08f93283091bd243438af5de6068941",
+    "cmd/supportctl/main.go": "56b12f5c0d14f36a0d0ecf664c896cc32816b0865b270d4c376b5bb64d9e470b",
+    "internal/auth/password.go": "da821f5cbcd5a8ed7d18e881b927b1d70a19bf8fa6ab2d26e0125d6f95b71ba3",
+    "internal/auth/password_test.go": "a57d19dbba0469b7d33fd21c60dd5101500da343735534f3bc1901663a95b65d",
+    "internal/auth/session.go": "a1a4c44319f4a87b5f11dfaeca1eaa6703cc0951f2d5997d3404165dc068fd9d",
+    "internal/config/config.go": "c999dd57270fb94655d01d25e2febba79daf2e89076829a328d4f9fb4dc37bb6",
+    "internal/config/config_test.go": "c055a0287c28ffd5f187f198bc1885199b7944b766dec6b604597b636da207df",
+    "internal/httpapi/api.go": "f0d87a7993d15fe6fed27ab354efdc14eeb955f123016e38e2c4eecf63531b4b",
+    "internal/httpapi/api_integration_test.go": "8e1501350b1621fdf94cb33ab30a18b98f0818330c411a122b5562c27a116778",
+    "internal/httpapi/api_test.go": "37a8742f9db06f2c76bfd9be4091dc19094f076bdde828ffc7e76fb46e218c95",
+    "internal/httpapi/errors.go": "57168c3c7b711ef315e00dfb3f6841dd9f0572a3f0d4f3e444eaa1f91b60e802",
+    "internal/httpapi/handler.go": "77710aec7e70df566c2c2d43c8778a074b32bccf3609b13169d8abbe589ee463",
+    "internal/httpapi/handler_test.go": "00c34c44421e606bd4fc3837ef8a7762a73ef0d585b51c8e94abbeced46397dc",
+    "internal/httpapi/json.go": "c7f02dac7dcbab50e2367a12be0cce0121d9635781990c2111cb2aa95f7f3c91",
+    "internal/httpapi/json_test.go": "c80a4da67fa7cb1459f19795b53859d5e577aa269ec02d0b96bdc937562ac963",
+    "internal/ratelimit/limiter.go": "f808133b65c3644d3516599615add1b957b543a477728f9e0045573929e1d81c",
+    "internal/ratelimit/limiter_test.go": "f361deb52f1f686d23ebecf4bbf4b7e97a2dcdc76ae7badeb5d50d37192a3640",
+    "internal/store/postgres/concurrent_notes_integration_test.go": "075db9291c3d7c4ced90474eefa0b2a3e98d11fe189811def01c173c0de0ec60",
+    "internal/store/postgres/create_integration_test.go": "ea229cf1cc3a38471f1fe7a88c6103818dded0fe6a1b9968c8dd46a077720989",
+    "internal/store/postgres/hooks.go": "ece5f3c32bef47f7cb70fe60c57bb797915fb923e4ce0efd6ca66070cd42ad96",
+    "internal/store/postgres/hooks_integration.go": "bdcb0948e3a390a025c10ad4344a97831c2debec18f56b502949b978279ce417",
+    "internal/store/postgres/hooks_integration_test.go": "de9033adb543961cb84b2e9d4369388974050e21ca9de84bc8eb938217b61106",
+    "internal/store/postgres/lifecycle_integration_test.go": "f2319e50456704c896acdb6121f79e6116800ce207b57b2c0bce82e1cc3d459d",
+    "internal/store/postgres/migrate.go": "1fefad1f4957f15a3f225fe838cebdfb21bd061087cc9084f5677694c56ee280",
+    "internal/store/postgres/migrate_integration_test.go": "b898c172b0e3b1f2ae1f0821203f543dfd76dc8af8dea019bcdc0521a2043b4b",
+    "internal/store/postgres/migrations/001_initial.sql": "4791c67873d5634d875d92ffb0b442e5226dc19731b810fd515dc7e793f49794",
+    "internal/store/postgres/notes_integration_test.go": "8137c196acfe3b5da73759020453f6a4f051d49220337e2ef87ffc5c503a8091",
+    "internal/store/postgres/password_integration_test.go": "61bae7cf0ac58fc352aafd538264cbaa73aa675e5f33a5299b36452126bb0ac7",
+    "internal/store/postgres/races_integration_test.go": "6e1fe6b40b6d0054071721583758bf2b907201518a3a7d6a2584925ca55a1133",
+    "internal/store/postgres/readiness.go": "3a64a35b36e104abde721cda3f15c3f7f2df0fd66123d9617b02bb8b4307673d",
+    "internal/store/postgres/reads.go": "a13cf51eb678a6b85d5730fdf07a41735d74fb5ee66d32ed12410e60bccae34c",
+    "internal/store/postgres/reads_integration_test.go": "8537b79f8223044e6a56241bc87c5b5b4ce6ce39e98a88600196753e10fea901",
+    "internal/store/postgres/rollback_integration_test.go": "c5ab4d52ce33a95d6823dabd7741800a9c536fc4bb0b3ade395c23e680225b64",
+    "internal/store/postgres/sessions.go": "5ef657aef5022c8db9cdf9fcb34c6a4417cc393382de1ddf90c85d9b89270c28",
+    "internal/store/postgres/sessions_integration_test.go": "2df864dd40091ee922c4fa17324ed3b67733a9090d9595dfc36b9d63c1b31fd3",
+    "internal/store/postgres/store.go": "f4dfd6cd10bfe8888c1bd4f905f799e5cb9a9878555b7258076192c080cacb0a",
+    "internal/store/postgres/tickets.go": "7f10c514d07642578f5b1364f8a2ab765cac292533158cd5714aecccf1418394",
+    "internal/store/postgres/transitions_integration_test.go": "3602b1fb083d6365c8cff6d26748328511063cd52c4a8177650c350090407dda",
+    "internal/store/postgres/users.go": "19650d14f43d2302e7d4019954d04a02ee72263054fd90fa70ba5110e46f118e",
+    "internal/store/postgres/writes_integration_test.go": "f3fedfedacfa143f661f3ff0456c6261357fc63d401f2546e6be39d8295f7012",
+    "internal/support/cursor.go": "e186720108cda4a262797604ee15c0132cfbb50259e70414ea590cb706b23524",
+    "internal/support/cursor_test.go": "22b266dd3af78c11cf1be082e4f7ecc99b084d503d27e7eabd694e00aefd0071",
+    "internal/support/errors.go": "b2840eb0637a41d9786d77be72ccc79e00be5b62b2c783c6f063417c49e96651",
+    "internal/support/model.go": "3730324d3dd8b68eb9d97e937a7c390e8f5c382926271af9ea5d83e85874037f",
+    "internal/support/policy.go": "4c1230bc97e2d8a18ada2d0569d9cd145f01edaa84f5daf03fccf4013e229152",
+    "internal/support/policy_test.go": "fbd63bdbeb0a27479c53ec9b7ac64d940d7e27bda54196197dbdd2d322877064",
+    "internal/support/service.go": "e7e081a092ef9ee56299426db355aa4f6dfdd6e30bb82fa99e3db713445d978e",
+    "internal/support/writes.go": "51b4f2ddb5e00d2b1a0c12906d0d0c91a19cb2f193e119495f6eade252880619",
+    "internal/testutil/postgres.go": "ba39f1e10b0325fd96d926fba0fa9725aa62b38a9df5c5bfe70aeaf9d4a8125c",
+    "internal/testutil/postgres_integration_test.go": "3f9f5d9ec239a7f7b354dc7d909ef73a9b9c11af384de0e0572c92af5e112f68",
+    "scripts/capture_evidence.py": "9887b4590365f60262f1d82a7fc8e27f14e39203079041db61b4b95b442e33d4",
+    "scripts/dast.py": "b76dda343a72f0031cd23ec7bb692bb951d01f9c3c2cb19b2fb8cdf5f0dff69c",
+    "scripts/dast_probe.py": "0c08ae4d69861755b0d3495a9b1e8f8bd4f0088eb6dab3d380355402d7805a82",
+    "scripts/demo.py": "12d05398237d488f57cda5353c09d95f270960f94f8290be47730ce022e7792b",
+    "scripts/prepare_stand.py": "b68df1276789778f5bbb614d54cc976db638638d6e3e30fb9b05e9daa222858c",
+    "scripts/security_scan.py": "b9114f6dc065585251fb6a1f2988eefb9229aaad95d3deb993ff6b5d0a71f634",
+    "scripts/smoke.py": "143c14c7d037b3f38c2e5553b396bd9d7ff9a29d4674d415a63436eeae3809a8",
+    "api/openapi.yaml": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6",
+    "security/tools.lock.json": "f7004d677126d0641301469c855bc88279a4ef10a4fc92fd6376d1b7500714ae",
+    "security/zap.yaml": "1d6b84c2790c501974cb2ca2738c50093221fe0a99f6bd2b295afcdf1a06b43c",
+    "security/zap_auth.js": "a029e53492d978636893890c97499d5890eadf65c4233c4f4c9ff508276524af",
+    ".github/workflows/ci.yml": "0fd47de612c5b191b828aaeaacacf23e9d517412957a86afda5949b9654b4423",
+    "go.mod": "208a6d31234e634ff4a601978b698c307524a3019302c24f4b15807d675e18c8",
+    "go.sum": "322cd9bfe6bb8af1c7122c923216747b71f45a3de43be731909a8dd7afcf9bbd",
+    "Dockerfile": "b28f0d2ff196eed5ba009f0dea6fdf854b43dc544cbb7055ea9c58523ae6518f",
+    "compose.yaml": "9da1843cb695540f2de943baa8803d4c5b385bcea61c628c55a182f11554f5d9",
+    ".dockerignore": "0dc1480e064205a4231bf63864dd9ea8e5c47dbb919236aa56a012cc992acf8f",
+    ".env.example": "32a34a4766b55c818d28f97ef35ccd2a8239d16bd81ea394477b1b818657a418"
+  },
+  "go": "host Go not used; runtime toolchain is recorded by image inventory",
+  "python": "3.13.7",
+  "ci": null,
+  "status": "passed",
+  "steps": [
+    {
+      "name": "trivy-image",
+      "command": [
+        "./.local/tools/darwin-arm64/trivy",
+        "image",
+        "--input",
+        "./.local/runtime-scan.tar",
+        "--cache-dir",
+        "./.local/trivy-cache",
+        "--timeout",
+        "10m",
+        "--scanners",
+        "vuln",
+        "--list-all-pkgs",
+        "--format",
+        "json",
+        "--exit-code",
+        "1",
+        "--output",
+        "./docs/evidence/after/stand/trivy-image.json"
+      ],
+      "exit_code": 0,
+      "status": "passed",
+      "findings": 0,
+      "report": "trivy-image.json"
+    },
+    {
+      "name": "stop-start-persistence",
+      "status": "passed",
+      "exit_code": 0,
+      "commands": [
+        [
+          "docker",
+          "compose",
+          "--env-file",
+          ".local/compose.env",
+          "stop",
+          "app",
+          "db"
+        ],
+        [
+          "python3",
+          "scripts/smoke.py"
+        ],
+        [
+          "docker",
+          "compose",
+          "--env-file",
+          ".local/compose.env",
+          "up",
+          "--no-build",
+          "--wait",
+          "app"
+        ]
+      ],
+      "stopped_health_expected_exit": 1,
+      "session_card_history_preserved": true,
+      "same_image_and_volume": true,
+      "runtime_privilege_check": "passed",
+      "volume_deleted": false
+    }
+  ],
+  "stand": {
+    "app": {
+      "image_id": "sha256:8e5bc56ffb4587fd2bd371495e2a62ed9dfe165aaabfd636c5a0bd619f94978e",
+      "repo_digests": [
+        "pugs-support-app@sha256:8e5bc56ffb4587fd2bd371495e2a62ed9dfe165aaabfd636c5a0bd619f94978e"
+      ],
+      "platform": "linux/arm64",
+      "user": "65532:65532",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8080"
+          }
+        ]
+      },
+      "read_only": true
+    },
+    "db": {
+      "image_id": "sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328",
+      "repo_digests": [
+        "postgres@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328"
+      ],
+      "platform": "linux/arm64",
+      "user": "",
+      "ports": {},
+      "read_only": false
+    }
+  },
+  "tools_lock_sha256": "f7004d677126d0641301469c855bc88279a4ef10a4fc92fd6376d1b7500714ae",
+  "image_archive_sha256": "60fd5d3d8b66f8dfe5aba9323e0f187d6634b1f3460c05063e861f2dcd95476b",
+  "trivy_version": "Version: 0.77.0\nVulnerability DB:\n  Version: 2\n  UpdatedAt: 2026-12-11 19:05:46.652929043 +0000 UTC\n  NextUpdate: 2026-12-12 19:05:46.652928652 +0000 UTC\n  DownloadedAt: 2026-12-11 21:21:39.860268 +0000 UTC",
+  "vulnerability_database": {
+    "Version": 2,
+    "NextUpdate": "2026-12-12T19:05:46.652928652Z",
+    "UpdatedAt": "2026-12-11T19:05:46.652929043Z",
+    "DownloadedAt": "2026-12-11T21:21:39.860268Z"
+  },
+  "artifacts": {
+    "demo.json": "e8fe3372f2759a8f9123a0a0d48212284b12c2cba23e777bb51be6dc1c5c302b",
+    "health.txt": "afdf24fb1c610ebf10a4c1dc95548c12c33c42a698d7f3ac025037c3feddefa6",
+    "trivy-image.json": "fb5b1c4d55d7d71be0964ece78a96c0ae4cc82fd593cf023cad3d47760deacbf",
+    "trivy-sbom.json": "ecfef0341740fc36f5099258f3dc2fb4a713b2ffcba75ef756eb985e4cda7e6b"
+  },
+  "finished_at": "2026-12-12T11:39:21.745548+00:00"
+}

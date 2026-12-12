@@ -1,0 +1,7 @@
+{
+  "sanitized": true,
+  "tool": "OWASP ZAP",
+  "version": "2.17.1",
+  "alerts": [],
+  "private_original_sha256": "899b0ba7262dcb387e28065bc2c523bbb93772437ed579495aa964dd7e0af7c8"
+}
