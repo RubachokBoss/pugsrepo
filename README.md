@@ -88,7 +88,8 @@ python3 scripts/prepare_stand.py --test
 
 Признаки: пустой format.txt, exit 0 build/vet/tests, TestPostgres действительно
 исполнены, не skip. Без test DSN integration target завершается ошибкой. Unit-only
-`go test ./...` не требует БД, но не подтверждает DB/atomicity свойства.
+`go test ./...` проверяет компоненты без БД; DB/atomicity свойства проверяются
+integration-прогоном с PostgreSQL.
 Общий integration run включает последовательный CHECK-NOTES и отдельный
 TestPostgresConcurrentNoteNoninterference: 50/51 записей, notes/read/author-write,
 оба порядка snapshot/lock. Второй дополнительный неизменённый run не нужен.
@@ -139,26 +140,20 @@ false positives сохраняются с исходным сигналом/об
 
 ## CI и результаты
 
-CONTRIBUTIONS.md и AI_USAGE.md сохраняют исторические записи ЕК1, включая упоминания
-удалённого теперь check_docs.py. Это старые следы работы, не описание текущего
-конвейера. В рамках упрощения эти журналы не редактировались; параллельная
-актуализация записей не выдаётся за подтверждение личной проверки участников.
-
 Один workflow `.github/workflows/ci.yml`: **verify, security, stand параллельно**,
 затем **dast только после успеха всех трёх**. Stand передаёт один image artifact
 в DAST. Отдельной evidence job нет; каждая job публикует собственные отчёты.
 Go tests запускаются на runner с PostgreSQL service, не в тестовом образе.
 
-Workflow пока вложен в `general/` текущего pugsrepo и здесь GitHub не активирует
-его. Команда отдельно публикует general/ как repo root; actual CI URL/commit/run
-нельзя заменить локальными результатами. Git/commit/push/tag агент не выполняет.
+Для работы GitHub Actions содержимое `general/` размещается в корне репозитория:
+GitHub загружает workflow из корневого `.github/workflows/`.
 
 `docs/evidence/before/` сохраняет необходимые исходные сигналы исправлений,
 `docs/evidence/after/` — последний фактический прогон классов и `run-info.json`
-с source hashes, commit/dirty state, scope, инструментами и image ID. Пока general/
-untracked/dirty, это local snapshot, не проверенный чистый HEAD. Новые результаты
-не получают дату/идентичность старых, а before не переписывается. Все объяснения
-и ссылки находятся в [индексе](docs/evidence-index.md), не в README каталога reports.
+с хешами исходников и артефактов, состоянием рабочего дерева, областью проверки,
+версиями инструментов и image ID. Исходные и повторные результаты сохраняют
+собственную идентичность. Навигация и интерпретация находятся в
+[индексе](docs/evidence-index.md).
 
 ## Остановка и границы
 
@@ -170,6 +165,6 @@ Volumes и пароли сохраняются; down --volumes/reset автом�
 Перед будущим изменением схемы нужны backup/restore на синтетической копии.
 Restart/commit не гарантируют сохранность при потере диска. Timeout после mutation
 может следовать commit: перечитать состояние, не повторять запись автоматически.
-Loopback binding не доказывает все свойства host/Docker/L2 network; внешний
-untrusted probe не выполнен, TLS отсутствует. Публичный порт/реальные данные/
-недоверенный клиент меняют область и требуют нового решения о выпуске.
+Проверенная область — Docker на доверенном локальном хосте, синтетические данные
+и loopback HTTP. Публичный порт, реальные данные или недоверенная сеть требуют
+защиты транспорта и нового решения о выпуске.

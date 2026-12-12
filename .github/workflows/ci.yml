@@ -1,0 +1,117 @@
+# This workflow is active only when general/ is the repository root.
+name: Pugs CI
+'on': [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+  GOSUMDB: sum.golang.org
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:18.7@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328
+        env:
+          POSTGRES_USER: postgres
+          # Public fixture for this disposable CI service, not a deployed secret.
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: pugs_ci_test
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres -d pugs_ci_test"
+          --health-interval 2s --health-timeout 3s --health-retries 30
+    env:
+      PUGS_TEST_DATABASE_URL: postgres://postgres:postgres@127.0.0.1:5432/pugs_ci_test?sslmode=disable
+      CGO_ENABLED: '1'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with: {fetch-depth: 0, persist-credentials: false}
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with: {go-version-file: go.mod, cache: false}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with: {python-version: '3.13'}
+      - run: python3 scripts/capture_evidence.py verify --start
+      - name: Build, vet and real PostgreSQL tests on runner
+        run: |
+          gofmt -l cmd internal > docs/evidence/after/verify/format.txt
+          test ! -s docs/evidence/after/verify/format.txt
+          go build ./...
+          go vet -tags=integration ./...
+          go test -tags=integration -race -count=1 -json ./... | tee docs/evidence/after/verify/go-tests.jsonl
+      - name: Require actual integration execution, not skipped tests
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          events=[json.loads(line) for line in Path('docs/evidence/after/verify/go-tests.jsonl').read_text().splitlines()]
+          passed={e.get('Test') for e in events if e['Action']=='pass'}
+          required={'TestPostgresLifecycle','TestPostgresACL','TestPostgresPagination','TestPostgresRaces','TestPostgresRollback','TestPostgresNotesProjection','TestPostgresConcurrentNoteNoninterference','TestPostgresHTTPAPI'}
+          assert required <= passed
+          assert not any(e['Action']=='skip' and e.get('Test','').startswith('TestPostgres') for e in events)
+          PY
+      - if: always()
+        run: python3 scripts/capture_evidence.py verify --status '${{ job.status }}'
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with: {name: tests, path: docs/evidence/after/verify/, if-no-files-found: error}
+  security:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with: {fetch-depth: 0, persist-credentials: false}
+      - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16
+        with: {go-version-file: go.mod, cache: false}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with: {python-version: '3.13'}
+      - run: python3 scripts/security_scan.py --static
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with: {name: security, path: docs/evidence/after/security/, if-no-files-found: error}
+  stand:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with: {fetch-depth: 0, persist-credentials: false}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with: {python-version: '3.13'}
+      - run: python3 scripts/capture_evidence.py stand --start
+      - run: python3 scripts/prepare_stand.py --provision
+      - run: python3 scripts/smoke.py > docs/evidence/after/stand/health.txt
+      - run: python3 scripts/demo.py > docs/evidence/after/stand/demo.json
+      - run: python3 scripts/security_scan.py --image
+      - run: docker image save --output .local/runtime-image.tar pugs-support-app:local
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with: {name: app-image, path: .local/runtime-image.tar, if-no-files-found: error}
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with: {name: stand, path: docs/evidence/after/stand/, if-no-files-found: error}
+      - if: always()
+        run: docker compose --env-file .local/compose.env stop
+  dast:
+    needs: [verify, security, stand]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with: {fetch-depth: 0, persist-credentials: false}
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with: {python-version: '3.13'}
+      # Only DAST plan preparation needs a third-party Python package.
+      - run: python3 -m pip install PyYAML==6.0.3
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131
+        with: {name: app-image, path: .local/}
+      - run: docker image load --input .local/runtime-image.tar
+      - run: python3 scripts/prepare_stand.py --provision --reuse-image
+      - run: python3 scripts/security_scan.py --dast
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        if: always()
+        with: {name: dast, path: docs/evidence/after/dast/, if-no-files-found: error}
+      - if: always()
+        run: docker compose --env-file .local/compose.env stop

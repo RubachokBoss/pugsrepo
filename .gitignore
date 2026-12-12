@@ -1,0 +1,10 @@
+# Only local secrets, tool caches and build outputs. Evidence sources are tracked.
+.local/
+.env
+.env.local
+__pycache__/
+*.pyc
+.DS_Store
+/bin/
+/*.test
+coverage.out

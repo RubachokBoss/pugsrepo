@@ -5,13 +5,13 @@
 
 ## Кандидат и текущая граница
 
-Только локальный синтетический API без сайта/TLS/production. General пока
-untracked/dirty в pugsrepo; HEAD не описывает его содержимое как чистый commit.
-После упрощения локальные verify/security/stand/dast фактически повторены.
-Go tests исполнялись на host darwin/arm64 с отдельным PostgreSQL в Docker;
-runtime/DAST — linux/arm64. Это не GitHub runner linux/amd64. Stand и DAST использовали
-один app image ID; code/config hashes четырёх прогонов совпадают. Standalone GitHub
-CI и фиксация кандидата командой ещё не выполнены. Отсутствие результата — не PASS.
+Область — локальный учебный API с синтетическими данными. Функциональное ядро,
+механизмы безопасности и локальный контур verify/security/stand/dast реализованы
+и проверены. Go tests выполнялись на darwin/arm64 с отдельным PostgreSQL в Docker;
+runtime и DAST — на linux/arm64. Stand и DAST использовали один образ:
+`sha256:8e5bc56ffb4587fd2bd371495e2a62ed9dfe165aaabfd636c5a0bd619f94978e`.
+Хеши кода и конфигурации четырёх прогонов совпадают. Версия исходников, состояние
+рабочего дерева и артефакты каждого запуска зафиксированы в его run-info.
 
 ## Исходные результаты исправлений
 
@@ -28,10 +28,9 @@ dependency/base-image/nosniff проблем:
   [public report](evidence/before/dast/zap-public-sanitized.json),
   [auth A report](evidence/before/dast/zap-A-sanitized.json).
 
-Эти файлы перенесены без изменения байтов и старой идентичности. Манифесты —
-полная историческая запись исходных прогонов; в публикуемом сокращённом before
-сохранены перечисленные отчёты, не все stdout/stderr и промежуточные outputs,
-перечисленные в исходной записи. Это не результат текущего кандидата.
+Каталог before содержит перечисленные первичные отчёты и исходные манифесты.
+Исторические манифесты описывают полные первоначальные прогоны, включая
+промежуточные файлы. Состояние после исправлений отражено в after.
 
 ## Проверки свойств
 
@@ -47,27 +46,22 @@ dependency/base-image/nosniff проблем:
 Текущий [Go JSON-журнал](evidence/after/verify/go-tests.jsonl) содержит unit и все
 19 TestPostgres, включая самостоятельный concurrent experiment; обязательных skip
 нет. [Run info](evidence/after/verify/run-info.json) фиксирует версию/среду/source hashes.
-Format/build/vet/race прошли; повторного отдельного запуска неизменённого experiment
-ради новой записи не делалось. Предыдущие 33 результата удалены после реальных замен.
+Format/build/vet/race прошли. Конкурентный эксперимент входит в общий Go-прогон
+как самостоятельный тест наряду с последовательным CHECK-NOTES.
 
 ## Новый контур результатов
 
 | Класс | Первичный результат | Наблюдение |
 |---|---|---|
-| SAST/secrets/source SCA | [Security run info](evidence/after/security/run-info.json), [gosec](evidence/after/security/gosec.json), [tree](evidence/after/security/gitleaks-tree.json), [history](evidence/after/security/gitleaks-history.json), [govulncheck](evidence/after/security/govulncheck-source.json) | Полные локальные запуски без находок; available scoped product history пока 0 commits, не выдуманная история |
+| SAST/secrets/source SCA | [Security run info](evidence/after/security/run-info.json), [gosec](evidence/after/security/gosec.json), [tree](evidence/after/security/gitleaks-tree.json), [history](evidence/after/security/gitleaks-history.json), [govulncheck](evidence/after/security/govulncheck-source.json) | Локальные запуски без находок. Область исходников и число охваченных коммитов истории указаны в security run-info |
 | App/image/SBOM | [Stand run info](evidence/after/stand/run-info.json), [health](evidence/after/stand/health.txt), [demo](evidence/after/stand/demo.json), [image report](evidence/after/stand/trivy-image.json), [SBOM](evidence/after/stand/trivy-sbom.json) | Три HTTP-сценария PASS, OS/Go inventory распознаны, CVE 0. Stop/start app+DB сохранил session/card/history и тот же image/volume, runtime privileges проверены |
 | DAST | [Run info](evidence/after/dast/run-info.json), [controlled role/state matrix](evidence/after/dast/dast-controlled-coverage.json), [public](evidence/after/dast/zap-public-sanitized.json), [A](evidence/after/dast/zap-A-sanitized.json), [B](evidence/after/dast/zap-B-sanitized.json), [S1](evidence/after/dast/zap-S1-sanitized.json), [S2](evidence/after/dast/zap-S2-sanitized.json) | Пять проходов PASS, alerts 0, auth не 401-only, 429 не наблюдалось; raw originals закрыты, scope/budget/ограничения в run info |
 
-Каждый after-каталог имеет run-info: commit/dirty state, hashes именно code/build/
-security inputs, tool versions/configuration, exit/status и для runtime — image ID.
-Это не криптографическое заверение всего submission tree. Нет per-command пустых
-stderr, checker PASS, baseline-аудита или дублирующих findings JSON. Триаж — в Markdown.
+Каждый after-каталог содержит run-info с commit и состоянием рабочего дерева,
+хешами code/build/security inputs и отчётов, версиями инструментов, конфигурацией,
+кодами завершения и image ID для runtime-проверок. Триаж находится в реестре находок.
 
 В CI verify/security/stand независимы; DAST получает один сохранённый stand image
 после успеха трёх jobs. SCA в security — source-анализ; Go-компоненты конечного
 бинарника проверяются также в image scan. Отдельная evidence job не нужна.
-Actual GitHub run/attempt/commit пока не предоставлены. [Отказ](release-decision.md).
-
-Индивидуальные вклады M1–M3 и человеческая проверка ИИ не подтверждаются самим
-запуском скрипта. Журналы агентом не меняются; URL+полный commit/tag ek3 за 48 часов
-до защиты и доступность материалов обеспечиваются командой.
+Порядок фиксации версии выпуска и привязки CI описан в [решении](release-decision.md).

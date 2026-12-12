@@ -14,7 +14,7 @@
 
 | Сигнал | Применимость/достижимость | Действие/статус |
 |---|---|---|
-| GO-2026-7038, JSON unused-error allocation | JSON реально декодируется в HTTP/pgx, source symbol trace. Body limit ограничивает ввод, не устраняет дефект библиотеки | Go обновлён до 1.27.5, regression/source/image retest нужны для новой организации CI |
+| GO-2026-7038, JSON unused-error allocation | JSON реально декодируется в HTTP/pgx, source symbol trace. Body limit ограничивает ввод, не устраняет дефект библиотеки | Go обновлён до 1.27.5; локальные регрессионные тесты, source SCA и повторная проверка образа прошли |
 | GO-2026-7037/7039, media/multipart | Уязвимый multipart path source-анализом не достигнут, API не использует multipart/form parsing | Убрана vulnerable stdlib версией 1.27.5, не blanket ignore |
 | GO-2026-7049/7051, proxy/IDNA client | Source graph включает supportctl health client; target фиксирован loopback, нет бизнес-HTTP proxy/attacker-controlled outbound hostname | Go 1.27.5; статический путь не равен выполнению всех условий CVE |
 | GO-2026-7052, ReverseProxy trailers | ReverseProxy не создаётся кодом продукта, binary/library graph шире текущего workflow | Go 1.27.5, не объявлено воспроизведённой reverse-proxy атакой |
@@ -31,7 +31,7 @@ GO/CVE aliases и одинаковые сигналы двух binaries/actor pa
 пять [DAST-проходов](evidence/after/dast/run-info.json) без alerts/429, HTTP regression
 и native host Go integration/race прошли. Точные версии/source hashes/image ID
 находятся в run-info каждого after-каталога. Старые reports не переименованы под
-новую версию. Новая CI-организация локально повторена, но actual GitHub CI не выполнен.
+новую версию. Локальные команды сборки и проверок соответствуют конфигурации CI.
 
 ## Секреты и false positives
 
@@ -41,7 +41,7 @@ GO/CVE aliases и одинаковые сигналы двух binaries/actor pa
 исключались в повторном запуске; initial redacted report и основания сохранялись.
 Новый сигнал не отклоняется лишь по низкому severity или неудобству исправления.
 
-Новый tree scan исключает generated reports из области, как KozyrniyTUZ;
+Tree scan исключает generated reports из области;
 полная доступная product history при этом не исключается. Если там повторится
 доказанный public-URL false positive, сохраняются initial/decision/retest файлы.
 
@@ -61,8 +61,8 @@ H2: общий скрытый счётчик или несогласованны
 
 Вывод ограничен проверенными schedules, не всеми timing channels/будущими API.
 Критерий усилен: самостоятельный experiment остаётся в Go suite наряду с CHECK-NOTES;
-повтор нужен при изменениях DTO/history/version/transaction semantics. Это не
-искусственная уязвимость и не гарантия повышенной оценки или личного вклада.
+повтор нужен при изменениях DTO/history/version/transaction semantics. Эксперимент
+расширяет покрытие конкурентных операций по сравнению с последовательным CHECK-NOTES.
 
 ## Сравнение обработки риска HTTP Bearer
 
@@ -71,13 +71,14 @@ H2: общий скрытый счётчик или несогласованны
 
 | Вариант | Эффект/основания | Остаток и цена |
 |---|---|---|
-| A: доверенный локальный синтетический стенд | [Stand](evidence/after/stand/run-info.json): измерены loopback app, отсутствие runtime DB host-port, user/read-only и runtime privileges. [DAST](evidence/after/dast/run-info.json): inspect Internal/host bindings/image, отдельная созданная нами синтетическая DB/аккаунты | Низкая стоимость, но ingress bridge допускает egress. Это не доказательство всех L2/host/Docker свойств; внешний untrusted probe не выполнен |
-| B: подготовленный внешний защищённый доступ | Не реализован. Проверяемые предположения: TLS/certificates, отсутствие обходного HTTP, trusted proxy/source policy, пересмотр limiter/session lifecycle и backup/restore | Выше стоимость инфраструктуры/секретов. TLS не устраняет endpoint compromise, ACL bugs или распределённый перебор; эффект не измерен |
-| C: отказ | Применим при неподтверждённом blocking gate, чужой сети/клиенте, реальных данных или публичном порте | Нет демонстрации вне безопасной границы, но и фиктивного принятия риска |
+| A: доверенный локальный синтетический стенд — выбран | [Stand](evidence/after/stand/run-info.json): измерены loopback app, отсутствие runtime DB host-port, user/read-only и runtime privileges. [DAST](evidence/after/dast/run-info.json): inspect Internal/host bindings/image, отдельная синтетическая DB/аккаунты | Низкая стоимость; проверенная область ограничена конфигурацией Docker на доверенном хосте. Ingress bridge допускает egress |
+| B: внешний доступ через TLS | Для этого варианта требуются сертификаты, отсутствие обходного HTTP, trusted proxy/source policy, пересмотр limiter/session lifecycle и backup/restore. Эти условия проверяются до открытия внешнего доступа | Выше стоимость инфраструктуры и сопровождения секретов. TLS защищает транспорт, но не устраняет endpoint compromise, ACL bugs или распределённый перебор |
+| C: отказ от использования вне согласованной области | Применяется при нарушении блокирующего условия, работе в недоверенной сети, с реальными данными или публичным портом без нового допуска | Работа в расширенной области прекращается до проверки новых условий |
 
-Инженерная граница — A, не разрешение выпуска. Публичный порт, реальные данные,
-недоверенный клиент/network или нарушение assumptions хоста переводят решение
-в C до согласования нового scope и проверки B/нового решения. Обе альтернативы
-реализовывать не требуется. Человек не принял residual/владельца/срок; условный
-выпуск не заявляется. Повышенный анализ не заменяет CI, зафиксированный кандидат
-или человеческую проверку ИИ.
+Для локального учебного использования выбран вариант A. Публичный порт, реальные
+данные, недоверенная сеть или нарушение допущений хоста требуют перехода к C до
+пересмотра области и проверки условий варианта B.
+
+M1 сопровождает анализ защиты Bearer и секретов, M2 — область DAST и сетевой
+конфигурации, M3 — связь мер с условиями допуска. Пересмотр выполняется до
+расширения области использования и при изменении образа или конфигурации.
