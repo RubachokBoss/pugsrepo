@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "go": "1.27.5",
+  "platforms": [
+    "darwin/arm64",
+    "linux/arm64",
+    "linux/amd64"
+  ],
+  "artifacts": {
+    "gosec": {
+      "version": "2.30.0",
+      "platforms": {
+        "darwin/arm64": {
+          "url": "https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_darwin_arm64.tar.gz",
+          "sha256": "cac8c480673fc179798402b6d86efc12b6bcf11c18bcf377fda02cc55846dd97",
+          "checksums_url": "https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_checksums.txt",
+          "checksums_sha256": "b46f155b99a7d9634ed5724325f75123483acb22bd12c0ecb4da9f72d9a99073"
+        },
+        "linux/arm64": {
+          "url": "https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_linux_arm64.tar.gz",
+          "sha256": "0867994920453070a5d6a713e35921a3058473e5c3bf777fdd5a2d6f95313fda",
+          "checksums_url": "https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_checksums.txt",
+          "checksums_sha256": "b46f155b99a7d9634ed5724325f75123483acb22bd12c0ecb4da9f72d9a99073"
+        },
+        "linux/amd64": {
+          "url": "https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_linux_amd64.tar.gz",
+          "sha256": "3fcce2c4e802ff4169217874602a7df355e9a37bcb6ffaa34b08f3d5f336cdfb",
+          "checksums_url": "https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_checksums.txt",
+          "checksums_sha256": "b46f155b99a7d9634ed5724325f75123483acb22bd12c0ecb4da9f72d9a99073"
+        }
+      }
+    },
+    "gitleaks": {
+      "version": "8.30.1",
+      "platforms": {
+        "darwin/arm64": {
+          "url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_darwin_arm64.tar.gz",
+          "sha256": "b40ab0ae55c505963e365f271a8d3846efbc170aa17f2607f13df610a9aeb6a5",
+          "checksums_url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_checksums.txt",
+          "checksums_sha256": "061476c21adaf5441516f96f185c1a4706a83cd6329b9b38762271b3d4a52fae"
+        },
+        "linux/arm64": {
+          "url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_arm64.tar.gz",
+          "sha256": "e4a487ee7ccd7d3a7f7ec08657610aa3606637dab924210b3aee62570fb4b080",
+          "checksums_url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_checksums.txt",
+          "checksums_sha256": "061476c21adaf5441516f96f185c1a4706a83cd6329b9b38762271b3d4a52fae"
+        },
+        "linux/amd64": {
+          "url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz",
+          "sha256": "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb",
+          "checksums_url": "https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_checksums.txt",
+          "checksums_sha256": "061476c21adaf5441516f96f185c1a4706a83cd6329b9b38762271b3d4a52fae"
+        }
+      }
+    },
+    "trivy": {
+      "version": "0.77.0",
+      "platforms": {
+        "darwin/arm64": {
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_macOS-ARM64.tar.gz",
+          "sha256": "83a0ed9b360e31c07b9bdfed3dadea01136f83fbe3b7f6f57112b2aa033783c5",
+          "checksums_url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_checksums.txt",
+          "checksums_sha256": "8bae635124385ea8e63dfbf5308ea30df8de6326a01be38368360b67de65977a"
+        },
+        "linux/arm64": {
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-ARM64.tar.gz",
+          "sha256": "fd74c0251b136a68532f1cdbe38c3a52c2da1b4f11b0b81f643babfbc36ca595",
+          "checksums_url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_checksums.txt",
+          "checksums_sha256": "8bae635124385ea8e63dfbf5308ea30df8de6326a01be38368360b67de65977a"
+        },
+        "linux/amd64": {
+          "url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-64bit.tar.gz",
+          "sha256": "c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6",
+          "checksums_url": "https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_checksums.txt",
+          "checksums_sha256": "8bae635124385ea8e63dfbf5308ea30df8de6326a01be38368360b67de65977a"
+        }
+      }
+    }
+  },
+  "images": {
+    "postgres": {
+      "reference": "docker.io/library/postgres:18.7@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328",
+      "digest": "sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328",
+      "platforms": [
+        "linux/arm64",
+        "linux/amd64"
+      ]
+    },
+    "golang": {
+      "reference": "docker.io/library/golang:1.27.5@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb",
+      "digest": "sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb",
+      "platforms": [
+        "linux/arm64",
+        "linux/amd64"
+      ]
+    },
+    "runtime": {
+      "reference": "gcr.io/distroless/static-debian13:nonroot@sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5",
+      "digest": "sha256:8ce6dd87e9823c5b48dcfb2c8604714ccb351ce59607327bcc4957448da279b5",
+      "platforms": [
+        "linux/arm64",
+        "linux/amd64"
+      ]
+    },
+    "zap": {
+      "reference": "ghcr.io/zaproxy/zaproxy:stable@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+      "digest": "sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+      "platforms": [
+        "linux/arm64",
+        "linux/amd64"
+      ]
+    }
+  },
+  "go_tools": {
+    "govulncheck": {
+      "module": "golang.org/x/vuln",
+      "version": "v1.10.0",
+      "sum": "h1:W/Im35AGknunDiqBysVe9VoMfaeTJE7lptrD+1s//aE=",
+      "go_mod_sum": "h1:kNpckBWtSQiR+USd0ZgdhJCCWf/ZXOl1+n3Wybcj8eE=",
+      "zip_sha256": "827b93b9881eb0d66dd9e77433edeec6cde026bf25a58e30046b3afcb4058298",
+      "url": "https://proxy.golang.org/golang.org/x/vuln/@v/v1.10.0.zip",
+      "package": "golang.org/x/vuln/cmd/govulncheck"
+    }
+  }
+}
