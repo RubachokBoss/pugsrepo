@@ -16,6 +16,7 @@
 Входы продукта: `cmd/`, `internal/`, `api/`, `scripts/`, `security/`, `docs/`,
 `.github/` и корневые файлы конфигурации/документации. Состав проверок закреплён
 в `scripts/product_scope.py`; посторонние материалы рабочего каталога не используются.
+Выполняйте команды из корня репозитория, где находится `compose.yaml`.
 Нужны Docker Desktop/Engine с Compose v2, Go 1.27.5, Python 3.13, C compiler для
 `go test -race`, сеть для первоначальной загрузки pinned образов/анализаторов.
 Для DAST нужен PyYAML 6.0.3; остальные Python-сценарии используют stdlib.
