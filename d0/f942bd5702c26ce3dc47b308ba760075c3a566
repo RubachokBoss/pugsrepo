@@ -1,0 +1,127 @@
+docs/evidence/after/dast/zap-S2-coverage.json
+  s_babd81d726f137::t_232f6ed7b6610d 11-25
+  s_babd81d726f137::t_ab23646963deff 4,9-10,26-32
+PROJECT.md
+  s_babd81d726f137::t_a28901ee341822 35
+  h_1057f54fc71554 36
+docs/evidence/after/stand/run-info.json
+  s_babd81d726f137::t_612ad9f9913abf 3-5,59-60,63-65,67-69,72-74,78-81,89,91-92,95-104,121,140-194,199,201,209,226-230,232-233,236-238,243-244,246
+docs/evidence/after/stand/trivy-sbom.json
+  s_babd81d726f137::t_612ad9f9913abf 5,8,23,25,89,93,116-118,121-122,125-134,136-137,140,146,148-149,153,156,168,176,181,183-184,188,192,196,205-208,211-212,215-224,229,231-232,236,239,251,259,264,266-267,271,274,286,294,299,301-309,321,326-329,334,336-337,341,344,348,352,356,364,369,383,387,404,406-408,420,429,431-432,436,439,443,447,451,459,464-474,477-478,481-489,491-494,499,524,526-527,531,534,538,542,546,554,559,594,596-597,601,604,608,612,616,624,629-632,635-636,639-640,645,647-655,667,672-675,680,682-690,694,698,702,707-710,715,1062-1065,1068-1071,1074,1078,1080-1087,1091-1101,1104,1108-1109,1112,1116,1120,1124,1128-1129,1132,1136-1141,1144,1148,1152,1156,1160,1162-1167,1171,1175-1176,1179-1180
+docs/evidence/after/dast/zap-A-coverage.json
+  s_babd81d726f137::t_232f6ed7b6610d 11-24
+  s_babd81d726f137::t_84271ae5c09e59 4,9-10,25-30
+README.md
+  s_babd81d726f137::t_d45a34b1882098 15-18,50-63,100-103,182-183
+  s_babd81d726f137::t_7a75cf23e6d32b 117,147-151,158-163,166-171
+  s_babd81d726f137::t_ba4a31df2d2ee0 155-157
+docs/evidence/after/security/run-info.json
+  s_babd81d726f137::t_d1ca88cffe8f1f 4-5,59,63-65,68-69,78,80
+  s_babd81d726f137::t_1ce9783dd63c8b 3,293-294,296,298-299,302
+  s_babd81d726f137::t_1f723a87336d7e 60,67,72-74,79,81,94-95,124,130-150,162-163,179-199,201,204-291
+docs/evidence/after/dast/zap-S2-sanitized.json
+  s_babd81d726f137::t_232f6ed7b6610d 6
+.github/workflows/ci.yml
+  s_babd81d726f137::t_d45a34b1882098 42-45
+scripts/security_scan.py
+  s_babd81d726f137::t_d45a34b1882098 11,19,147-149,161-163,171-174,178,180,187
+docs/evidence/after/dast/zap-B-sanitized.json
+  s_babd81d726f137::t_232f6ed7b6610d 6
+docs/evidence/after/dast/zap-A-sanitized.json
+  s_babd81d726f137::t_232f6ed7b6610d 6
+scripts/prepare_stand.py
+  s_babd81d726f137::t_d45a34b1882098 103,147-149
+docs/release-decision.md
+  s_babd81d726f137::t_8a19e1ef663ed4 8-9,13-17,28-29
+docs/evidence/after/dast/zap-public-sanitized.json
+  s_babd81d726f137::t_232f6ed7b6610d 6
+scripts/test_product_scope.py
+  s_babd81d726f137::t_c740b193638821 1-62
+docs/evidence/after/security/gitleaks-tree.log
+  s_babd81d726f137::t_1ce9783dd63c8b 1-2
+docs/evidence/after/dast/zap-S1-sanitized.json
+  s_babd81d726f137::t_232f6ed7b6610d 6
+docs/evidence/after/security/gitleaks-history-decisions.json
+  s_babd81d726f137::t_1ce9783dd63c8b 2,5-10,13-18,21-26,29-34,37-42,45-50,53-58,61-66,69-74,77-82,85-90,93-98,101-106,109-114,117-122,125-130,133-138,141-146,149-154,157-162,165-170,173-178,181-186,189-1658,1660
+  s_babd81d726f137::t_05d61d4184cbcc 1,3-4,11-12,19-20,27-28,35-36,43-44,51-52,59-60,67-68,75-76,83-84,91-92,99-100,107-108,115-116,123-124,131-132,139-140,147-148,155-156,163-164,171-172,179-180,187-188,1659,1661-1662
+docs/evidence/after/security/gitleaks-history.log
+  s_babd81d726f137::t_1ce9783dd63c8b 1-3
+security/zap_auth.js
+  s_babd81d726f137::t_c740b193638821 8,14-15,47-48,54-59,63,67-71,90-94
+  s_babd81d726f137::t_73fb1dd1529bb3 9,16,60-62,82
+  s_babd81d726f137::t_2f0eaba2284ab4 49-53,64-66
+compose.yaml
+  s_babd81d726f137::t_d45a34b1882098 19,32,36,57
+scripts/capture_evidence.py
+  s_babd81d726f137::t_d45a34b1882098 14-15,47-53,77,84-85,95-98
+.dockerignore
+  s_babd81d726f137::t_2677362a98fbf8 1-8
+scripts/test_dast.py
+  s_babd81d726f137::t_c740b193638821 1-42,44-50,55-57
+  s_babd81d726f137::t_ba4a31df2d2ee0 43,51-54
+docs/evidence/after/dast/zap-public-coverage.json
+  s_babd81d726f137::t_232f6ed7b6610d 4-5,9-30
+security/zap.yaml
+  s_babd81d726f137::t_ba4a31df2d2ee0 27-38
+docs/evidence/after/dast/zap-S1-coverage.json
+  s_babd81d726f137::t_232f6ed7b6610d 11-25
+  s_babd81d726f137::t_9fffa062bd8a02 4,9-10,26-32
+docs/evidence/after/dast/run-info.json
+  s_babd81d726f137::t_232f6ed7b6610d 3-5,59-60,63-65,67-69,72-74,78-81,93,105,110-111,119,131,136-137,145,157,162-163,171,183,188-189,197,209,214-215,221,223,231,248-252,316,328-330,336-345,347
+docs/evidence/after/stand/trivy-image.json
+  s_babd81d726f137::t_612ad9f9913abf 6-9,17,157,249
+docs/evidence-index.md
+  s_babd81d726f137::t_7788ac0c07f773 12
+  s_babd81d726f137::t_a70b159475796b 30-34
+  s_babd81d726f137::t_b5405de2f6fe78 67
+  s_babd81d726f137::t_8a19e1ef663ed4 22,38-41,57-58,65
+scripts/product_scope.py
+  s_babd81d726f137::t_d45a34b1882098 1-35
+scripts/dast.py
+  s_babd81d726f137::t_ba4a31df2d2ee0 67-68,73-79,90,197,204,206
+  s_babd81d726f137::t_c740b193638821 16,69-72,80-89,93-103,105-106,125,143,195-196,198-200,224-228,231,236-237,246
+  s_babd81d726f137::t_588613d590ef88 91-92
+docs/evidence/after/security/gitleaks-history-initial.json
+  s_babd81d726f137::t_1ce9783dd63c8b 2,10-5586
+  s_babd81d726f137::t_7bec399a73e593 1,3-9,5587-5588
+docs/evidence/after/dast/zap-B-coverage.json
+  s_babd81d726f137::t_232f6ed7b6610d 11-24
+  s_babd81d726f137::t_9a47e8878c0a49 4,9-10,25-30
+docs/findings-register.md
+  s_babd81d726f137::t_7a75cf23e6d32b 40
+  s_babd81d726f137::t_45219e6ad075a0 29,48,51-57
+  s_babd81d726f137::t_a70b159475796b 49-50
+docs/evidence/after/security/gosec.json
+  s_babd81d726f137::t_54b78ff3616877 5-6
+docs/evidence/before/dast-coverage/manifest.json
+  s_babd81d726f137::t_6ba2014ed5e01c 1-347
+docs/evidence/before/dast-coverage/zap-A-coverage.json
+  s_babd81d726f137::t_c4222dfa016578 1-53
+docs/evidence/after/verify/python-tests.txt
+  s_babd81d726f137::t_1c442c675ad133 1-24
+docs/evidence/after/verify/go-tests.jsonl
+  h_1057f54fc71554 1-510
+docs/evidence/after/verify/run-info.json
+  h_1057f54fc71554 3-5,59-60,63-65,67-69,72-74,78-81,87-153,156-157,159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d0f942bd5702c26ce3dc47b308ba760075c3a566",
+  "prompts": {},
+  "humans": {
+    "h_1057f54fc71554": {
+      "author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  },
+  "sessions": {
+    "s_babd81d726f137": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d9583757dffem83pBqiWlLe6xR",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
