@@ -27,6 +27,48 @@ def json_stream(raw):
     return values
 
 
+def relative_path(value):
+    if not isinstance(value,str) or not value or "\\" in value or "\0" in value:return None
+    path=Path(value)
+    if not path.parts or path.is_absolute() or path.as_posix()!=value or any(part in (".","..") for part in path.parts):return None
+    return path
+
+
+def false_positive_proof(finding,raw,read_source):
+    """Exempt only exact public references or independently verified source hashes."""
+    start=finding.get("StartLine");end=finding.get("EndLine")
+    fingerprint=finding.get("Fingerprint")
+    if (not isinstance(start,int) or isinstance(start,bool) or start!=end or start<1 or
+            not isinstance(fingerprint,str) or not fingerprint or any(c in fingerprint for c in "\r\n")):
+        return None
+    try:lines=raw.decode("utf-8").splitlines()
+    except UnicodeError:return None
+    if start>len(lines):return None
+    line=lines[start-1];rule=finding.get("RuleID");details={}
+    if rule=="sourcegraph-access-token":
+        pattern=r'\s*"url": "https://(?:go\.googlesource\.com/(?:go|net|text|crypto|sys|sync|vuln)/\+/|github\.com/(?:jackc/(?:pgx|pgproto3)|golang/crypto)/commit/)[a-f0-9]{40}",?\s*'
+        if not re.fullmatch(pattern,line):return None
+        reason="Exact public advisory fix-commit URL, no credentials/query/userinfo"
+    elif rule=="generic-api-key":
+        filename=relative_path(finding.get("File"))
+        if filename is None or filename.name!="run-info.json" or filename.parts[:2]!=("docs","evidence"):return None
+        match=re.fullmatch(r'\s*"([^"\\]+)": "([a-f0-9]{64})",?\s*',line)
+        if not match:return None
+        name,checksum=match.groups()
+        if relative_path(name) is None:return None
+        try:document=json.loads(raw)
+        except (ValueError,UnicodeError):return None
+        hashes=document.get("source_sha256") if isinstance(document,dict) else None
+        if not isinstance(hashes,dict) or hashes.get(name)!=checksum:return None
+        source=read_source(name)
+        if source is None or hashlib.sha256(source).hexdigest()!=checksum:return None
+        reason="source_sha256 entry matches source file bytes in the scanned revision"
+        details={"referenced_source":name,"referenced_sha256":checksum}
+    else:return None
+    return {"fingerprint":fingerprint,"source_sha256":hashlib.sha256(raw).hexdigest(),
+            "line_sha256":hashlib.sha256(line.encode()).hexdigest(),"reason":reason,**details}
+
+
 def tool(name,lock):
     arch={"aarch64":"arm64","x86_64":"amd64"}.get(platform.machine().lower(),platform.machine().lower())
     target=platform.system().lower()+"/"+arch
@@ -143,23 +185,29 @@ class Scans:
 
     def public_reference_retest(self,label,args,report,cwd,staging,git_root):
         if self.run.manifest["steps"][-1]["status"]!="findings":return
-        proofs=[]
+        proofs=[];cache={}
         for finding in json.loads(report.read_text()):
-            if finding["RuleID"]!="sourcegraph-access-token" or finding["StartLine"]!=finding["EndLine"]:continue
-            filename=Path(finding["File"])
-            if label.endswith("tree"):
-                source=(staging/filename).resolve()
-                if not source.is_relative_to(staging):continue
-                raw=source.read_bytes()
-            else:
-                commit=finding.get("Commit","")
-                if not re.fullmatch(r"[a-f0-9]{40}",commit) or not (git_root/filename).resolve().is_relative_to(ROOT):continue
-                raw=subprocess.check_output(["git","show",commit+":"+filename.as_posix()],cwd=git_root,timeout=60)
-            line=raw.decode().splitlines()[finding["StartLine"]-1]
-            pattern=r'\s*"url": "https://(?:go\.googlesource\.com/(?:go|net|text|crypto|sys|sync|vuln)/\+/|github\.com/jackc/(?:pgx|pgproto3)/commit/)[a-f0-9]{40}",?\s*'
-            if re.fullmatch(pattern,line):
-                proofs.append({"fingerprint":finding["Fingerprint"],"source_sha256":hashlib.sha256(raw).hexdigest(),
-                               "line_sha256":hashlib.sha256(line.encode()).hexdigest(),"reason":"Exact public advisory fix-commit URL, no credentials/query/userinfo"})
+            if finding.get("RuleID") not in ("sourcegraph-access-token","generic-api-key"):continue
+            tree=label.endswith("tree");commit=finding.get("Commit","")
+            if not tree and not re.fullmatch(r"[a-f0-9]{40}",commit):continue
+
+            def read_source(name):
+                path=relative_path(name)
+                if path is None:return None
+                source=((staging if tree else git_root).resolve()/path).resolve()
+                if not source.is_relative_to((staging if tree else ROOT).resolve()):return None
+                key=(commit,name)
+                if key not in cache:
+                    try:
+                        cache[key]=source.read_bytes() if tree else subprocess.check_output(
+                            ["git","show",commit+":"+name],cwd=git_root,timeout=60,stderr=subprocess.DEVNULL)
+                    except (OSError,subprocess.SubprocessError):cache[key]=None
+                return cache[key]
+
+            raw=read_source(finding.get("File"))
+            if raw is None:continue
+            proof=false_positive_proof(finding,raw,read_source)
+            if proof:proofs.append(proof)
         if not proofs:return
         report.rename(self.directory/(label+"-initial.json"))
         self.run.manifest["steps"][-1].update(superseded_by=label+"-retest",report=label+"-initial.json")

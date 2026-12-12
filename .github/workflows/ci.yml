@@ -69,6 +69,7 @@ jobs:
         with: {go-version-file: go.mod, cache: false}
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with: {python-version: '3.13'}
+      - run: python3 -m unittest discover -s scripts -p 'test_*.py'
       - run: python3 scripts/security_scan.py --static
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
         if: always()
