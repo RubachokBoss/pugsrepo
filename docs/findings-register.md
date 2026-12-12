@@ -26,12 +26,20 @@ GO/CVE aliases и одинаковые сигналы двух binaries/actor pa
 решению. OS CVE с несколькими пакетами различается по объекту/версии. OSV без
 `finding` — каталог базы, не находка приложения.
 
-Новые [SCA исходников](evidence/after/security/govulncheck-source.json) и
+Сохранённые локальные [SCA исходников](evidence/after/security/govulncheck-source.json) и
 [image report](evidence/after/stand/trivy-image.json) чистые; SAST/Gitleaks — 0,
 пять [DAST-проходов](evidence/after/dast/run-info.json) без alerts/429, HTTP regression
 и native host Go integration/race прошли. Точные версии/source hashes/image ID
 находятся в run-info каждого after-каталога. Старые reports не переименованы под
 новую версию. Локальные команды сборки и проверок соответствуют конфигурации CI.
+
+Актуальный кандидат — `cc754e7459c298e32c725ddfcd49addc94bf3943`.
+[CI 48986764758, attempt 1](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758)
+завершил verify/security/stand/dast успешно. В verify прошли 23 Python-теста,
+114 Go-тестов и подтестов, включая все 19 TestPostgres с `-race` без пропусков.
+SAST/SCA/tree, повторный secrets history, image scan и пять DAST-проходов — без
+необработанных находок. [Первичные артефакты и область](evidence-index.md#ci-candidate)
+относятся к CI-образу `linux/amd64`, а не к историческому локальному образу.
 
 ## Секреты и false positives
 
@@ -56,6 +64,29 @@ fix-commit URLs. Это не 266 уязвимостей продукта. Для
 Повторный полный анализ дал 0 необработанных сигналов. Остальные сигналы
 сохраняют блокирующий статус; исключений целых правил или каталогов истории нет.
 Регрессионные проверки этих правил выполняются в security job до сканирования.
+
+### Актуальная повторная проверка в CI кандидата
+
+[Security artifact](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758/artifacts/16621224887)
+на SHA кандидата охватывает **12 коммитов** доступной истории продукта,
+`shallow=false`. Первоначально получены **544 сигнала**, а не 266:
+
+- 43 записи `source_sha256` автоматически сверены с байтами исходников в
+  проверяемом историческом коммите;
+- один исторический checksum `security/zap_auth.js` разобран вручную: прежние
+  байты отсутствуют в Git, поэтому автоматическое доказательство не заявляется.
+  Решение в `security/secret-scan-decisions.json` ограничено точным fingerprint,
+  хешами файла и строки;
+- 234 сигнала относятся к точным публичным fix-commit URLs;
+- 266 сигналов относятся к полям `Commit` в redacted Gitleaks-отчётах: проверены
+  структура отчёта и существование соответствующего Git commit object.
+
+Все 544 решения сохранены в `gitleaks-history-decisions.json` рядом с первичным
+`gitleaks-history-initial.json`, журналом и повторным `gitleaks-history.json`.
+Повторный запуск — exit 0, **0 необработанных сигналов**. Новые сигналы не получают
+исключение лишь по сходству с хешем; прежние локальные 8/266 остаются историческим
+результатом, а не счётчиками кандидата. Контрольные суммы CI-отчётов проверены по
+run-info; 23 Python-регрессионных теста подтверждены журналом verify job.
 
 ## Дополнительный анализ достаточности
 

@@ -5,13 +5,46 @@
 
 ## Кандидат и текущая граница
 
-Область — локальный учебный API с синтетическими данными. Функциональное ядро,
-механизмы безопасности и локальный контур verify/security/stand/dast реализованы
-и проверены. Go tests выполнялись на darwin/arm64 с отдельным PostgreSQL в Docker;
-runtime и DAST — на linux/arm64. Stand и DAST использовали один образ:
+Область — локальный учебный API с синтетическими данными. Кандидат — commit
+`cc754e7459c298e32c725ddfcd49addc94bf3943`; его контур verify/security/stand/dast
+успешно выполнен в CI. Первичные артефакты кандидата перечислены ниже отдельно
+от сохранённых локальных результатов.
+
+<a id="ci-candidate"></a>
+### CI кандидата
+
+[CI 48986764758, attempt 1](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758)
+завершён с `conclusion=success`: все четыре jobs — PASS на SHA кандидата.
+Go tests, runtime и DAST выполнялись на `linux/amd64`. Образ stand и DAST —
+`sha256:55378487575174728a9cae1518449797182305c183d3916617f4b53cbab0bd5b`.
+
+| Artifact | Первичный источник | Подтверждение |
+|---|---|---|
+| tests | [Артефакт CI](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758/artifacts/16622340715), [verify job и журнал Python-тестов](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758/job/150671928524) | Format/build/vet/race — PASS; 114 Go-тестов и подтестов, все 19 TestPostgres без пропусков; 23 Python-теста — PASS |
+| security | [Артефакт CI](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758/artifacts/16621224887) | SAST/SCA/tree — 0; history охватывает 12 коммитов, 544 первичных сигнала разобраны точечно, повторный отчёт — 0; initial/decisions/retest/log сохранены |
+| stand | [Артефакт CI](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758/artifacts/16622066555) | Health и три HTTP-сценария — PASS; image scan — 0 CVE, SBOM относится к указанному образу |
+| app-image | [Артефакт CI](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758/artifacts/16621588020) | Образ stand передан в DAST без пересборки; image ID совпадает в run-info stand и dast |
+| dast | [Артефакт CI](https://github.com/RubachokBoss/pugsrepo/actions/runs/48986764758/artifacts/16622297704) | Controlled role/state checks и пять ZAP-проходов — PASS; alerts/429 — 0, чтение и запись под A/B/S1/S2 подтверждены |
+
+Run-info четырёх jobs содержат SHA кандидата, версии/область и хеши входов и
+отчётов. При актуализации документов контрольные суммы отчётов проверены;
+code/build/security inputs совпадают между jobs и с текущими файлами продукта.
+DAST ограничен изолированным синтетическим стендом и JSON-телами, активный бюджет —
+минута на проход; ограничения сохранены в его run-info. Изменения этих документов
+не объявляются частью прежнего CI-прогона. Последующие merge-коммиты не подменяют
+проверенный SHA кандидата.
+
+### Исторические локальные результаты
+
+Функциональное ядро и локальный контур также проверены на рабочем снимке поверх
+`0c07677509926f5fa2a7a9343bbaae946c41f8ce`. Go tests выполнялись на darwin/arm64
+с отдельным PostgreSQL в Docker; runtime и DAST — на linux/arm64.
+Локальные stand и DAST использовали один образ:
 `sha256:091f672011f80c5b58aa25792077a06e4b185b37df152631ab1e7192111402d4`.
-Хеши кода и конфигурации четырёх прогонов совпадают. Версия исходников, состояние
-рабочего дерева и артефакты каждого запуска зафиксированы в его run-info.
+Хеши входов четырёх локальных прогонов совпадают между собой; версия, состояние
+рабочего дерева и артефакты зафиксированы в их run-info. После этих прогонов
+изменены scripts/security_scan.py и scripts/test_security_scan.py; новые версии
+проверены CI кандидата. Локальные отчёты не переименованы в результаты CI.
 
 ## Исходные результаты исправлений
 
@@ -51,18 +84,19 @@ dependency/base-image/nosniff проблем:
 | T-04/08 → SR-04/08 → D-02/03 | Races/Rollback/CreateAtomic | Actual row-lock wait, оба порядка, pre-commit fault, отсутствие частичной записи |
 | T-05–07 → SR-05–07 → D-03 | InputAndDiagnostics, strict JSON/query/Unicode, limiter/hash slots/recovery | SQL как данные; 16384/16385, 30/31,5/6,2/3, безопасные ошибки/логи |
 
-Текущий [Go JSON-журнал](evidence/after/verify/go-tests.jsonl) содержит unit и все
+Сохранённый локальный [Go JSON-журнал](evidence/after/verify/go-tests.jsonl) содержит unit и все
 19 TestPostgres, включая самостоятельный concurrent experiment; обязательных skip
 нет. [Run info](evidence/after/verify/run-info.json) фиксирует версию/среду/source hashes.
-Format/build/vet/race и 19 Python-регрессионных тестов прошли. Go-журнал содержит
+Локальные format/build/vet/race прошли. Актуальный набор из 23 Python-тестов
+подтверждён CI кандидата по ссылкам выше. Локальный Go-журнал содержит
 114 выполненных тестов и подтестов. Конкурентный эксперимент входит в общий Go-прогон
 как самостоятельный тест наряду с последовательным CHECK-NOTES.
 
-## Новый контур результатов
+## Сохранённый локальный контур результатов
 
 | Класс | Первичный результат | Наблюдение |
 |---|---|---|
-| SAST/secrets/SCA исходников | [Security run info](evidence/after/security/run-info.json), [gosec](evidence/after/security/gosec.json), [tree](evidence/after/security/gitleaks-tree.json), [history](evidence/after/security/gitleaks-history.json), [govulncheck](evidence/after/security/govulncheck-source.json) | Корневая область, 8 коммитов доступной истории; SAST/SCA и tree без находок. 266 сигналов истории разобраны точечно, повторный отчёт чистый; первичные сигналы, доказательства и журнал сохранены |
+| SAST/secrets/SCA исходников | [Security run info](evidence/after/security/run-info.json), [gosec](evidence/after/security/gosec.json), [tree](evidence/after/security/gitleaks-tree.json), [history](evidence/after/security/gitleaks-history.json), [govulncheck](evidence/after/security/govulncheck-source.json) | Исторический локальный прогон: 8 коммитов, 266 сигналов с точечным разбором, повторный отчёт чистый. Актуальный CI кандидата: 12 коммитов, 544 сигнала, повторный отчёт — 0; источник — отдельный security artifact выше |
 | App/image/SBOM | [Stand run info](evidence/after/stand/run-info.json), [health](evidence/after/stand/health.txt), [demo](evidence/after/stand/demo.json), [image report](evidence/after/stand/trivy-image.json), [SBOM](evidence/after/stand/trivy-sbom.json) | Три HTTP-сценария PASS, OS/Go inventory распознаны, CVE 0. Stop/start app+DB сохранил session/card/history и тот же image/volume, runtime privileges проверены |
 | DAST | [Run info](evidence/after/dast/run-info.json), [controlled role/state matrix](evidence/after/dast/dast-controlled-coverage.json), [public](evidence/after/dast/zap-public-sanitized.json), [A](evidence/after/dast/zap-A-sanitized.json), [B](evidence/after/dast/zap-B-sanitized.json), [S1](evidence/after/dast/zap-S1-sanitized.json), [S2](evidence/after/dast/zap-S2-sanitized.json) | Пять проходов PASS, alerts/429 — 0. Baseline чтения и записи подтверждены; активные POST messages дают 201 у A/B/S1/S2, POST notes — 201 у S1/S2. Служебные GET не входят в активные счётчики. Область активного ввода — JSON-тела; остальные ограничения в run-info |
 
