@@ -13,9 +13,7 @@ import time
 import urllib.parse
 import uuid
 
-import yaml
-
-from capture_evidence import ROOT
+from capture_evidence import ROOT, compose_container
 from prepare_stand import private_file, require_private
 
 
@@ -66,7 +64,46 @@ def sanitize_report(data):
     return {"sanitized": True, "tool": "OWASP ZAP", "version": data.get("@version"), "alerts": alerts}
 
 
+def prepare_plan(plan, actor, fixture):
+    """Seed only concrete valid API requests, never importer-generated UUID/cursors."""
+    ticket_id=fixture["id"]
+    requests=next(job for job in plan["jobs"] if job["type"]=="requestor")["requests"]
+    if actor=="public":
+        requests.append({"url":"http://app:8080/api/v1/tickets","method":"GET","responseCode":401})
+        for suffix in ("", "/messages", "/notes"):
+            requests.append({"url":"http://app:8080/api/v1/tickets/"+ticket_id+suffix,
+                             "method":"GET","responseCode":401})
+        requests.append({"url":"http://app:8080/api/v1/tickets/"+ticket_id+"/messages","method":"POST",
+                         "headers":["Content-Type: application/json"],
+                         "data":json.dumps({"body":"Synthetic scanner baseline","public_revision":fixture["revision"]}),
+                         "responseCode":401})
+    else:
+        path="http://app:8080/api/v1/tickets/"+ticket_id
+        for suffix in ("", "/"+ticket_id, "/"+ticket_id+"/messages", "/"+ticket_id+"/notes"):
+            expected=403 if suffix.endswith("/notes") and actor in ("A","B") else 200
+            requests.append({"url":"http://app:8080/api/v1/tickets"+suffix,"method":"GET","responseCode":expected})
+        for suffix in ("messages","notes"):
+            requests.append({"url":path+"/"+suffix,"method":"POST",
+                             "headers":["Content-Type: application/json"],
+                             "data":json.dumps({"body":"Synthetic scanner baseline","public_revision":fixture["revision"]}),
+                             "responseCode":403 if suffix=="notes" and actor in ("A","B") else 201})
+    return plan
+
+
+def coverage_sufficient(actor, counters):
+    if counters.get("actor")!=actor:return False
+    observed=counters.get("requests",{})
+    if actor=="public":return observed.get("GET /api/v1/tickets 401",0)>0
+    expected={"GET /api/v1/tickets 200", "GET /api/v1/tickets/{id} 200",
+              "GET /api/v1/tickets/{id}/messages 200", "POST /api/v1/tickets/{id}/messages 201",
+              "GET /api/v1/tickets/{id}/notes "+("403" if actor in ("A","B") else "200"),
+              "POST /api/v1/tickets/{id}/notes "+("403" if actor in ("A","B") else "201")}
+    return all(observed.get(key,0)>0 for key in expected)
+
+
 def run_dast(scans):
+    import yaml
+
     identifier = uuid.uuid4().hex
     network, app, scanner = "pugs-dast-" + identifier, "pugs-dast-app-" + identifier, "pugs-zap-" + identifier
     database, role = "pugs_dast_" + identifier + "_test", "pugs_runtime_" + identifier
@@ -85,6 +122,7 @@ def run_dast(scans):
     image = scans.run.manifest["stand"]["app"]["image_id"]
     zap = scans.lock["images"]["zap"]["reference"]
     base = ["docker", "compose", "--env-file", str(env_file)]
+    db_container=compose_container("db")
     psql = base + ["exec", "-T", "db", "psql", "-U", values["POSTGRES_USER"],
                    "-d", values["POSTGRES_DB"], "-v", "ON_ERROR_STOP=1", "-Atc"]
     created_db = connected = created_network = False
@@ -102,7 +140,7 @@ def run_dast(scans):
     try:
         command("network", ["docker", "network", "create", "--internal", network])
         created_network = True
-        command("db-connect", ["docker", "network", "connect", "--alias", "db", network, "pugs-support-db-1"])
+        command("db-connect", ["docker", "network", "connect", "--alias", "db", network, db_container])
         connected = True
         command("create-db", psql + ['CREATE DATABASE "' + database + '"'])
         created_db = True
@@ -154,24 +192,18 @@ def run_dast(scans):
                                            "host_ports": inspected_app["HostConfig"]["PortBindings"], "synthetic_only": True, "disposable_database": True,
                                            "image_id": image, "zap_image": zap, "auth_actors": ["A", "B", "S1", "S2"],
                                            "active_budget_minutes_per_pass": 1,
-                                           "limitations": ["Time-bounded active scan is not exhaustive.",
-                                                           "Logout/transitions are controlled harness scenarios, excluded from active scanning.",
-                                                           "No external hosts, spider, HAR or session publication."]}
+                                            "limitations": ["Time-bounded active scan is not exhaustive.",
+                                                            "Logout/transitions are controlled harness scenarios, excluded from active scanning.",
+                                                            "Explicit requestor seeds replace automatic API imports; active input vectors are JSON bodies only, not headers, URL paths or query parameters.",
+                                                            "Optional cursors are omitted from scanner seeds; pagination is covered by PostgreSQL/HTTP tests.",
+                                                            "The sender refreshes only public_revision before valid JSON message/note writes; stale-version attacks are covered by controlled tests.",
+                                                            "No external hosts, spider, HAR or session publication."]}
         for actor in ("public", "A", "B", "S1", "S2"):
-            spec = yaml.safe_load((ROOT / "api/openapi.yaml").read_text())
             fixture = fixtures["A" if actor == "public" else actor]
-            spec["components"]["parameters"]["TicketID"]["example"] = fixture["id"]
-            spec["components"]["schemas"]["Revision"]["default"] = fixture["revision"]
             plan = yaml.safe_load((ROOT / "security/zap.yaml").read_text())
-            requests = next(job for job in plan["jobs"] if job["type"] == "requestor")["requests"]
-            if actor == "public":
-                requests.append({"url": "http://app:8080/api/v1/tickets", "method": "GET", "responseCode": 401})
-            else:
-                for suffix in ("", "/" + fixture["id"], "/" + fixture["id"] + "/messages", "/" + fixture["id"] + "/notes"):
-                    expected = 403 if suffix.endswith("/notes") and actor in ("A", "B") else 200
-                    requests.append({"url": "http://app:8080/api/v1/tickets" + suffix, "method": "GET", "responseCode": expected})
+            plan=prepare_plan(plan,actor,fixture)
             copy_files(scanner, {"pugs-private.json": json.dumps({"actor": actor, "credentials": credentials}).encode(),
-                                 "openapi.yaml": yaml.safe_dump(spec).encode(), "plan.yaml": yaml.safe_dump(plan).encode(),
+                                  "plan.yaml": yaml.safe_dump(plan).encode(),
                                  "zap-coverage.json": json.dumps({"actor": actor, "requests": {}}).encode()})
             # Remove only this disposable scanner's previous report, never a project/volume.
             command("clear-report", ["docker", "exec", scanner, "python3", "-c",
@@ -189,15 +221,20 @@ def run_dast(scans):
             artifact.write_text(scans.sanitize(json.dumps(sanitized, indent=2)) + "\n")
             counters = json.loads(container_file(scanner, "/home/zap/zap-coverage.json"))
             (scans.directory / ("zap-" + actor + "-coverage.json")).write_text(json.dumps(counters, indent=2) + "\n")
-            meaningful = counters.get("actor") == actor and any(key.endswith(" 200") and "/api/v1/" in key for key in counters["requests"])
+            complete=coverage_sufficient(actor,counters)
+            meaningful=actor!="public" and complete
+            active=counters.get("active_requests",{})
+            active_authenticated=actor!="public" and any(
+                "/api/v1/" in key and key.rsplit(" ",1)[-1] in ("200","201") for key in active)
             limited = any(key.endswith(" 429") for key in counters["requests"])
             status = "findings" if sanitized["alerts"] else "passed"
-            if result.returncode not in (0, 1, 2) or (actor != "public" and not meaningful) or limited:
+            if result.returncode not in (0, 1, 2) or not complete or not active or (actor!="public" and not active_authenticated) or limited:
                 status = "error"
             scans.run.manifest["steps"].append({"name": "zap-" + actor, "command": args, "exit_code": result.returncode,
                                                "status": status, "duration_seconds": round(time.time() - start, 3),
                                                "findings": len(sanitized["alerts"]), "report": artifact.name,
-                                               "sanitized": True, "meaningful_auth_coverage": meaningful,
+                                                "sanitized": True, "meaningful_auth_coverage": meaningful,
+                                                "required_baselines_passed":complete,"active_authenticated_coverage":active_authenticated,
                                                "rate_limited_coverage": limited})
     finally:
         for container in reversed(containers):
@@ -206,6 +243,6 @@ def run_dast(scans):
             command("cleanup-db", psql + ['DROP DATABASE "' + database + '"'])
             command("cleanup-role", psql + ['DROP ROLE IF EXISTS "' + role + '"'])
         if connected:
-            command("db-disconnect", ["docker", "network", "disconnect", network, "pugs-support-db-1"])
+            command("db-disconnect", ["docker", "network", "disconnect", network, db_container])
         if created_network:
             command("cleanup-network", ["docker", "network", "rm", network])

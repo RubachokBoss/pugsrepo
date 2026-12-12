@@ -1,0 +1,24 @@
+test_all_roles_require_their_own_baselines (test_dast.DastCoverageTests.test_all_roles_require_their_own_baselines) ... ok
+test_get_only_and_invalid_writes_are_not_auth_coverage (test_dast.DastCoverageTests.test_get_only_and_invalid_writes_are_not_auth_coverage) ... ok
+test_plan_has_valid_write_seeds_and_no_invented_cursor (test_dast.DastCoverageTests.test_plan_has_valid_write_seeds_and_no_invented_cursor) ... ok
+test_public_pass_is_not_authenticated (test_dast.DastCoverageTests.test_public_pass_is_not_authenticated) ... ok
+test_specialists_must_reach_internal_writes (test_dast.DastCoverageTests.test_specialists_must_reach_internal_writes) ... ok
+test_nested_directory_is_rejected (test_product_scope.ProductScopeTests.test_nested_directory_is_rejected) ... ok
+test_nonempty_product_history_is_recorded (test_product_scope.ProductScopeTests.test_nonempty_product_history_is_recorded) ... ok
+test_only_product_paths_are_selected (test_product_scope.ProductScopeTests.test_only_product_paths_are_selected) ... ok
+test_shallow_history_is_rejected (test_product_scope.ProductScopeTests.test_shallow_history_is_rejected) ... ok
+test_unrelated_commits_do_not_count_as_product_history (test_product_scope.ProductScopeTests.test_unrelated_commits_do_not_count_as_product_history) ... ok
+test_arbitrary_hash_like_secrets_are_not_exempt (test_security_scan.FalsePositiveProofTests.test_arbitrary_hash_like_secrets_are_not_exempt) ... ok
+test_exact_public_fix_urls (test_security_scan.FalsePositiveProofTests.test_exact_public_fix_urls) ... ok
+test_hash_exemptions_are_restricted_to_evidence_manifests (test_security_scan.FalsePositiveProofTests.test_hash_exemptions_are_restricted_to_evidence_manifests) ... ok
+test_malformed_findings_remain_unhandled (test_security_scan.FalsePositiveProofTests.test_malformed_findings_remain_unhandled) ... ok
+test_other_urls_and_extra_payloads_stay_findings (test_security_scan.FalsePositiveProofTests.test_other_urls_and_extra_payloads_stay_findings) ... ok
+test_source_hash_requires_matching_source_bytes (test_security_scan.FalsePositiveProofTests.test_source_hash_requires_matching_source_bytes) ... ok
+test_unsafe_source_paths_are_not_read (test_security_scan.FalsePositiveProofTests.test_unsafe_source_paths_are_not_read) ... ok
+test_hash_proof_reads_the_scanned_commit_not_the_working_tree (test_security_scan.RetestTests.test_hash_proof_reads_the_scanned_commit_not_the_working_tree) ... ok
+test_original_and_proof_are_saved_and_other_findings_remain (test_security_scan.RetestTests.test_original_and_proof_are_saved_and_other_findings_remain) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.671s
+
+OK

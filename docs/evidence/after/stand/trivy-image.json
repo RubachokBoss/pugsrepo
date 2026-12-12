@@ -3,10 +3,10 @@
   "Trivy": {
     "Version": "0.77.0"
   },
-  "ReportID": "01a26a0c-ebeb-787b-9d55-8b1d2ac40d12",
-  "CreatedAt": "2026-12-12T14:39:21.451559+03:00",
-  "ArtifactID": "sha256:8c904dd683ce1e83aecd043bbc620632e7dc4ba60ea49d5da1db83893711cf60",
-  "ArtifactName": "/Users/romanikolaev/Projects/pugsrepo/general/.local/runtime-scan.tar",
+  "ReportID": "01a26a9e-311e-7079-bef8-c3a8accb23cf",
+  "CreatedAt": "2026-12-12T17:18:01.886034+03:00",
+  "ArtifactID": "sha256:2afe3da83faf7a1bba6db80e13b9c6bf398992c47f142f8e69bcbcb8fc72946f",
+  "ArtifactName": "/Users/romanikolaev/Projects/pugsrepo/.local/runtime-scan.tar",
   "ArtifactType": "container_image",
   "Metadata": {
     "Size": 24338944,
@@ -14,7 +14,7 @@
       "Family": "debian",
       "Name": "13.8"
     },
-    "ImageID": "sha256:8c904dd683ce1e83aecd043bbc620632e7dc4ba60ea49d5da1db83893711cf60",
+    "ImageID": "sha256:2afe3da83faf7a1bba6db80e13b9c6bf398992c47f142f8e69bcbcb8fc72946f",
     "DiffIDs": [
       "sha256:f9f7f169c90e2326a763092d913d29f2d983777345874be17a0f86703085ecd7",
       "sha256:621c35e751a51a9a9dc3e80aa0b7fe8be2a93402ea6ccd307d30852cd7776cda",
@@ -154,7 +154,7 @@
           "PUGS_LISTEN_ADDR=0.0.0.0:8080"
         ],
         "Labels": {
-          "com.docker.compose.project": "pugs-support",
+          "com.docker.compose.project": "pugs-root-check",
           "com.docker.compose.service": "migrate",
           "com.docker.compose.version": "2.32.4"
         },
@@ -246,7 +246,7 @@
   },
   "Results": [
     {
-      "Target": "/Users/romanikolaev/Projects/pugsrepo/general/.local/runtime-scan.tar (debian 13.8)",
+      "Target": "/Users/romanikolaev/Projects/pugsrepo/.local/runtime-scan.tar (debian 13.8)",
       "Class": "os-pkgs",
       "Type": "debian",
       "Packages": [

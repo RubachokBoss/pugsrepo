@@ -11,6 +11,8 @@ import platform
 import subprocess
 import sys
 
+from product_scope import PATHS
+
 ROOT=Path(__file__).resolve().parents[1]
 OUTPUT=ROOT/"docs/evidence/after"
 
@@ -42,7 +44,13 @@ def container_identity(name):
     image=json.loads(output("docker","image","inspect",info["Image"]))[0]
     return {"image_id":info["Image"],"repo_digests":image.get("RepoDigests",[]),
             "platform":image["Os"]+"/"+image["Architecture"],"user":info["Config"].get("User"),
-            "ports":info["NetworkSettings"]["Ports"],"read_only":info["HostConfig"]["ReadonlyRootfs"]}
+             "ports":info["NetworkSettings"]["Ports"],"read_only":info["HostConfig"]["ReadonlyRootfs"]}
+
+
+def compose_container(service):
+    name=output("docker","compose","--env-file",str(ROOT/".local/compose.env"),"ps","-q",service)
+    if not name or "\n" in name:raise ValueError("Expected one running Compose service")
+    return name
 
 
 class Run:
@@ -66,14 +74,15 @@ class Run:
                     if "__pycache__" in item.parts:continue
                     if item.is_symlink():raise ValueError("Source symlink not supported")
                     if item.is_file():files[item.relative_to(ROOT).as_posix()]=sha256(item)
-            for name in ("go.mod","go.sum","Dockerfile","compose.yaml",".dockerignore",".env.example"):
+            for name in ("go.mod","go.sum","Dockerfile","compose.yaml",".dockerignore",".env.example",".gitignore"):
                 files[name]=sha256(ROOT/name)
             go="host Go not used; runtime toolchain is recorded by image inventory"
             if stage in ("verify","security"):
                 try:go=output("go","version")
                 except (OSError,subprocess.SubprocessError):go="Go unavailable"
             git_root=Path(output("git","rev-parse","--show-toplevel"))
-            dirty=output("git","status","--porcelain","--untracked-files=all","--",str(ROOT))
+            if git_root.resolve()!=ROOT:raise ValueError("Product must be the Git root")
+            dirty=output("git","status","--porcelain","--untracked-files=all","--",*PATHS)
             run_id=os.environ.get("GITHUB_RUN_ID")
             self.manifest={"stage":stage,"started_at":datetime.datetime.now(datetime.timezone.utc).isoformat(),
                            "commit":output("git","rev-parse","HEAD"),"scope":ROOT.relative_to(git_root).as_posix(),
@@ -83,7 +92,10 @@ class Run:
                                  "url":os.environ.get("GITHUB_SERVER_URL","https://github.com")+"/"+os.environ.get("GITHUB_REPOSITORY","")+"/actions/runs/"+run_id} if run_id else None,
                            "status":"running","steps":[]}
         if include_runtime:
-            self.manifest["stand"]={"app":container_identity("pugs-support-app-1"),"db":container_identity("pugs-support-db-1")}
+            self.manifest["stand"]={service:container_identity(compose_container(service)) for service in ("app","db")}
+            self.manifest["compose"]={"project":os.environ.get("COMPOSE_PROJECT_NAME","pugs-support"),
+                                      "app_port":os.environ.get("PUGS_APP_PORT","8080"),
+                                      "test_port":os.environ.get("PUGS_TEST_PORT","5433")}
         self.save()
 
     def save(self):

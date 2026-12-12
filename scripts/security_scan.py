@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import platform
 import re
+import shlex
 import shutil
 import subprocess
 import sys
@@ -15,6 +16,7 @@ import tarfile
 import urllib.request
 
 from capture_evidence import ROOT,Run,output,private_values,sha256
+from product_scope import GO_PACKAGES, PATHS, product_files, product_history
 
 LOCK=ROOT/"security/tools.lock.json"
 CACHE=ROOT/".local/tools"
@@ -142,6 +144,9 @@ class Scans:
         raw=report.read_text() if report.exists() else result.stdout
         report.write_text(self.sanitize(raw))
         status,count=analyze(name,result.returncode,raw)
+        if name.startswith("gitleaks"):
+            (self.directory/(name+".log")).write_text(self.sanitize(result.stderr))
+            if re.search(r"(?:\bERR\b|level=error|fatal:)",result.stderr):status="error"
         self.run.manifest["steps"].append({"name":name,"command":[arg.replace(str(ROOT),".") for arg in args],
                                            "exit_code":result.returncode,"status":status,"findings":count,"report":report.name})
         if status=="error":(self.directory/(name+"-error.log")).write_text(self.sanitize(result.stderr))
@@ -153,10 +158,9 @@ class Scans:
         self.run.manifest["analysis_build_env"]={key:env[key] for key in ("GOOS","GOARCH","CGO_ENABLED")}
         gosec=tool("gosec",self.lock)
         self.run.manifest["gosec_version"]=output(gosec,"-version")
-        self.execute("gosec",[gosec,"-fmt=json","-out="+str(self.directory/"gosec.json"),"./..."],env=env)
-        git_root=Path(output("git","rev-parse","--show-toplevel"));scope=ROOT.relative_to(git_root).as_posix()
-        shallow=output("git","rev-parse","--is-shallow-repository")=="true"
-        self.run.manifest["history"]={"scope":scope,"shallow":shallow,"scoped_commits":int(output("git","rev-list","--count","--all","--","."))}
+        self.execute("gosec",[gosec,"-fmt=json","-out="+str(self.directory/"gosec.json"),*GO_PACKAGES],env=env)
+        self.run.manifest["history"]=product_history(ROOT)
+        git_root=ROOT
         gitleaks=tool("gitleaks",self.lock)
         self.run.manifest["gitleaks_version"]=output(gitleaks,"version")
         staging=ROOT/".local/security-tree/current"
@@ -164,24 +168,23 @@ class Scans:
         import tempfile
         with tempfile.TemporaryDirectory(prefix="source-",dir=staging.parent if staging.parent.exists() else ROOT/".local") as temporary:
             staging=Path(temporary)
-            names=subprocess.check_output(["git","-C",str(git_root),"ls-files","-z","--cached","--others","--exclude-standard","--",scope]).decode().split("\0")
-            for name in filter(None,names):
-                source=git_root/name;relative=source.relative_to(ROOT)
-                if relative.parts[:2]==("docs","evidence"):continue
+            names=product_files(ROOT)
+            self.run.manifest["tree_files"]=[name.as_posix() for name in names]
+            for relative in names:
+                source=ROOT/relative
                 if source.is_symlink():raise ValueError("Source symlink not supported")
                 if source.is_file():
                     destination=staging/relative;destination.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(source,destination)
-            self.run.manifest["secret_scan_scope"]="non-ignored product files excluding generated docs/evidence; full available product history"
+            self.run.manifest["secret_scan_scope"]="root product allowlist; tree excludes generated reports; full available product history includes reports"
             for label,mode,target,extra,cwd in (("gitleaks-tree","dir",".",[],staging),
-                                                ("gitleaks-history","git",str(git_root),["--log-opts=--all --full-history -- "+scope],ROOT)):
+                                                ("gitleaks-history","git",str(git_root),["--log-opts="+shlex.join(["--all","--full-history","--",*PATHS])],ROOT)):
                 report=self.directory/(label+".json")
                 args=[gitleaks,mode,target,"--redact=100","--no-banner","--report-format=json","--exit-code=1","--report-path="+str(report)]+extra
                 self.execute(label,args,report,cwd=cwd)
                 self.public_reference_retest(label,args,report,cwd,staging,git_root)
-        if shallow:self.run.manifest["steps"].append({"name":"complete-history","status":"error","exit_code":1})
         govuln=tool("govulncheck",self.lock)
         self.run.manifest["govulncheck_version"]=output(govuln,"-version")
-        self.execute("govulncheck-source",[govuln,"-json","./..."],env=env)
+        self.execute("govulncheck-source",[govuln,"-json",*GO_PACKAGES],env=env)
 
     def public_reference_retest(self,label,args,report,cwd,staging,git_root):
         if self.run.manifest["steps"][-1]["status"]!="findings":return

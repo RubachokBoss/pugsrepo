@@ -26,7 +26,7 @@ GO/CVE aliases и одинаковые сигналы двух binaries/actor pa
 решению. OS CVE с несколькими пакетами различается по объекту/версии. OSV без
 `finding` — каталог базы, не находка приложения.
 
-Новые [source SCA](evidence/after/security/govulncheck-source.json) и
+Новые [SCA исходников](evidence/after/security/govulncheck-source.json) и
 [image report](evidence/after/stand/trivy-image.json) чистые; SAST/Gitleaks — 0,
 пять [DAST-проходов](evidence/after/dast/run-info.json) без alerts/429, HTTP regression
 и native host Go integration/race прошли. Точные версии/source hashes/image ID
@@ -37,7 +37,7 @@ GO/CVE aliases и одинаковые сигналы двух binaries/actor pa
 
 Предыдущий Gitleaks выявлял Sourcegraph-token сигналы на публичных fix-commit URLs
 в OSV JSON. Проверялась полная строка: официальный Go/jackc repository, 40 hex SHA,
-нет query/userinfo/credentials. Только конкретные fingerprints с source/line hashes
+нет query/userinfo/credentials. Только конкретные fingerprints с контрольными суммами файла и строки
 исключались в повторном запуске; initial redacted report и основания сохранялись.
 Новый сигнал не отклоняется лишь по низкому severity или неудобству исправления.
 
@@ -45,14 +45,16 @@ Tree scan исключает generated reports из области;
 полная доступная product history при этом не исключается. Если там повторится
 доказанный public-URL false positive, сохраняются initial/decision/retest файлы.
 
-На CI для `9a45d72` после обработки публичных ссылок осталось 38 ложных
-срабатываний в истории: 32 `generic-api-key` на SHA-256 исходников в run-info
-и 6 `sourcegraph-access-token` на два публичных fix-commit URL `golang/crypto`.
-Для каждого хеша проверены поле `source_sha256` и совпадение с байтами файла
-в том же историческом коммите. Для URL разрешён только точный официальный
-commit-путь без query, userinfo или дополнительных данных. Runner сохраняет
-исходный отчёт и доказательства, исключает конкретные fingerprints и повторяет
-полный анализ истории. Остальные сигналы сохраняют блокирующий статус.
+Повторный локальный анализ корневого продукта охватил 8 коммитов доступной истории.
+Первоначально получены 266 сигналов: 32 SHA-256 исходников в run-info и 234 публичных
+fix-commit URLs. Это не 266 уязвимостей продукта. Для каждого хеша проверены поле `source_sha256` и совпадение
+с байтами файла в том же историческом коммите. Для URL разрешён только точный
+официальный commit-путь без query, userinfo или дополнительных данных.
+Сохранены [первичный отчёт](evidence/after/security/gitleaks-history-initial.json),
+[266 точечных доказательств](evidence/after/security/gitleaks-history-decisions.json),
+[повторный отчёт](evidence/after/security/gitleaks-history.json) и журнал запуска.
+Повторный полный анализ дал 0 необработанных сигналов. Остальные сигналы
+сохраняют блокирующий статус; исключений целых правил или каталогов истории нет.
 Регрессионные проверки этих правил выполняются в security job до сканирования.
 
 ## Дополнительный анализ достаточности

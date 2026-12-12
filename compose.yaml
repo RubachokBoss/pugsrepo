@@ -16,7 +16,7 @@ services:
     networks: [stand]
   migrate:
     build: .
-    image: pugs-support-app:local
+    image: ${PUGS_APP_IMAGE:-pugs-support-app:local}
     entrypoint: [/usr/local/bin/supportctl]
     command: [migrate]
     environment:
@@ -29,11 +29,11 @@ services:
     security_opt: [no-new-privileges:true]
   app:
     build: .
-    image: pugs-support-app:local
+    image: ${PUGS_APP_IMAGE:-pugs-support-app:local}
     environment:
       PUGS_DATABASE_URL: ${PUGS_DATABASE_URL:?Run prepare_stand.py --provision}
       PUGS_LISTEN_ADDR: 0.0.0.0:8080
-    ports: ['127.0.0.1:8080:8080']
+    ports: ['127.0.0.1:${PUGS_APP_PORT:-8080}:8080']
     depends_on:
       migrate: {condition: service_completed_successfully}
     healthcheck:
@@ -54,7 +54,7 @@ services:
       POSTGRES_USER: pugs_test_setup
       POSTGRES_PASSWORD: ${PUGS_LOCAL_TEST_PASSWORD:?Run scripts/prepare_stand.py --test}
       POSTGRES_DB: pugs_support_test
-    ports: ['127.0.0.1:5433:5432']
+    ports: ['127.0.0.1:${PUGS_TEST_PORT:-5433}:5432']
     healthcheck:
       test: [CMD, pg_isready, -U, pugs_test_setup, -d, pugs_support_test]
       interval: 2s

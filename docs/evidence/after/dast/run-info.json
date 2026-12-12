@@ -1,8 +1,8 @@
 {
   "stage": "dast",
-  "started_at": "2026-12-12T11:41:03.640951+00:00",
-  "commit": "afe1ffe26b190a994b998d67cc5115529a8ef2b5",
-  "scope": "general",
+  "started_at": "2026-12-12T14:18:14.792772+00:00",
+  "commit": "0c07677509926f5fa2a7a9343bbaae946c41f8ce",
+  "scope": ".",
   "working_tree": "dirty/untracked local snapshot",
   "source_sha256": {
     "cmd/server/main.go": "b98a4afb2a91410ba65177c59159b1532fe883f0f998d3be2e20ce7bb275bca3",
@@ -56,24 +56,29 @@
     "internal/support/writes.go": "51b4f2ddb5e00d2b1a0c12906d0d0c91a19cb2f193e119495f6eade252880619",
     "internal/testutil/postgres.go": "ba39f1e10b0325fd96d926fba0fa9725aa62b38a9df5c5bfe70aeaf9d4a8125c",
     "internal/testutil/postgres_integration_test.go": "3f9f5d9ec239a7f7b354dc7d909ef73a9b9c11af384de0e0572c92af5e112f68",
-    "scripts/capture_evidence.py": "9887b4590365f60262f1d82a7fc8e27f14e39203079041db61b4b95b442e33d4",
-    "scripts/dast.py": "b76dda343a72f0031cd23ec7bb692bb951d01f9c3c2cb19b2fb8cdf5f0dff69c",
+    "scripts/capture_evidence.py": "c3d141daea56a1f72b1a59ae42209f3c79b6b1798b444bb93e69f71623054593",
+    "scripts/dast.py": "7a91f21c03f7fcac0c08c172600de93956c7487c367201885f1a99868fa8f7a1",
     "scripts/dast_probe.py": "0c08ae4d69861755b0d3495a9b1e8f8bd4f0088eb6dab3d380355402d7805a82",
     "scripts/demo.py": "12d05398237d488f57cda5353c09d95f270960f94f8290be47730ce022e7792b",
-    "scripts/prepare_stand.py": "b68df1276789778f5bbb614d54cc976db638638d6e3e30fb9b05e9daa222858c",
-    "scripts/security_scan.py": "b9114f6dc065585251fb6a1f2988eefb9229aaad95d3deb993ff6b5d0a71f634",
+    "scripts/prepare_stand.py": "56564f3dd352a3a437bd5d86034da26bea43c9d58788b8153ac1ebbb985f01c4",
+    "scripts/product_scope.py": "3d9f43a65a1c75aac1c218946020e295d50271968c46238c5bc0723a2cfd1486",
+    "scripts/security_scan.py": "d5a1c00a41988616ddc3fe8c651335a5cab01ee02f2b9589d3878b206ae7e5fc",
     "scripts/smoke.py": "143c14c7d037b3f38c2e5553b396bd9d7ff9a29d4674d415a63436eeae3809a8",
+    "scripts/test_dast.py": "60d6f5a3eb90c2e1c56c43f1112b123e37248357f232bb588b8309781b352157",
+    "scripts/test_product_scope.py": "540c2ca5f5311a89fa908e2336af5416d20b3b3fedc7b438b4e5d02139fdffcf",
+    "scripts/test_security_scan.py": "5fd56b931daa473a987aa4daf2597a63d947470f31af05fa62100ae1a8087a95",
     "api/openapi.yaml": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6",
     "security/tools.lock.json": "f7004d677126d0641301469c855bc88279a4ef10a4fc92fd6376d1b7500714ae",
-    "security/zap.yaml": "1d6b84c2790c501974cb2ca2738c50093221fe0a99f6bd2b295afcdf1a06b43c",
-    "security/zap_auth.js": "a029e53492d978636893890c97499d5890eadf65c4233c4f4c9ff508276524af",
-    ".github/workflows/ci.yml": "0fd47de612c5b191b828aaeaacacf23e9d517412957a86afda5949b9654b4423",
+    "security/zap.yaml": "dccb04bc5956f01df45d7762e6a89fc8e3d26e8cc9802a8c11ec26bbe31259c0",
+    "security/zap_auth.js": "eca992457929eb71fc1e79b7a2a50c136973418be9327f27dbb9d6f53fdc8794",
+    ".github/workflows/ci.yml": "75d7ccb80e947c2e42956297f327fd5dc861c840f6ee7e9b3193980aa5aa7f32",
     "go.mod": "208a6d31234e634ff4a601978b698c307524a3019302c24f4b15807d675e18c8",
     "go.sum": "322cd9bfe6bb8af1c7122c923216747b71f45a3de43be731909a8dd7afcf9bbd",
     "Dockerfile": "b28f0d2ff196eed5ba009f0dea6fdf854b43dc544cbb7055ea9c58523ae6518f",
-    "compose.yaml": "9da1843cb695540f2de943baa8803d4c5b385bcea61c628c55a182f11554f5d9",
-    ".dockerignore": "0dc1480e064205a4231bf63864dd9ea8e5c47dbb919236aa56a012cc992acf8f",
-    ".env.example": "32a34a4766b55c818d28f97ef35ccd2a8239d16bd81ea394477b1b818657a418"
+    "compose.yaml": "e0a668c9f760125dd4b9cef054bee331eef0e79c8c842474d6f8293e12722767",
+    ".dockerignore": "1a18b13bb9c26190bd381c1983a65bde3b65cc00a907fe8863aad9966fc13048",
+    ".env.example": "32a34a4766b55c818d28f97ef35ccd2a8239d16bd81ea394477b1b818657a418",
+    ".gitignore": "7515c3ef8813778ef8d40e3692319a762ec8b640848b1672a0f7898035cc5f9c"
   },
   "go": "host Go not used; runtime toolchain is recorded by image inventory",
   "python": "3.13.7",
@@ -85,7 +90,7 @@
       "command": [
         "docker",
         "exec",
-        "pugs-zap-34b7df9fb7094be58b8cf1f0e3c5e2c3",
+        "pugs-zap-fccc2e40cf914925a1ba56f54103b94c",
         "/zap/zap.sh",
         "-cmd",
         "-dir",
@@ -97,11 +102,13 @@
       ],
       "exit_code": 0,
       "status": "passed",
-      "duration_seconds": 79.776,
+      "duration_seconds": 78.336,
       "findings": 0,
       "report": "zap-public-sanitized.json",
       "sanitized": true,
       "meaningful_auth_coverage": false,
+      "required_baselines_passed": true,
+      "active_authenticated_coverage": false,
       "rate_limited_coverage": false
     },
     {
@@ -109,7 +116,7 @@
       "command": [
         "docker",
         "exec",
-        "pugs-zap-34b7df9fb7094be58b8cf1f0e3c5e2c3",
+        "pugs-zap-fccc2e40cf914925a1ba56f54103b94c",
         "/zap/zap.sh",
         "-cmd",
         "-dir",
@@ -121,11 +128,13 @@
       ],
       "exit_code": 0,
       "status": "passed",
-      "duration_seconds": 84.841,
+      "duration_seconds": 78.887,
       "findings": 0,
       "report": "zap-A-sanitized.json",
       "sanitized": true,
       "meaningful_auth_coverage": true,
+      "required_baselines_passed": true,
+      "active_authenticated_coverage": true,
       "rate_limited_coverage": false
     },
     {
@@ -133,7 +142,7 @@
       "command": [
         "docker",
         "exec",
-        "pugs-zap-34b7df9fb7094be58b8cf1f0e3c5e2c3",
+        "pugs-zap-fccc2e40cf914925a1ba56f54103b94c",
         "/zap/zap.sh",
         "-cmd",
         "-dir",
@@ -145,11 +154,13 @@
       ],
       "exit_code": 0,
       "status": "passed",
-      "duration_seconds": 81.95,
+      "duration_seconds": 77.84,
       "findings": 0,
       "report": "zap-B-sanitized.json",
       "sanitized": true,
       "meaningful_auth_coverage": true,
+      "required_baselines_passed": true,
+      "active_authenticated_coverage": true,
       "rate_limited_coverage": false
     },
     {
@@ -157,7 +168,7 @@
       "command": [
         "docker",
         "exec",
-        "pugs-zap-34b7df9fb7094be58b8cf1f0e3c5e2c3",
+        "pugs-zap-fccc2e40cf914925a1ba56f54103b94c",
         "/zap/zap.sh",
         "-cmd",
         "-dir",
@@ -169,11 +180,13 @@
       ],
       "exit_code": 0,
       "status": "passed",
-      "duration_seconds": 81.944,
+      "duration_seconds": 79.4,
       "findings": 0,
       "report": "zap-S1-sanitized.json",
       "sanitized": true,
       "meaningful_auth_coverage": true,
+      "required_baselines_passed": true,
+      "active_authenticated_coverage": true,
       "rate_limited_coverage": false
     },
     {
@@ -181,7 +194,7 @@
       "command": [
         "docker",
         "exec",
-        "pugs-zap-34b7df9fb7094be58b8cf1f0e3c5e2c3",
+        "pugs-zap-fccc2e40cf914925a1ba56f54103b94c",
         "/zap/zap.sh",
         "-cmd",
         "-dir",
@@ -193,19 +206,21 @@
       ],
       "exit_code": 0,
       "status": "passed",
-      "duration_seconds": 82.072,
+      "duration_seconds": 78.325,
       "findings": 0,
       "report": "zap-S2-sanitized.json",
       "sanitized": true,
       "meaningful_auth_coverage": true,
+      "required_baselines_passed": true,
+      "active_authenticated_coverage": true,
       "rate_limited_coverage": false
     }
   ],
   "stand": {
     "app": {
-      "image_id": "sha256:8e5bc56ffb4587fd2bd371495e2a62ed9dfe165aaabfd636c5a0bd619f94978e",
+      "image_id": "sha256:091f672011f80c5b58aa25792077a06e4b185b37df152631ab1e7192111402d4",
       "repo_digests": [
-        "pugs-support-app@sha256:8e5bc56ffb4587fd2bd371495e2a62ed9dfe165aaabfd636c5a0bd619f94978e"
+        "pugs-support-root@sha256:091f672011f80c5b58aa25792077a06e4b185b37df152631ab1e7192111402d4"
       ],
       "platform": "linux/arm64",
       "user": "65532:65532",
@@ -213,7 +228,7 @@
         "8080/tcp": [
           {
             "HostIp": "127.0.0.1",
-            "HostPort": "8080"
+            "HostPort": "18080"
           }
         ]
       },
@@ -229,6 +244,11 @@
       "ports": {},
       "read_only": false
     }
+  },
+  "compose": {
+    "project": "pugs-root-check",
+    "app_port": "18080",
+    "test_port": "15433"
   },
   "tools_lock_sha256": "f7004d677126d0641301469c855bc88279a4ef10a4fc92fd6376d1b7500714ae",
   "zap_addon_archives": [
@@ -293,7 +313,7 @@
     "host_ports": {},
     "synthetic_only": true,
     "disposable_database": true,
-    "image_id": "sha256:8e5bc56ffb4587fd2bd371495e2a62ed9dfe165aaabfd636c5a0bd619f94978e",
+    "image_id": "sha256:091f672011f80c5b58aa25792077a06e4b185b37df152631ab1e7192111402d4",
     "zap_image": "ghcr.io/zaproxy/zaproxy:stable@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
     "auth_actors": [
       "A",
@@ -305,21 +325,24 @@
     "limitations": [
       "Time-bounded active scan is not exhaustive.",
       "Logout/transitions are controlled harness scenarios, excluded from active scanning.",
+      "Explicit requestor seeds replace automatic API imports; active input vectors are JSON bodies only, not headers, URL paths or query parameters.",
+      "Optional cursors are omitted from scanner seeds; pagination is covered by PostgreSQL/HTTP tests.",
+      "The sender refreshes only public_revision before valid JSON message/note writes; stale-version attacks are covered by controlled tests.",
       "No external hosts, spider, HAR or session publication."
     ]
   },
   "artifacts": {
     "dast-controlled-coverage.json": "912f54ab35c995385acae73515ed08c6c33fd157920c84c93a4385a24609a522",
-    "zap-A-coverage.json": "8da3c1c22fd43e711e0ff35f1c7ac04c397f0fd334f62e34a4aa105dd8c7ac2e",
-    "zap-A-sanitized.json": "df222f17e238244dbbd36b3afeeb3023a5a36ae5e10b787cae640a9c6c119425",
-    "zap-B-coverage.json": "14969b5121cea979a554fc5482999bafd2a0e7134354f7aec0e2a34fcd1439df",
-    "zap-B-sanitized.json": "5a2820be89bdbb5d046f48b9e3cc2ecdbf767b167cb1776a809944e0ab100d65",
-    "zap-S1-coverage.json": "baf4803e33d8008be99a864bd7402607d6c7bdffe72dcdc8d6a841a0814e6758",
-    "zap-S1-sanitized.json": "c1159ffc86ffff9b2772ef38469539c37c0f69dbc9113e28bcc2a2554c04112b",
-    "zap-S2-coverage.json": "074b8813e760c86b61ece30444d57adaa58bb6d9efa25197b06ddca8c77e12f4",
-    "zap-S2-sanitized.json": "560251eeda58096204038cf9ea3a449cf02193d870cc3f0c649f20b9622e3aa6",
-    "zap-public-coverage.json": "2fac2abcd70133289910caa451dbdec41bacb4bc269f4bbff34b6c2fe3bbae5e",
-    "zap-public-sanitized.json": "e901aa87e10d69aa86de0768d0aaeaac8fcd2f8998af2be77e66559497682bd6"
+    "zap-A-coverage.json": "1096fb31c44d246c742e4a385b1e213013172c5c85eba3e20168b2d35739f258",
+    "zap-A-sanitized.json": "4922d9673e098badd4cea06ff2c6c969de7e78bde52cf6364e259615b65cce0f",
+    "zap-B-coverage.json": "00bc42678292d29fee89ce3f9502e61fc1f89eb2a01a1b40a32d741ee40e9c30",
+    "zap-B-sanitized.json": "5aa5be008d8db568ea40be8527ce7041227bd66a50a2bfddea5bd693b9d39e1c",
+    "zap-S1-coverage.json": "f5dbaab606c00381e5aa38176253424bc4c9453a15a59b00d538033a0a75e492",
+    "zap-S1-sanitized.json": "7a8ef9043630da04ef5c75e5212486fad65adf761ffadc8a3aa458086bec330b",
+    "zap-S2-coverage.json": "1dff5e1501a15398f073c815d2a23770669c86d73b11e12cb859c9425a0b0d48",
+    "zap-S2-sanitized.json": "8419b3bc56807f2bce9963543fa6d767827ab5b2334548e84017019fbecd1c3e",
+    "zap-public-coverage.json": "2de0837d101d4566a6b25ba25eb2c2ad78c2379c55ea64fd20a0ce50efb4b880",
+    "zap-public-sanitized.json": "09e42100c81e45b0641f0f31b0d459b6604d08fccf681a0a9bf4fc76eff07cd5"
   },
-  "finished_at": "2026-12-12T11:48:11.488577+00:00"
+  "finished_at": "2026-12-12T14:25:10.034371+00:00"
 }

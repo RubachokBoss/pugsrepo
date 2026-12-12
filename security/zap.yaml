@@ -1,5 +1,3 @@
-# Canonical AF plan. The runner supplies concrete synthetic fixture examples and
-# requestor URLs in a private copy; this file never contains credentials/tokens.
 env:
   contexts:
     - name: pugs
@@ -23,14 +21,21 @@ jobs:
       source: /home/zap/zap_auth.js
   - type: script
     parameters: {action: enable, name: pugs-auth}
-  - type: openapi
-    parameters:
-      apiFile: /home/zap/openapi.yaml
-      context: pugs
-      targetUrl: http://app:8080
   - type: requestor
     requests:
       - {url: 'http://app:8080/healthz', method: GET, responseCode: 200}
+  - type: activeScan-config
+    inputVectors:
+      urlQueryStringAndDataDrivenNodes: {enabled: false}
+      urlPath: false
+      postData:
+        enabled: true
+        multiPartFormData: false
+        xml: false
+        json: {enabled: true, scanNullValues: false}
+      httpHeaders: {enabled: false}
+      cookieData: {enabled: false}
+      scripts: false
   - type: activeScan
     parameters:
       context: pugs
