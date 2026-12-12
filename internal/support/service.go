@@ -2,7 +2,9 @@ package support
 
 import (
 	"context"
+	"strings"
 	"time"
+	"unicode/utf8"
 )
 
 type Clock interface{ Now() time.Time }
@@ -39,6 +41,8 @@ type ReadStore interface {
 }
 
 type Repository interface {
+	Create(context.Context, Ticket, PublicMessage) error
+	WithLockedTicket(context.Context, string, string, func(*LockedTicket, WriteStore) error) error
 	ReadSnapshot(context.Context, string, func(Ticket, ReadStore) error) error
 	ListTickets(context.Context, Actor, PageInput) (Page[Ticket], error)
 }
@@ -49,6 +53,47 @@ type Service struct {
 }
 
 func NewService(store Repository, clock Clock) *Service { return &Service{store: store, clock: clock} }
+
+func Text(value string, maximum int) (string, error) {
+	if !utf8.ValidString(value) {
+		return "", ErrInvalidInput
+	}
+	value = strings.TrimSpace(value)
+	if length := utf8.RuneCountInString(value); length < 1 || length > maximum {
+		return "", ErrInvalidInput
+	}
+	return value, nil
+}
+
+func (s *Service) CreateTicket(ctx context.Context, actor Actor, title, body string) (Ticket, error) {
+	title, err := Text(title, 200)
+	if err != nil {
+		return Ticket{}, err
+	}
+	body, err = Text(body, 4000)
+	if err != nil {
+		return Ticket{}, err
+	}
+	if err := AuthorizeCreate(actor); err != nil {
+		return Ticket{}, err
+	}
+	id, err := NewID()
+	if err != nil {
+		return Ticket{}, err
+	}
+	messageID, err := NewID()
+	if err != nil {
+		return Ticket{}, err
+	}
+	now := s.clock.Now().UTC().Truncate(time.Microsecond)
+	ticket := Ticket{ID: id, AuthorID: actor.ID, State: "new", Title: title,
+		CreatedAt: now, PublicUpdatedAt: now, PublicRevision: 1, PublicMessageCount: 1}
+	message := PublicMessage{ID: messageID, TicketID: id, AuthorID: actor.ID, Body: body, CreatedAt: now}
+	if err := s.store.Create(ctx, ticket, message); err != nil {
+		return Ticket{}, err
+	}
+	return ticket, nil
+}
 
 func (s *Service) List(ctx context.Context, actor Actor, page PageInput) (Page[Ticket], error) {
 	if err := ValidatePage(page, "tickets", ""); err != nil {

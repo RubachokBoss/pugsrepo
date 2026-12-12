@@ -1,0 +1,862 @@
+{
+  "schema_version": 1,
+  "run_id": "20261211T213115Z-b24c8554f5ab",
+  "class": "dast",
+  "time": "2026-12-11T21:31:15.893522+00:00",
+  "source": {
+    "assessed_commit": "afe1ffe26b190a994b998d67cc5115529a8ef2b5",
+    "scope": "general",
+    "kind": "local snapshot",
+    "dirty": true,
+    "git_status": [
+      "?? general/.dockerignore",
+      "?? general/.env.example",
+      "?? general/.gitignore",
+      "?? general/AI_USAGE.md",
+      "?? general/CONTRIBUTIONS.md",
+      "?? general/Dockerfile",
+      "?? general/PROJECT.md",
+      "?? general/api/openapi.yaml",
+      "?? general/cmd/server/main.go",
+      "?? general/cmd/server/main_test.go",
+      "?? general/cmd/supportctl/main.go",
+      "?? general/compose.yaml",
+      "?? general/docs/design-decisions.md",
+      "?? general/docs/security-requirements.md",
+      "?? general/docs/threat-model.md",
+      "?? general/evidence/README.md",
+      "?? general/evidence/baseline-README.md",
+      "?? general/evidence/baseline-ek1.json",
+      "?? general/evidence/bootstrap-health.txt",
+      "?? general/evidence/bootstrap-http-binding.json",
+      "?? general/evidence/bootstrap-http-demo.json",
+      "?? general/evidence/bootstrap-integration.jsonl",
+      "?? general/evidence/bootstrap-no-database.txt",
+      "?? general/evidence/bootstrap-provisioning.json",
+      "?? general/evidence/bootstrap-restart.json",
+      "?? general/evidence/bootstrap-server.log",
+      "?? general/evidence/bootstrap-verification.json",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/build.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/build.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/compose-config.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/compose-config.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/database-up.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/database-up.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/docker.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/docker.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/format.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/format.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/integration.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/integration.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/runner-build.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/runner-build.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/script-tests.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/script-tests.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/test-db-cleanup.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/test-db-cleanup.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/test-db-create.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/test-db-create.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/unit.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/unit.stdout",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/verification.json",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/vet.stderr",
+      "?? general/evidence/runs/20261211T210657Z-e8722a025fdf/vet.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/compose-config.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/compose-config.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/database-up.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/database-up.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/docker.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/docker.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/integration.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/integration.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/runner-build.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/runner-build.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/test-db-cleanup.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/test-db-cleanup.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/test-db-create.stderr",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/test-db-create.stdout",
+      "?? general/evidence/runs/20261211T210807Z-f97dcd96f0f1/verification.json",
+      "?? general/evidence/runs/20261211T211710Z-300e2a823a5e/manifest.json",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gitleaks-history.json",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gitleaks-history.stderr",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gitleaks-history.stdout",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gitleaks-tree.json",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gitleaks-tree.stderr",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gitleaks-tree.stdout",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gosec.json",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gosec.stderr",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/gosec.stdout",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/govulncheck-binary.json",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/govulncheck-binary.stderr",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/govulncheck-binary.stdout",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/govulncheck-source.json",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/govulncheck-source.stderr",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/govulncheck-source.stdout",
+      "?? general/evidence/runs/20261211T211920Z-1d098bf98610/manifest.json",
+      "?? general/evidence/runs/20261211T212117Z-4f2625600579/manifest.json",
+      "?? general/evidence/runs/20261211T212117Z-4f2625600579/trivy-image.json",
+      "?? general/evidence/runs/20261211T212117Z-4f2625600579/trivy-image.stderr",
+      "?? general/evidence/runs/20261211T212117Z-4f2625600579/trivy-image.stdout",
+      "?? general/evidence/runs/20261211T212117Z-4f2625600579/trivy-sbom.json",
+      "?? general/evidence/runs/20261211T212117Z-4f2625600579/trivy-sbom.stderr",
+      "?? general/evidence/runs/20261211T212117Z-4f2625600579/trivy-sbom.stdout",
+      "?? general/evidence/runtime-stand.json",
+      "?? general/evidence/setup-tools.json",
+      "?? general/go.mod",
+      "?? general/go.sum",
+      "?? general/internal/auth/password.go",
+      "?? general/internal/auth/password_test.go",
+      "?? general/internal/auth/session.go",
+      "?? general/internal/config/config.go",
+      "?? general/internal/config/config_test.go",
+      "?? general/internal/httpapi/api.go",
+      "?? general/internal/httpapi/api_integration_test.go",
+      "?? general/internal/httpapi/api_test.go",
+      "?? general/internal/httpapi/errors.go",
+      "?? general/internal/httpapi/handler.go",
+      "?? general/internal/httpapi/handler_test.go",
+      "?? general/internal/httpapi/json.go",
+      "?? general/internal/httpapi/json_test.go",
+      "?? general/internal/ratelimit/limiter.go",
+      "?? general/internal/ratelimit/limiter_test.go",
+      "?? general/internal/store/postgres/concurrent_notes_integration_test.go",
+      "?? general/internal/store/postgres/create_integration_test.go",
+      "?? general/internal/store/postgres/hooks.go",
+      "?? general/internal/store/postgres/hooks_integration.go",
+      "?? general/internal/store/postgres/hooks_integration_test.go",
+      "?? general/internal/store/postgres/lifecycle_integration_test.go",
+      "?? general/internal/store/postgres/migrate.go",
+      "?? general/internal/store/postgres/migrate_integration_test.go",
+      "?? general/internal/store/postgres/migrations/001_initial.sql",
+      "?? general/internal/store/postgres/notes_integration_test.go",
+      "?? general/internal/store/postgres/password_integration_test.go",
+      "?? general/internal/store/postgres/races_integration_test.go",
+      "?? general/internal/store/postgres/readiness.go",
+      "?? general/internal/store/postgres/reads.go",
+      "?? general/internal/store/postgres/reads_integration_test.go",
+      "?? general/internal/store/postgres/rollback_integration_test.go",
+      "?? general/internal/store/postgres/sessions.go",
+      "?? general/internal/store/postgres/sessions_integration_test.go",
+      "?? general/internal/store/postgres/store.go",
+      "?? general/internal/store/postgres/tickets.go",
+      "?? general/internal/store/postgres/transitions_integration_test.go",
+      "?? general/internal/store/postgres/users.go",
+      "?? general/internal/store/postgres/writes_integration_test.go",
+      "?? general/internal/support/cursor.go",
+      "?? general/internal/support/cursor_test.go",
+      "?? general/internal/support/errors.go",
+      "?? general/internal/support/model.go",
+      "?? general/internal/support/policy.go",
+      "?? general/internal/support/policy_test.go",
+      "?? general/internal/support/service.go",
+      "?? general/internal/support/writes.go",
+      "?? general/internal/testutil/postgres.go",
+      "?? general/internal/testutil/postgres_integration_test.go",
+      "?? general/requirements-dev.txt",
+      "?? general/scripts/capture_evidence.py",
+      "?? general/scripts/check_baseline.py",
+      "?? general/scripts/check_docs.py",
+      "?? general/scripts/dast.py",
+      "?? general/scripts/dast_probe.py",
+      "?? general/scripts/demo.py",
+      "?? general/scripts/prepare_stand.py",
+      "?? general/scripts/resolve_tools.py",
+      "?? general/scripts/security_scan.py",
+      "?? general/scripts/smoke.py",
+      "?? general/scripts/test_capture_evidence.py",
+      "?? general/scripts/test_check_baseline.py",
+      "?? general/scripts/test_demo.py",
+      "?? general/scripts/test_openapi.py",
+      "?? general/scripts/test_prepare_stand.py",
+      "?? general/scripts/test_resolve_tools.py",
+      "?? general/scripts/test_security_scan.py",
+      "?? general/scripts/test_verify.py",
+      "?? general/scripts/verify.py",
+      "?? general/security/tools.lock.json",
+      "?? general/security/zap.yaml",
+      "?? general/security/zap_auth.js"
+    ],
+    "content_manifest": {
+      "files": {
+        ".dockerignore": {
+          "sha256": "e55762b4ba6066786508915c1a9218e92cec46883220bbe918cb18a9d5b72e10",
+          "bytes": 131
+        },
+        ".env.example": {
+          "sha256": "32a34a4766b55c818d28f97ef35ccd2a8239d16bd81ea394477b1b818657a418",
+          "bytes": 634
+        },
+        ".gitignore": {
+          "sha256": "047e1dd6003afa065ae79e09c8477ce383b533ecec307f29c8a7f6bf58bcfaf0",
+          "bytes": 162
+        },
+        "Dockerfile": {
+          "sha256": "b49922a31b275b4e4ca5d6a1b706dc525a7f96cc27355382cc58c26619634b6f",
+          "bytes": 729
+        },
+        "Dockerfile.test": {
+          "sha256": "4ee384d4b6f3785249b68c662d77d8847f5bd74f417aa38dffd5bffdb3704a7e",
+          "bytes": 390
+        },
+        "PROJECT.md": {
+          "sha256": "e095c51ce6c195960126280a2ea060c1f6dff3062a3b89df5648fceafedf2e6b",
+          "bytes": 24749
+        },
+        "api/openapi.yaml": {
+          "sha256": "b959ddb49ce8a50092e4a2b9ff892682edea39328b5679bb09d962d593049ee6",
+          "bytes": 22126
+        },
+        "cmd/server/main.go": {
+          "sha256": "b98a4afb2a91410ba65177c59159b1532fe883f0f998d3be2e20ce7bb275bca3",
+          "bytes": 2487
+        },
+        "cmd/server/main_test.go": {
+          "sha256": "760c5b35ac5dce3567dcfc6ec4c15cebb08f93283091bd243438af5de6068941",
+          "bytes": 208
+        },
+        "cmd/supportctl/main.go": {
+          "sha256": "56b12f5c0d14f36a0d0ecf664c896cc32816b0865b270d4c376b5bb64d9e470b",
+          "bytes": 4049
+        },
+        "compose.yaml": {
+          "sha256": "5ac62f519f0296858511aee549de45869c47de758085e374aa9e438a0d60a36b",
+          "bytes": 2292
+        },
+        "docs/design-decisions.md": {
+          "sha256": "cba77d2161f81bcb3ac30c7fdf11351a5f0d88ed15bb3c221618433ac5e5b2cd",
+          "bytes": 37285
+        },
+        "docs/security-requirements.md": {
+          "sha256": "db19876f893ca20911b89d7c059ce6390087449fcd53688c70e7f5c3f1ffe4c1",
+          "bytes": 17744
+        },
+        "docs/threat-model.md": {
+          "sha256": "4e277be8b937ef30cda1ed29e64a7df77580d650b834d9b0af715d58896e16a7",
+          "bytes": 27125
+        },
+        "evidence/README.md": {
+          "sha256": "34ce8f2b0e68541fbe26d40cfaa323d791ea732b7e93e227c082ce108a8687c8",
+          "bytes": 4521
+        },
+        "go.mod": {
+          "sha256": "9ca9e15cb7529b3504914d92d2db8790def46e99aa9329989f7637b94f430152",
+          "bytes": 408
+        },
+        "go.sum": {
+          "sha256": "a1b9ed3276f8c27407ce76e9acdffab5c00d0d4567a837bad825ce81da9f3a9e",
+          "bytes": 3442
+        },
+        "internal/auth/password.go": {
+          "sha256": "da821f5cbcd5a8ed7d18e881b927b1d70a19bf8fa6ab2d26e0125d6f95b71ba3",
+          "bytes": 3429
+        },
+        "internal/auth/password_test.go": {
+          "sha256": "a57d19dbba0469b7d33fd21c60dd5101500da343735534f3bc1901663a95b65d",
+          "bytes": 2953
+        },
+        "internal/auth/session.go": {
+          "sha256": "a1a4c44319f4a87b5f11dfaeca1eaa6703cc0951f2d5997d3404165dc068fd9d",
+          "bytes": 3428
+        },
+        "internal/config/config.go": {
+          "sha256": "c999dd57270fb94655d01d25e2febba79daf2e89076829a328d4f9fb4dc37bb6",
+          "bytes": 2436
+        },
+        "internal/config/config_test.go": {
+          "sha256": "c055a0287c28ffd5f187f198bc1885199b7944b766dec6b604597b636da207df",
+          "bytes": 2155
+        },
+        "internal/httpapi/api.go": {
+          "sha256": "fbda1510fc744f0b73b17f98feae190de9187af5488087667506a5297c3630b0",
+          "bytes": 8957
+        },
+        "internal/httpapi/api_integration_test.go": {
+          "sha256": "078d336340ba3a4120d4222f75fbadfde590465de70683242b41598c54f9224d",
+          "bytes": 5294
+        },
+        "internal/httpapi/api_test.go": {
+          "sha256": "ae67b56cb83c5d1919f300adf00854e9b17bddf99daf959dba4828e0dae168e1",
+          "bytes": 1408
+        },
+        "internal/httpapi/errors.go": {
+          "sha256": "57168c3c7b711ef315e00dfb3f6841dd9f0572a3f0d4f3e444eaa1f91b60e802",
+          "bytes": 2722
+        },
+        "internal/httpapi/handler.go": {
+          "sha256": "47c8e4c547a67ab0845b2fdfa97a4294f7b6d980c34f7eceacd21b6d2540372a",
+          "bytes": 516
+        },
+        "internal/httpapi/handler_test.go": {
+          "sha256": "e91bcfa5c149a0c89acf27720a71ced0a8aa63985b4a1db4210377d14d4d94ab",
+          "bytes": 3843
+        },
+        "internal/httpapi/json.go": {
+          "sha256": "c7f02dac7dcbab50e2367a12be0cce0121d9635781990c2111cb2aa95f7f3c91",
+          "bytes": 4436
+        },
+        "internal/httpapi/json_test.go": {
+          "sha256": "c80a4da67fa7cb1459f19795b53859d5e577aa269ec02d0b96bdc937562ac963",
+          "bytes": 3787
+        },
+        "internal/ratelimit/limiter.go": {
+          "sha256": "f808133b65c3644d3516599615add1b957b543a477728f9e0045573929e1d81c",
+          "bytes": 1661
+        },
+        "internal/ratelimit/limiter_test.go": {
+          "sha256": "f361deb52f1f686d23ebecf4bbf4b7e97a2dcdc76ae7badeb5d50d37192a3640",
+          "bytes": 1677
+        },
+        "internal/store/postgres/concurrent_notes_integration_test.go": {
+          "sha256": "075db9291c3d7c4ced90474eefa0b2a3e98d11fe189811def01c173c0de0ec60",
+          "bytes": 6658
+        },
+        "internal/store/postgres/create_integration_test.go": {
+          "sha256": "ea229cf1cc3a38471f1fe7a88c6103818dded0fe6a1b9968c8dd46a077720989",
+          "bytes": 2476
+        },
+        "internal/store/postgres/hooks.go": {
+          "sha256": "ece5f3c32bef47f7cb70fe60c57bb797915fb923e4ce0efd6ca66070cd42ad96",
+          "bytes": 298
+        },
+        "internal/store/postgres/hooks_integration.go": {
+          "sha256": "bdcb0948e3a390a025c10ad4344a97831c2debec18f56b502949b978279ce417",
+          "bytes": 388
+        },
+        "internal/store/postgres/hooks_integration_test.go": {
+          "sha256": "de9033adb543961cb84b2e9d4369388974050e21ca9de84bc8eb938217b61106",
+          "bytes": 836
+        },
+        "internal/store/postgres/lifecycle_integration_test.go": {
+          "sha256": "f2319e50456704c896acdb6121f79e6116800ce207b57b2c0bce82e1cc3d459d",
+          "bytes": 5221
+        },
+        "internal/store/postgres/migrate.go": {
+          "sha256": "1fefad1f4957f15a3f225fe838cebdfb21bd061087cc9084f5677694c56ee280",
+          "bytes": 3103
+        },
+        "internal/store/postgres/migrate_integration_test.go": {
+          "sha256": "b898c172b0e3b1f2ae1f0821203f543dfd76dc8af8dea019bcdc0521a2043b4b",
+          "bytes": 3700
+        },
+        "internal/store/postgres/migrations/001_initial.sql": {
+          "sha256": "4791c67873d5634d875d92ffb0b442e5226dc19731b810fd515dc7e793f49794",
+          "bytes": 2156
+        },
+        "internal/store/postgres/notes_integration_test.go": {
+          "sha256": "8137c196acfe3b5da73759020453f6a4f051d49220337e2ef87ffc5c503a8091",
+          "bytes": 3892
+        },
+        "internal/store/postgres/password_integration_test.go": {
+          "sha256": "61bae7cf0ac58fc352aafd538264cbaa73aa675e5f33a5299b36452126bb0ac7",
+          "bytes": 1046
+        },
+        "internal/store/postgres/races_integration_test.go": {
+          "sha256": "6e1fe6b40b6d0054071721583758bf2b907201518a3a7d6a2584925ca55a1133",
+          "bytes": 6844
+        },
+        "internal/store/postgres/readiness.go": {
+          "sha256": "3a64a35b36e104abde721cda3f15c3f7f2df0fd66123d9617b02bb8b4307673d",
+          "bytes": 1279
+        },
+        "internal/store/postgres/reads.go": {
+          "sha256": "a13cf51eb678a6b85d5730fdf07a41735d74fb5ee66d32ed12410e60bccae34c",
+          "bytes": 3867
+        },
+        "internal/store/postgres/reads_integration_test.go": {
+          "sha256": "8537b79f8223044e6a56241bc87c5b5b4ce6ce39e98a88600196753e10fea901",
+          "bytes": 2673
+        },
+        "internal/store/postgres/rollback_integration_test.go": {
+          "sha256": "c5ab4d52ce33a95d6823dabd7741800a9c536fc4bb0b3ade395c23e680225b64",
+          "bytes": 2803
+        },
+        "internal/store/postgres/sessions.go": {
+          "sha256": "5ef657aef5022c8db9cdf9fcb34c6a4417cc393382de1ddf90c85d9b89270c28",
+          "bytes": 1514
+        },
+        "internal/store/postgres/sessions_integration_test.go": {
+          "sha256": "2df864dd40091ee922c4fa17324ed3b67733a9090d9595dfc36b9d63c1b31fd3",
+          "bytes": 2788
+        },
+        "internal/store/postgres/store.go": {
+          "sha256": "f4dfd6cd10bfe8888c1bd4f905f799e5cb9a9878555b7258076192c080cacb0a",
+          "bytes": 187
+        },
+        "internal/store/postgres/tickets.go": {
+          "sha256": "7f10c514d07642578f5b1364f8a2ab765cac292533158cd5714aecccf1418394",
+          "bytes": 4947
+        },
+        "internal/store/postgres/transitions_integration_test.go": {
+          "sha256": "3602b1fb083d6365c8cff6d26748328511063cd52c4a8177650c350090407dda",
+          "bytes": 4397
+        },
+        "internal/store/postgres/users.go": {
+          "sha256": "19650d14f43d2302e7d4019954d04a02ee72263054fd90fa70ba5110e46f118e",
+          "bytes": 763
+        },
+        "internal/store/postgres/writes_integration_test.go": {
+          "sha256": "f3fedfedacfa143f661f3ff0456c6261357fc63d401f2546e6be39d8295f7012",
+          "bytes": 2814
+        },
+        "internal/support/cursor.go": {
+          "sha256": "e186720108cda4a262797604ee15c0132cfbb50259e70414ea590cb706b23524",
+          "bytes": 2541
+        },
+        "internal/support/cursor_test.go": {
+          "sha256": "22b266dd3af78c11cf1be082e4f7ecc99b084d503d27e7eabd694e00aefd0071",
+          "bytes": 1319
+        },
+        "internal/support/errors.go": {
+          "sha256": "b2840eb0637a41d9786d77be72ccc79e00be5b62b2c783c6f063417c49e96651",
+          "bytes": 217
+        },
+        "internal/support/model.go": {
+          "sha256": "3730324d3dd8b68eb9d97e937a7c390e8f5c382926271af9ea5d83e85874037f",
+          "bytes": 1376
+        },
+        "internal/support/policy.go": {
+          "sha256": "4c1230bc97e2d8a18ada2d0569d9cd145f01edaa84f5daf03fccf4013e229152",
+          "bytes": 2012
+        },
+        "internal/support/policy_test.go": {
+          "sha256": "fbd63bdbeb0a27479c53ec9b7ac64d940d7e27bda54196197dbdd2d322877064",
+          "bytes": 4190
+        },
+        "internal/support/service.go": {
+          "sha256": "e7e081a092ef9ee56299426db355aa4f6dfdd6e30bb82fa99e3db713445d978e",
+          "bytes": 3560
+        },
+        "internal/support/writes.go": {
+          "sha256": "51b4f2ddb5e00d2b1a0c12906d0d0c91a19cb2f193e119495f6eade252880619",
+          "bytes": 4479
+        },
+        "internal/testutil/postgres.go": {
+          "sha256": "ba39f1e10b0325fd96d926fba0fa9725aa62b38a9df5c5bfe70aeaf9d4a8125c",
+          "bytes": 2061
+        },
+        "internal/testutil/postgres_integration_test.go": {
+          "sha256": "3f9f5d9ec239a7f7b354dc7d909ef73a9b9c11af384de0e0572c92af5e112f68",
+          "bytes": 971
+        },
+        "requirements-dev.txt": {
+          "sha256": "96f80c201dec96ce849efb8255878c300b5e758db29a08fbffb9ec57a14ca517",
+          "bytes": 123
+        },
+        "scripts/capture_evidence.py": {
+          "sha256": "17e8d9eae80e142b09268adb57dfb3465f4f67bf96559df4bb42e85c38f31cdd",
+          "bytes": 8395
+        },
+        "scripts/check_baseline.py": {
+          "sha256": "5804fb2792eb9755a44f5585e99ea0414c52382ca192cbaae792124852cea0ab",
+          "bytes": 5388
+        },
+        "scripts/check_docs.py": {
+          "sha256": "2bbfa1a42e0a9f0dd54bae453cebf92253df72b1de398d19d61a0e127e6129c1",
+          "bytes": 11503
+        },
+        "scripts/dast.py": {
+          "sha256": "910f81ea9ad3299b1417a9847142d46da357f16ea910c426e743a1d583945891",
+          "bytes": 13397
+        },
+        "scripts/dast_probe.py": {
+          "sha256": "0c08ae4d69861755b0d3495a9b1e8f8bd4f0088eb6dab3d380355402d7805a82",
+          "bytes": 1648
+        },
+        "scripts/demo.py": {
+          "sha256": "12d05398237d488f57cda5353c09d95f270960f94f8290be47730ce022e7792b",
+          "bytes": 7152
+        },
+        "scripts/prepare_stand.py": {
+          "sha256": "19243268dfec2d4474fde6d2e6eb3fbe3e584eccefd000d21adab8f97266fc35",
+          "bytes": 6662
+        },
+        "scripts/resolve_tools.py": {
+          "sha256": "b531158cabe1ef3a41bfa92b8dddee34c06ef0bcac9b31816aff59de0fbc08d8",
+          "bytes": 8403
+        },
+        "scripts/security_scan.py": {
+          "sha256": "877944285c25073cda8179afffb272c0663f71bc679ceca3ceae5a50a4223abe",
+          "bytes": 12511
+        },
+        "scripts/smoke.py": {
+          "sha256": "143c14c7d037b3f38c2e5553b396bd9d7ff9a29d4674d415a63436eeae3809a8",
+          "bytes": 2841
+        },
+        "scripts/test_capture_evidence.py": {
+          "sha256": "c882b563d5f95768d5c90838b0ce07d3af6a95e31a8f42ecffe59ff0d39247a1",
+          "bytes": 1309
+        },
+        "scripts/test_check_baseline.py": {
+          "sha256": "2c01f17c6e7e43f9f63c476b0a297aa2be3a7738855269ae458c9e232fb8c736",
+          "bytes": 2732
+        },
+        "scripts/test_demo.py": {
+          "sha256": "bd6f0e0ca143a73b27be917c3bbc2950d2e4ecede2cd76e6aa4e53386ebefcde",
+          "bytes": 678
+        },
+        "scripts/test_openapi.py": {
+          "sha256": "38c0ec98449fb7343d1fca55d536aca3c1b101b58bd9450f04e363da1da70ae3",
+          "bytes": 3519
+        },
+        "scripts/test_prepare_stand.py": {
+          "sha256": "0a0affcfe35907df9bba1ee3808eb28f716dff0480a286bddf9ee4d73a5a4315",
+          "bytes": 2489
+        },
+        "scripts/test_resolve_tools.py": {
+          "sha256": "98982b37b61f312fc9901e42de731f7d8423eb887e39f01853d6bc589af6b9a3",
+          "bytes": 2348
+        },
+        "scripts/test_security_scan.py": {
+          "sha256": "6667cd56fcb02b38efed26db28c0ed20ff70ca717b54ba08d18334cd4723d658",
+          "bytes": 1732
+        },
+        "scripts/test_verify.py": {
+          "sha256": "f6e80b815afbf214f1157992501099812113837eea84b8923496edc7f0ce310d",
+          "bytes": 1455
+        },
+        "scripts/verify.py": {
+          "sha256": "b9d1394c73aaed8a477ad865a8053359da62506e52cc3e0281b7d91cd838f101",
+          "bytes": 7179
+        },
+        "security/tools.lock.json": {
+          "sha256": "383cc22094b4b75987d375c62ab629634169671d706d192bcb36cf2b0ada1bf6",
+          "bytes": 6232
+        },
+        "security/zap.yaml": {
+          "sha256": "1d6b84c2790c501974cb2ca2738c50093221fe0a99f6bd2b295afcdf1a06b43c",
+          "bytes": 1690
+        },
+        "security/zap_auth.js": {
+          "sha256": "a029e53492d978636893890c97499d5890eadf65c4233c4f4c9ff508276524af",
+          "bytes": 3019
+        }
+      },
+      "sha256": "e9a74af3aa64234e84bfe85bff53c176586e877d8fd874cebebef9680dca1aa3",
+      "exclusions": [
+        ".git",
+        ".local (secrets/tools/caches)",
+        "generated evidence including runs/bootstrap",
+        "editable evidence-index/findings-register/release-decision (separate publication hashes)",
+        "human journals (separate publication hashes)"
+      ]
+    }
+  },
+  "ci": null,
+  "toolchain": {
+    "go_version": "go version go1.27.4 darwin/arm64",
+    "go_env": {
+      "CGO_ENABLED": "1",
+      "GOARCH": "arm64",
+      "GOOS": "darwin",
+      "GOVERSION": "go1.27.4"
+    },
+    "python": "3.13.7 (main, Aug 14 2025, 11:12:11) [Clang 17.0.0 (clang-1700.0.13.3)]"
+  },
+  "config_hashes": {
+    "compose.yaml": "5ac62f519f0296858511aee549de45869c47de758085e374aa9e438a0d60a36b",
+    "security/tools.lock.json": "383cc22094b4b75987d375c62ab629634169671d706d192bcb36cf2b0ada1bf6"
+  },
+  "scope": "synthetic local/CI checks only; not human risk acceptance",
+  "steps": [
+    {
+      "name": "zap-public",
+      "command": [
+        "docker",
+        "exec",
+        "pugs-zap-933db24178014038ad0e1d28f88f20c8",
+        "/zap/zap.sh",
+        "-cmd",
+        "-dir",
+        "/home/zap/run-public",
+        "-config",
+        "autoupdate.checkOnStart=false",
+        "-autorun",
+        "/home/zap/plan.yaml"
+      ],
+      "exit_code": 2,
+      "status": "findings",
+      "duration_seconds": 72.515,
+      "findings": 1,
+      "report": "zap-public-sanitized.json",
+      "sanitized": true,
+      "meaningful_auth_coverage": false,
+      "rate_limited_coverage": false
+    },
+    {
+      "name": "zap-A",
+      "command": [
+        "docker",
+        "exec",
+        "pugs-zap-933db24178014038ad0e1d28f88f20c8",
+        "/zap/zap.sh",
+        "-cmd",
+        "-dir",
+        "/home/zap/run-A",
+        "-config",
+        "autoupdate.checkOnStart=false",
+        "-autorun",
+        "/home/zap/plan.yaml"
+      ],
+      "exit_code": 2,
+      "status": "findings",
+      "duration_seconds": 76.815,
+      "findings": 1,
+      "report": "zap-A-sanitized.json",
+      "sanitized": true,
+      "meaningful_auth_coverage": true,
+      "rate_limited_coverage": false
+    },
+    {
+      "name": "zap-B",
+      "command": [
+        "docker",
+        "exec",
+        "pugs-zap-933db24178014038ad0e1d28f88f20c8",
+        "/zap/zap.sh",
+        "-cmd",
+        "-dir",
+        "/home/zap/run-B",
+        "-config",
+        "autoupdate.checkOnStart=false",
+        "-autorun",
+        "/home/zap/plan.yaml"
+      ],
+      "exit_code": 2,
+      "status": "findings",
+      "duration_seconds": 77.916,
+      "findings": 1,
+      "report": "zap-B-sanitized.json",
+      "sanitized": true,
+      "meaningful_auth_coverage": true,
+      "rate_limited_coverage": false
+    },
+    {
+      "name": "zap-S1",
+      "command": [
+        "docker",
+        "exec",
+        "pugs-zap-933db24178014038ad0e1d28f88f20c8",
+        "/zap/zap.sh",
+        "-cmd",
+        "-dir",
+        "/home/zap/run-S1",
+        "-config",
+        "autoupdate.checkOnStart=false",
+        "-autorun",
+        "/home/zap/plan.yaml"
+      ],
+      "exit_code": 0,
+      "status": "passed",
+      "duration_seconds": 78.281,
+      "findings": 0,
+      "report": "zap-S1-sanitized.json",
+      "sanitized": true,
+      "meaningful_auth_coverage": true,
+      "rate_limited_coverage": false
+    },
+    {
+      "name": "zap-S2",
+      "command": [
+        "docker",
+        "exec",
+        "pugs-zap-933db24178014038ad0e1d28f88f20c8",
+        "/zap/zap.sh",
+        "-cmd",
+        "-dir",
+        "/home/zap/run-S2",
+        "-config",
+        "autoupdate.checkOnStart=false",
+        "-autorun",
+        "/home/zap/plan.yaml"
+      ],
+      "exit_code": 2,
+      "status": "findings",
+      "duration_seconds": 77.809,
+      "findings": 1,
+      "report": "zap-S2-sanitized.json",
+      "sanitized": true,
+      "meaningful_auth_coverage": true,
+      "rate_limited_coverage": false
+    }
+  ],
+  "status": "findings",
+  "stand": {
+    "app": {
+      "image_id": "sha256:070fc51382d58ecf5e3e22ea234885006a8b14e63340478f3555ae98f5e994e0",
+      "repo_digests": [
+        "pugs-support-app@sha256:070fc51382d58ecf5e3e22ea234885006a8b14e63340478f3555ae98f5e994e0"
+      ],
+      "platform": "linux/arm64",
+      "user": "65532:65532",
+      "state": "running",
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8080"
+          }
+        ]
+      },
+      "networks": [
+        "pugs-support_ingress",
+        "pugs-support_stand"
+      ],
+      "read_only_rootfs": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "secret_environment": "excluded; never serialized"
+    },
+    "db": {
+      "image_id": "sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328",
+      "repo_digests": [
+        "postgres@sha256:64c8b0d31e4ab6ea665e8426ea406a94bf52de3c05b3a4a8bf713704eefa9328"
+      ],
+      "platform": "linux/arm64",
+      "user": "",
+      "state": "running",
+      "ports": {},
+      "networks": [
+        "pugs-support_stand"
+      ],
+      "read_only_rootfs": false,
+      "cap_drop": null,
+      "security_opt": null,
+      "secret_environment": "excluded; never serialized"
+    }
+  },
+  "zap_addon_archives": [
+    "Readme.txt",
+    "alertFilters-release-29.zap",
+    "ascanrules-release-84.zap",
+    "authhelper-beta-0.44.0.zap",
+    "automation-beta-0.62.0.zap",
+    "bruteforce-beta-21.zap",
+    "callhome-release-0.23.0.zap",
+    "client-alpha-0.35.0.zap",
+    "commonlib-release-1.44.0.zap",
+    "commonlib-release-1.45.0.zap",
+    "database-alpha-0.9.0.zap",
+    "diff-beta-18.zap",
+    "directorylistv1-release-9.zap",
+    "domxss-release-24.zap",
+    "encoder-release-1.9.0.zap",
+    "exim-beta-0.22.0.zap",
+    "formhandler-beta-6.8.0.zap",
+    "formhandler-beta-6.9.0.zap",
+    "fuzz-beta-13.17.0.zap",
+    "gettingStarted-release-20.zap",
+    "graaljs-alpha-0.14.0.zap",
+    "graphql-alpha-0.35.0.zap",
+    "help-release-23.zap",
+    "hud-beta-0.19.0.zap",
+    "insights-alpha-0.7.0.zap",
+    "invoke-beta-17.zap",
+    "network-beta-0.33.0.zap",
+    "oast-beta-0.26.0.zap",
+    "onlineMenu-release-15.zap",
+    "openapi-beta-58.zap",
+    "params-release-0.1.0.zap",
+    "postman-alpha-0.10.0.zap",
+    "pscan-alpha-0.6.0.zap",
+    "pscanrules-release-79.zap",
+    "quickstart-release-60.zap",
+    "replacer-release-22.zap",
+    "reports-release-0.46.0.zap",
+    "requester-beta-7.10.0.zap",
+    "retest-alpha-0.11.0.zap",
+    "retire-release-0.69.0.zap",
+    "reveal-release-10.zap",
+    "scanpolicies-alpha-0.8.0.zap",
+    "scripts-release-45.20.0.zap",
+    "selenium-release-15.61.0.zap",
+    "selenium-release-15.62.0.zap",
+    "sequence-beta-10.zap",
+    "soap-beta-32.zap",
+    "spider-release-0.20.0.zap",
+    "spiderAjax-release-23.33.0.zap",
+    "tips-beta-16.zap",
+    "webdriverlinux-release-235.zap",
+    "webdriverlinux-release-236.zap",
+    "websocket-release-38.zap",
+    "zest-beta-48.14.0.zap"
+  ],
+  "dast_scope": {
+    "target": "http://app:8080",
+    "network_internal": true,
+    "host_ports": [],
+    "synthetic_only": true,
+    "disposable_database": true,
+    "image_id": "sha256:070fc51382d58ecf5e3e22ea234885006a8b14e63340478f3555ae98f5e994e0",
+    "zap_image": "ghcr.io/zaproxy/zaproxy:stable@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c",
+    "auth_actors": [
+      "A",
+      "B",
+      "S1",
+      "S2"
+    ],
+    "active_budget_minutes_per_pass": 1,
+    "limitations": [
+      "Time-bounded active scan is not exhaustive.",
+      "Logout/transitions are controlled harness scenarios, excluded from active scanning.",
+      "No external hosts, spider, HAR or session publication."
+    ]
+  },
+  "artifacts": {
+    "dast-controlled-coverage.json": {
+      "sha256": "912f54ab35c995385acae73515ed08c6c33fd157920c84c93a4385a24609a522",
+      "bytes": 3682
+    },
+    "zap-A-coverage.json": {
+      "sha256": "eda635d3c9c20e51e2caede74ab9fb5ea97a6f5df581f14be345ea2ea6d5107c",
+      "bytes": 1473
+    },
+    "zap-A-sanitized.json": {
+      "sha256": "4f0ee5712d7cb2f26dbd8e0624de12d1853300991fec7abf8e87f23c51172601",
+      "bytes": 2614
+    },
+    "zap-B-coverage.json": {
+      "sha256": "176284ad6361e7c537efed9806f473fa2fe46a31d758e3cfd87e6e9e2c777e0a",
+      "bytes": 1473
+    },
+    "zap-B-sanitized.json": {
+      "sha256": "f96110141e21f9338afde216497cdf42873d02ffb0c160783986b9d409412eb7",
+      "bytes": 2614
+    },
+    "zap-S1-coverage.json": {
+      "sha256": "52b2633b0469494ec40f6060312ef7ff5489ca1464d4d9c88cb15ccfedce7243",
+      "bytes": 1473
+    },
+    "zap-S1-sanitized.json": {
+      "sha256": "ff692b7256dfe38c12f11c3175bb36044fbb77ef65a5c63bb1443072f038b51b",
+      "bytes": 183
+    },
+    "zap-S2-coverage.json": {
+      "sha256": "564f30a77308d696d75ab17563491d8c78ed9b182876fea1fa3f03a2e85ce4d9",
+      "bytes": 1474
+    },
+    "zap-S2-sanitized.json": {
+      "sha256": "0e130e16734c718c4293824bf499c38e4863261359475beaf25394020fc6bb7c",
+      "bytes": 2624
+    },
+    "zap-public-coverage.json": {
+      "sha256": "f9e9c088b2ad495b34775038fb5deb85fb658d891fad2ecdb95035f63abbba7b",
+      "bytes": 1311
+    },
+    "zap-public-sanitized.json": {
+      "sha256": "237cc610992b92bbda5c1db6803bc49b7b5187e87126f1ebbe23719cb4f2d6db",
+      "bytes": 1738
+    }
+  },
+  "publication_document_hashes": {
+    "evidence-index.md": null,
+    "findings-register.md": null,
+    "release-decision.md": null,
+    "CONTRIBUTIONS.md": "5ff43819a1ef0cae4d42558476a907d3548e2f9a7049d1064f06188e01101a59",
+    "AI_USAGE.md": "b5c7aeb233046611ad043bf2977a9e6433cbb56c3c993523306a829a002962f8"
+  },
+  "finished_at": "2026-12-11T21:37:59.961354+00:00"
+}

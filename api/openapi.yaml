@@ -3,8 +3,6 @@ info:
   title: Pugs Support
   version: 1.0.0
   description: |
-    Cumulative delivery 2/3; only listed paths are implemented.
-    Shared schemas/descriptions also describe the final target, not test results.
     Synthetic isolated educational API, not public production. No cookie auth/CORS.
     Protected requests accept exactly one Authorization Bearer header; client role,
     author and identity never grant rights. No tokens in query/cursors.
@@ -104,6 +102,24 @@ paths:
         '413': {$ref: '#/components/responses/TooLarge'}
         '500': {$ref: '#/components/responses/Internal'}
         '503': {$ref: '#/components/responses/Unavailable'}
+    post:
+      operationId: createTicket
+      description: User only. Atomically create new/null-assignee card with server author, revision/count 1 and first public message. Non-idempotent.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/CreateTicketInput'}
+            example: {title: Synthetic example, body: Synthetic support request}
+      responses:
+        '201': {$ref: '#/components/responses/CreatedTicket'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
   /api/v1/tickets/{id}:
     parameters: &ticketParams
       - {$ref: '#/components/parameters/TicketID'}
@@ -137,6 +153,31 @@ paths:
         '413': {$ref: '#/components/responses/TooLarge'}
         '500': {$ref: '#/components/responses/Internal'}
         '503': {$ref: '#/components/responses/Unavailable'}
+    post:
+      operationId: appendPublic
+      description: Author in new/in_progress or current assignee in_progress. Atomically increments public revision/count/time. Closed gives 409 for authorized role; specialist before claim 403. Non-idempotent; stale revision 409 only after ACL.
+      requestBody: &messageInput
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/AppendInput'}
+            example: {body: Synthetic reply, public_revision: 2}
+      responses: &writeResponses
+        '201':
+          description: Committed public message.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/PublicMessage'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
   /api/v1/tickets/{id}/notes:
     parameters: *ticketParams
     get:
@@ -157,6 +198,74 @@ paths:
         '413': {$ref: '#/components/responses/TooLarge'}
         '500': {$ref: '#/components/responses/Internal'}
         '503': {$ref: '#/components/responses/Unavailable'}
+    post:
+      operationId: appendNote
+      description: Current assignee in_progress only; compare public revision under lock. Note changes NO public field/revision/count/time/order/cursor. Non-idempotent; repeated note may add another note at same public revision. Closed 409; no permission 403; lost access 404.
+      requestBody: *messageInput
+      responses:
+        '201':
+          description: Committed internal note.
+          headers: *noStore
+          content:
+            application/json:
+              schema: {$ref: '#/components/schemas/Note'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}/claim:
+    parameters: *ticketParams
+    post:
+      operationId: claim
+      description: Specialist claims new/unassigned -> in_progress/self. Atomic ACL/version recheck; concurrent loser has lost access and gets 404. Increment public revision/time.
+      requestBody: &revisionInput
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/RevisionInput'}
+            example: {public_revision: 1}
+      responses: &transitionResponses
+        '200': {$ref: '#/components/responses/Ticket'}
+        '400': {$ref: '#/components/responses/InvalidInput'}
+        '401': {$ref: '#/components/responses/Unauthenticated'}
+        '403': {$ref: '#/components/responses/Forbidden'}
+        '404': {$ref: '#/components/responses/NotFound'}
+        '409': {$ref: '#/components/responses/Conflict'}
+        '413': {$ref: '#/components/responses/TooLarge'}
+        '429': {$ref: '#/components/responses/RateLimited'}
+        '500': {$ref: '#/components/responses/Internal'}
+        '503': {$ref: '#/components/responses/Unavailable'}
+  /api/v1/tickets/{id}/transfer:
+    parameters: *ticketParams
+    post:
+      operationId: transfer
+      description: Current assignee, in_progress, another existing specialist only. Self/user/absent target gives 400. Preserve author/history; increment public revision/time. New assignee reads all notes; subsequent requests from old assignee get 404.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: {$ref: '#/components/schemas/TransferInput'}
+            example: {public_revision: 2, assignee_id: '00000000-0000-4000-8000-000000000004'}
+      responses: *transitionResponses
+  /api/v1/tickets/{id}/close:
+    parameters: *ticketParams
+    post:
+      operationId: close
+      description: Author closes new with null assignee; author/current assignee closes in_progress preserving assignee. Repeated close 409; increment public revision/time.
+      requestBody: *revisionInput
+      responses: *transitionResponses
+  /api/v1/tickets/{id}/reopen:
+    parameters: *ticketParams
+    post:
+      operationId: reopen
+      description: Author only; closed/null -> new/null, closed/assigned -> in_progress/same assignee. Specialist 403, not closed 409. Preserve history, increment public revision/time.
+      requestBody: *revisionInput
+      responses: *transitionResponses
 components:
   securitySchemes:
     bearerAuth: {type: http, scheme: bearer, bearerFormat: Opaque 32-byte random base64url token without padding}

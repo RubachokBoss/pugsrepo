@@ -1,0 +1,33 @@
+{
+  "actor": "S2",
+  "requests": {
+    "GET /api/v1/tickets 400": 1,
+    "POST /api/v1/tickets 403": 1,
+    "GET /api/v1/tickets/{id} 400": 1,
+    "GET /api/v1/tickets/{id}/messages 400": 1,
+    "POST /api/v1/tickets/{id}/messages 400": 18,
+    "GET /api/v1/tickets/{id}/notes 400": 1,
+    "POST /api/v1/tickets/{id}/notes 400": 1,
+    "GET /healthz 200": 2,
+    "HEAD /healthz 200": 1,
+    "GET /api/v1/tickets 200": 1,
+    "GET /api/v1/tickets/{id} 200": 1,
+    "GET /api/v1/tickets/{id}/messages 200": 1,
+    "GET /api/v1/tickets/{id}/notes 200": 1,
+    "GET /7723840847408847161 404": 1,
+    "GET /api/7160037243776007643 404": 1,
+    "GET /api/v1/3219527897489602417 404": 1,
+    "GET /api/v1/tickets/5134044108925072582 400": 1,
+    "GET /api/v1/tickets/{id}/995733751358138126 404": 1,
+    "POST /api/v1/tickets/c:/Windows/system.ini/messages 404": 1,
+    "POST /api/v1/tickets/../../../../../../../../../../../../../../../../Windows/system.ini/messages 404": 1,
+    "POST /api/v1/tickets//etc/passwd/messages 404": 1,
+    "POST /api/v1/tickets/../../../../../../../../../../../../../../../../etc/passwd/messages 404": 1,
+    "POST /api/v1/tickets///messages 404": 1,
+    "POST /api/v1/tickets/c://messages 404": 1,
+    "POST /api/v1/tickets/thishouldnotexistandhopefullyitwillnot/messages 400": 1,
+    "POST /api/v1/tickets/messages/messages 400": 1,
+    "POST /api/v1/tickets//messages/messages 404": 1,
+    "POST /api/v1/tickets/\\messages/messages 400": 1
+  }
+}

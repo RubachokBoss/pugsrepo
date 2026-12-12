@@ -70,7 +70,11 @@ func findRoute(path, method string) route {
 	case "/api/v1/sessions/current":
 		return route{operation: "logout", allow: "DELETE"}
 	case "/api/v1/tickets":
-		return route{operation: "list", allow: "GET"}
+		operation := "list"
+		if method == "POST" {
+			operation = "create"
+		}
+		return route{operation: operation, allow: "GET, POST"}
 	}
 	parts := strings.Split(path, "/")
 	if len(parts) < 5 || len(parts) > 6 || parts[1] != "api" || parts[2] != "v1" || parts[3] != "tickets" || parts[4] == "" {
@@ -81,7 +85,9 @@ func findRoute(path, method string) route {
 	}
 	switch parts[5] {
 	case "messages", "notes":
-		return route{operation: parts[5], id: parts[4], allow: "GET"}
+		return route{operation: parts[5], id: parts[4], allow: "GET, POST"}
+	case "claim", "transfer", "close", "reopen":
+		return route{operation: parts[5], id: parts[4], allow: "POST"}
 	}
 	return route{}
 }
@@ -228,6 +234,13 @@ func (a *api) dispatch(r *http.Request, route route, data []byte, actor support.
 		return result, 201, err
 	case "logout":
 		return nil, 204, a.sessions.Logout(ctx, token)
+	case "create":
+		var input createInput
+		if err := decodeObject(data, []string{"title", "body"}, &input); err != nil {
+			return nil, 0, err
+		}
+		result, err := a.tickets.CreateTicket(ctx, actor, input.Title, input.Body)
+		return result, 201, err
 	case "list":
 		page, err := pageQuery(r, "tickets", "")
 		if err != nil {
@@ -239,18 +252,51 @@ func (a *api) dispatch(r *http.Request, route route, data []byte, actor support.
 		result, err := a.tickets.Detail(ctx, actor, route.id)
 		return result, 200, err
 	case "messages", "notes":
-		page, err := pageQuery(r, route.operation, route.id)
-		if err != nil {
+		if r.Method == "GET" {
+			page, err := pageQuery(r, route.operation, route.id)
+			if err != nil {
+				return nil, 0, err
+			}
+			if route.operation == "messages" {
+				result, err := a.tickets.PublicHistory(ctx, actor, route.id, page)
+				return result, 200, err
+			}
+			result, err := a.tickets.NoteHistory(ctx, actor, route.id, page)
+			return result, 200, err
+		}
+		var input appendInput
+		if err := decodeObject(data, []string{"body", "public_revision"}, &input); err != nil {
 			return nil, 0, err
 		}
 		if route.operation == "messages" {
-			result, err := a.tickets.PublicHistory(ctx, actor, route.id, page)
-			return result, 200, err
+			result, err := a.tickets.AppendPublic(ctx, actor, route.id, input.Revision, input.Body)
+			return result, 201, err
 		}
-		result, err := a.tickets.NoteHistory(ctx, actor, route.id, page)
+		result, err := a.tickets.AppendNote(ctx, actor, route.id, input.Revision, input.Body)
+		return result, 201, err
+	case "transfer":
+		var input transferInput
+		if err := decodeObject(data, []string{"public_revision", "assignee_id"}, &input); err != nil {
+			return nil, 0, err
+		}
+		result, err := a.tickets.Transfer(ctx, actor, route.id, input.Revision, input.AssigneeID)
 		return result, 200, err
 	default:
-		return nil, 0, support.ErrNotFound
+		var input revisionInput
+		if err := decodeObject(data, []string{"public_revision"}, &input); err != nil {
+			return nil, 0, err
+		}
+		var result support.Ticket
+		var err error
+		switch route.operation {
+		case "claim":
+			result, err = a.tickets.Claim(ctx, actor, route.id, input.Revision)
+		case "close":
+			result, err = a.tickets.Close(ctx, actor, route.id, input.Revision)
+		case "reopen":
+			result, err = a.tickets.Reopen(ctx, actor, route.id, input.Revision)
+		}
+		return result, 200, err
 	}
 }
 
