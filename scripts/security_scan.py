@@ -36,7 +36,7 @@ def relative_path(value):
     return path
 
 
-def false_positive_proof(finding,raw,read_source):
+def false_positive_proof(finding,raw,read_source,commit_exists=None):
     """Exempt only exact public references or independently verified source hashes."""
     start=finding.get("StartLine");end=finding.get("EndLine")
     fingerprint=finding.get("Fingerprint")
@@ -49,11 +49,27 @@ def false_positive_proof(finding,raw,read_source):
     line=lines[start-1];rule=finding.get("RuleID");details={}
     if rule=="sourcegraph-access-token":
         pattern=r'\s*"url": "https://(?:go\.googlesource\.com/(?:go|net|text|crypto|sys|sync|vuln)/\+/|github\.com/(?:jackc/(?:pgx|pgproto3)|golang/crypto)/commit/)[a-f0-9]{40}",?\s*'
-        if not re.fullmatch(pattern,line):return None
-        reason="Exact public advisory fix-commit URL, no credentials/query/userinfo"
+        if re.fullmatch(pattern,line):
+            reason="Exact public advisory fix-commit URL, no credentials/query/userinfo"
+        else:
+            filename=relative_path(finding.get("File"))
+            match=re.fullmatch(r'\s*"Commit": "([a-f0-9]{40})",?\s*',line)
+            if (filename is None or filename.parts[:2]!=("docs","evidence") or
+                    not re.fullmatch(r'gitleaks-(tree|history)(-initial)?\.json',filename.name) or
+                    match is None or commit_exists is None):return None
+            try:document=json.loads(raw)
+            except (ValueError,UnicodeError):return None
+            commit=match.group(1)
+            if not isinstance(document,list) or not any(
+                    isinstance(item,dict) and item.get("Commit")==commit and
+                    item.get("RuleID") in ("generic-api-key","sourcegraph-access-token") and
+                    relative_path(item.get("File")) is not None and item.get("Secret")=="REDACTED"
+                    for item in document):return None
+            if not commit_exists(commit):return None
+            reason="Redacted Gitleaks Commit metadata names an existing Git commit object"
     elif rule=="generic-api-key":
         filename=relative_path(finding.get("File"))
-        if filename is None or filename.name!="run-info.json" or filename.parts[:2]!=("docs","evidence"):return None
+        if filename is None or filename.name not in ("run-info.json","manifest.json") or filename.parts[:2]!=("docs","evidence"):return None
         match=re.fullmatch(r'\s*"([^"\\]+)": "([a-f0-9]{64})",?\s*',line)
         if not match:return None
         name,checksum=match.groups()
@@ -69,6 +85,24 @@ def false_positive_proof(finding,raw,read_source):
     else:return None
     return {"fingerprint":fingerprint,"source_sha256":hashlib.sha256(raw).hexdigest(),
             "line_sha256":hashlib.sha256(line.encode()).hexdigest(),"reason":reason,**details}
+
+
+def reviewed_proof(finding,raw,decisions):
+    start=finding.get("StartLine")
+    if not isinstance(start,int) or isinstance(start,bool) or start<1 or start!=finding.get("EndLine"):return None
+    try:lines=raw.decode("utf-8").splitlines()
+    except UnicodeError:return None
+    if start>len(lines):return None
+    checksum=hashlib.sha256(raw).hexdigest()
+    line_checksum=hashlib.sha256(lines[start-1].encode()).hexdigest()
+    for decision in decisions:
+        if (decision.get("fingerprint")==finding.get("Fingerprint") and
+                decision.get("rule")==finding.get("RuleID") and decision.get("file")==finding.get("File") and
+                decision.get("file_sha256")==checksum and decision.get("line_sha256")==line_checksum and
+                isinstance(decision.get("reason"),str) and decision["reason"].strip()):
+            return {"fingerprint":decision["fingerprint"],"source_sha256":checksum,
+                    "line_sha256":line_checksum,"reason":decision["reason"],"reviewed":True}
+    return None
 
 
 def tool(name,lock):
@@ -129,6 +163,8 @@ class Scans:
         self.run=Run(stage,include_runtime=mode!="static",resume=mode=="image")
         self.directory=self.run.directory
         self.lock=json.loads(LOCK.read_text())
+        self.reviewed=json.loads((ROOT/"security/secret-scan-decisions.json").read_text())
+        if not isinstance(self.reviewed,list):raise ValueError("Invalid reviewed decisions")
         self.secrets=private_values()
         self.run.manifest["tools_lock_sha256"]=sha256(LOCK)
 
@@ -188,7 +224,17 @@ class Scans:
 
     def public_reference_retest(self,label,args,report,cwd,staging,git_root):
         if self.run.manifest["steps"][-1]["status"]!="findings":return
-        proofs=[];cache={}
+        proofs=[];cache={};commits={}
+
+        def commit_exists(commit):
+            if not re.fullmatch(r"[a-f0-9]{40}",commit):return False
+            if commit not in commits:
+                try:
+                    commits[commit]=subprocess.check_output(
+                        ["git","cat-file","-t",commit],cwd=git_root,timeout=60,
+                        stderr=subprocess.DEVNULL).strip()==b"commit"
+                except (OSError,subprocess.SubprocessError):commits[commit]=False
+            return commits[commit]
         for finding in json.loads(report.read_text()):
             if finding.get("RuleID") not in ("sourcegraph-access-token","generic-api-key"):continue
             tree=label.endswith("tree");commit=finding.get("Commit","")
@@ -209,7 +255,8 @@ class Scans:
 
             raw=read_source(finding.get("File"))
             if raw is None:continue
-            proof=false_positive_proof(finding,raw,read_source)
+            proof=(false_positive_proof(finding,raw,read_source,commit_exists) or
+                   reviewed_proof(finding,raw,getattr(self,"reviewed",[])))
             if proof:proofs.append(proof)
         if not proofs:return
         report.rename(self.directory/(label+"-initial.json"))
@@ -235,6 +282,9 @@ class Scans:
         states=[step["status"] for step in self.run.manifest["steps"] if not step.get("superseded_by")]
         status="error" if not states or "error" in states else ("findings" if "findings" in states else "passed")
         status=self.run.finish(status)
+        for step in self.run.manifest["steps"]:
+            if not step.get("superseded_by"):
+                print(step["name"]+": "+step["status"]+"; findings="+str(step.get("findings",0))+"; report="+str(step.get("report","n/a")))
         print(status.upper()+": "+self.directory.relative_to(ROOT).as_posix())
         return {"passed":0,"findings":2,"error":1}[status]
 

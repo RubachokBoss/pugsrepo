@@ -73,6 +73,46 @@ class FalsePositiveProofTests(unittest.TestCase):
                 self.assertIsNone(security_scan.false_positive_proof(
                     self.finding("generic-api-key",line=3,File=filename),raw,lambda name:b"synthetic source\n"))
 
+    def test_archived_manifest_hash_still_requires_matching_source(self):
+        source=b"historical source\n";raw,_=self.manifest(source)
+        finding=self.finding("generic-api-key",line=3,File="docs/evidence/before/dast-coverage/manifest.json")
+        self.assertIsNotNone(security_scan.false_positive_proof(finding,raw,lambda name:source))
+        self.assertIsNone(security_scan.false_positive_proof(finding,raw,lambda name:b"changed"))
+        finding["File"]="docs/other/manifest.json"
+        self.assertIsNone(security_scan.false_positive_proof(finding,raw,lambda name:source))
+
+    def commit_report(self, **overrides):
+        item={"RuleID":"generic-api-key","File":"docs/evidence/after/verify/run-info.json",
+              "Secret":"REDACTED","Commit":"a"*40,**overrides}
+        raw=json.dumps([item],indent=2).encode()
+        line=next(i for i,text in enumerate(raw.decode().splitlines(),1) if '"Commit":' in text)
+        finding=self.finding(line=line,File="docs/evidence/after/security/gitleaks-history-initial.json")
+        return raw,finding
+
+    def test_report_commit_metadata_requires_an_existing_commit(self):
+        raw,finding=self.commit_report()
+        checked=[]
+        def exists(commit):
+            checked.append(commit);return True
+        proof=security_scan.false_positive_proof(finding,raw,lambda name:None,exists)
+        self.assertIsNotNone(proof)
+        self.assertEqual(checked,["a"*40])
+        self.assertIsNone(security_scan.false_positive_proof(finding,raw,lambda name:None,lambda commit:False))
+        self.assertIsNone(security_scan.false_positive_proof(finding,raw,lambda name:None))
+
+    def test_arbitrary_commit_like_values_and_unredacted_reports_remain_findings(self):
+        for overrides in ({"Secret":"synthetic-unredacted"},{"RuleID":"other-rule"},
+                          {"File":"../outside"},{"Commit":"a"*40+"?token=synthetic"}):
+            raw,finding=self.commit_report(**overrides)
+            self.assertIsNone(security_scan.false_positive_proof(finding,raw,lambda name:None,lambda commit:True))
+        raw,finding=self.commit_report()
+        for filename in ("config.json","docs/evidence/custom.json","docs/evidence/gitleaks-history-decisions.json"):
+            finding["File"]=filename
+            self.assertIsNone(security_scan.false_positive_proof(finding,raw,lambda name:None,lambda commit:True))
+        raw=json.dumps({"Commit":"a"*40},indent=2).encode()
+        finding=self.finding(line=2,File="docs/evidence/after/security/gitleaks-history.json")
+        self.assertIsNone(security_scan.false_positive_proof(finding,raw,lambda name:None,lambda commit:True))
+
     def test_unsafe_source_paths_are_not_read(self):
         for name in (".","../secret","/absolute","internal/../secret","internal\\secret"):
             with self.subTest(name=name):
@@ -95,6 +135,21 @@ class FalsePositiveProofTests(unittest.TestCase):
 
 
 class RetestTests(unittest.TestCase):
+    def test_reviewed_proof_is_bound_to_fingerprint_file_rule_and_bytes(self):
+        raw=b'{"source_sha256":{"security/check.js":"synthetic-digest"}}\n'
+        finding={"Fingerprint":"exact-historical-signal","RuleID":"generic-api-key",
+                 "File":"docs/evidence/before/manifest.json","StartLine":1,"EndLine":1}
+        decision={"fingerprint":finding["Fingerprint"],"rule":finding["RuleID"],"file":finding["File"],
+                  "file_sha256":hashlib.sha256(raw).hexdigest(),
+                  "line_sha256":hashlib.sha256(raw.rstrip(b'\n')).hexdigest(),"reason":"Exact historical checksum review"}
+        self.assertTrue(security_scan.reviewed_proof(finding,raw,[decision])["reviewed"])
+        self.assertIsNone(security_scan.reviewed_proof(finding,raw+b' ',[decision]))
+        for field,value in (("Fingerprint","another-commit"),("RuleID","other-rule"),("File","config.json"),
+                            ("StartLine",0),("EndLine",2)):
+            self.assertIsNone(security_scan.reviewed_proof({**finding,field:value},raw,[decision]))
+        for field in ("file_sha256","line_sha256","reason"):
+            self.assertIsNone(security_scan.reviewed_proof(finding,raw,[{**decision,field:""}]))
+
     def test_hash_proof_reads_the_scanned_commit_not_the_working_tree(self):
         with tempfile.TemporaryDirectory() as temporary:
             root=Path(temporary).resolve();directory=root/"reports";directory.mkdir()
