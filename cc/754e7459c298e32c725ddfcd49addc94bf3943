@@ -1,0 +1,30 @@
+scripts/security_scan.py
+  s_babd81d726f137::t_82ecf8d0075689 90-107,166-167,258-259,285-287
+  s_babd81d726f137::t_9059a75da47a6d 39,52-69,72,227-237
+security/secret-scan-decisions.json
+  s_babd81d726f137::t_82ecf8d0075689 1-10
+scripts/test_security_scan.py
+  s_babd81d726f137::t_82ecf8d0075689 138-152
+  s_babd81d726f137::t_9059a75da47a6d 76-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cc754e7459c298e32c725ddfcd49addc94bf3943",
+  "prompts": {},
+  "humans": {
+    "h_1057f54fc71554": {
+      "author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  },
+  "sessions": {
+    "s_babd81d726f137": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d9583757dffem83pBqiWlLe6xR",
+        "model": "gpt-6.1-sol-fast"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
