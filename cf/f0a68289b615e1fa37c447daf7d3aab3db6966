@@ -1,0 +1,118 @@
+AI_USAGE.md
+  h_1057f54fc71554 1-94
+CONTRIBUTIONS.md
+  h_1057f54fc71554 1-60
+Dockerfile
+  h_1057f54fc71554 1-17
+PROJECT.md
+  h_1057f54fc71554 1-124
+README.md
+  h_1057f54fc71554 1-35
+api/openapi.yaml
+  h_1057f54fc71554 1-286
+cmd/server/main.go
+  h_1057f54fc71554 1-98
+cmd/server/main_test.go
+  h_1057f54fc71554 1-10
+cmd/supportctl/main.go
+  h_1057f54fc71554 1-127
+compose.yaml
+  h_1057f54fc71554 1-71
+docs/design-decisions.md
+  h_1057f54fc71554 1-86
+docs/evidence-index.md
+  h_1057f54fc71554 1-9
+docs/findings-register.md
+  h_1057f54fc71554 1-35
+docs/release-decision.md
+  h_1057f54fc71554 1-9
+docs/security-requirements.md
+  h_1057f54fc71554 1-48
+docs/threat-model.md
+  h_1057f54fc71554 1-119
+go.mod
+  h_1057f54fc71554 1-17
+go.sum
+  h_1057f54fc71554 1-30
+internal/auth/password.go
+  h_1057f54fc71554 1-132
+internal/auth/password_test.go
+  h_1057f54fc71554 1-108
+internal/auth/session.go
+  h_1057f54fc71554 1-131
+internal/config/config.go
+  h_1057f54fc71554 1-73
+internal/config/config_test.go
+  h_1057f54fc71554 1-56
+internal/httpapi/api.go
+  h_1057f54fc71554 1-225
+internal/httpapi/api_test.go
+  h_1057f54fc71554 1-44
+internal/httpapi/errors.go
+  h_1057f54fc71554 1-86
+internal/httpapi/handler.go
+  h_1057f54fc71554 1-24
+internal/httpapi/handler_test.go
+  h_1057f54fc71554 1-140
+internal/httpapi/json.go
+  h_1057f54fc71554 1-184
+internal/ratelimit/limiter.go
+  h_1057f54fc71554 1-65
+internal/ratelimit/limiter_test.go
+  h_1057f54fc71554 1-71
+internal/store/postgres/hooks.go
+  h_1057f54fc71554 1-9
+internal/store/postgres/hooks_integration.go
+  h_1057f54fc71554 1-16
+internal/store/postgres/migrate.go
+  h_1057f54fc71554 1-102
+internal/store/postgres/migrate_integration_test.go
+  h_1057f54fc71554 1-107
+internal/store/postgres/migrations/001_initial.sql
+  h_1057f54fc71554 1-49
+internal/store/postgres/password_integration_test.go
+  h_1057f54fc71554 1-37
+internal/store/postgres/readiness.go
+  h_1057f54fc71554 1-27
+internal/store/postgres/sessions.go
+  h_1057f54fc71554 1-40
+internal/store/postgres/sessions_integration_test.go
+  h_1057f54fc71554 1-90
+internal/store/postgres/store.go
+  h_1057f54fc71554 1-10
+internal/store/postgres/users.go
+  h_1057f54fc71554 1-23
+internal/support/cursor.go
+  h_1057f54fc71554 1-95
+internal/support/errors.go
+  h_1057f54fc71554 1-10
+internal/support/model.go
+  h_1057f54fc71554 1-51
+internal/support/service.go
+  h_1057f54fc71554 1-51
+internal/testutil/postgres.go
+  h_1057f54fc71554 1-70
+internal/testutil/postgres_integration_test.go
+  h_1057f54fc71554 1-32
+scripts/capture_evidence.py
+  h_1057f54fc71554 1-125
+scripts/prepare_stand.py
+  h_1057f54fc71554 1-162
+scripts/security_scan.py
+  h_1057f54fc71554 1-211
+scripts/smoke.py
+  h_1057f54fc71554 1-66
+security/tools.lock.json
+  h_1057f54fc71554 1-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cff0a68289b615e1fa37c447daf7d3aab3db6966",
+  "prompts": {},
+  "humans": {
+    "h_1057f54fc71554": {
+      "author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
